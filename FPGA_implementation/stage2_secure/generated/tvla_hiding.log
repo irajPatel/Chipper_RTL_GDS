@@ -1,0 +1,11 @@
+PATCHED (hiding): n=4000/group~, noise=2.0, dummy_shares=7
+max |t| = 24.70  (threshold 4.5)  ->  LEAK DETECTED
+  round 1: t =   -2.09
+  round 2: t =   +0.63
+  round 3: t =   +3.97
+  round 4: t =   +9.49
+  round 5: t =  -24.70
+  round 6: t =   +0.96
+  round 7: t =   +9.32
+  round 8: t =   +9.04
+wrote tvla_hiding.png

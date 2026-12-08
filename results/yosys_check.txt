@@ -1,0 +1,16 @@
+# Yosys 0.54 from the LibreLane image: read + elaborate + generic synth
+folder             top                           reader            result    FFs   cells  first error
+original_rtl       present80_ring_encdec         native            FAIL        -       -  present80_ring.sv:99: ERROR: syntax error, unexpected TOK_ID
+original_rtl       present80_ring_encdec         slang-cores-only  PASS     2756   10635  
+original_rtl       present80_ring_encdec         slang             FAIL        -       -  present80_stage2_nexys4_top.sv:278:16: error: hierarchical reference to unknown module instance 'U_S
+original_rtl       present80_ring_secure         native            FAIL        -       -  present80_ring.sv:99: ERROR: syntax error, unexpected TOK_ID
+original_rtl       present80_ring_secure         slang-cores-only  PASS     1500    5802  
+original_rtl       present80_ring_secure         slang             FAIL        -       -  present80_stage2_nexys4_top.sv:278:16: error: hierarchical reference to unknown module instance 'U_S
+original_rtl       present80_stage2_nexys4_top   native            FAIL        -       -  present80_ring.sv:99: ERROR: syntax error, unexpected TOK_ID
+original_rtl       present80_stage2_nexys4_top   slang             FAIL        -       -  present80_stage2_nexys4_top.sv:278:12: error: unsupported operation on a memory variable
+synthesizable_rtl  present80_ring_encdec         native            PASS     2764   12593  
+synthesizable_rtl  present80_ring_encdec         slang             PASS     2764   12580  
+synthesizable_rtl  present80_ring_secure         native            PASS     1504    7216  
+synthesizable_rtl  present80_ring_secure         slang             PASS     1504    7208  
+synthesizable_rtl  ringsec80_top                 native            PASS     3267   15614  
+synthesizable_rtl  ringsec80_top                 slang             PASS     3267   15433  

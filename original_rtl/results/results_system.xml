@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796665522" />
+    <testcase name="selftest_and_status" classname="test_system" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_system.py" lineno="125" time="0.3851039409637451" sim_time_ns="13620.001" ratio_time="35367.07769314215" />
+    <testcase name="uart_official_vectors" classname="test_system" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_system.py" lineno="134" time="8.951990842819214" sim_time_ns="360620.001" ratio_time="40283.77679689755" />
+    <testcase name="uart_random_with_hiding" classname="test_system" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_system.py" lineno="147" time="22.009135961532593" sim_time_ns="712500.001" ratio_time="32372.920147583365" />
+    <testcase name="garbage_and_timeout" classname="test_system" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_system.py" lineno="169" time="3.0925865173339844" sim_time_ns="117550.00099999993" ratio_time="38010.25463350201" />
+  </testsuite>
+</testsuites>

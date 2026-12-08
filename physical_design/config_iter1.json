@@ -1,0 +1,26 @@
+{
+    "DESIGN_NAME": "ringsec80_top",
+    "VERILOG_FILES": [
+        "dir::../synthesizable_rtl/rtl/uart.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring_dec.sv",
+        "dir::../synthesizable_rtl/rtl/present80_deckey.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring_secure.sv",
+        "dir::../synthesizable_rtl/rtl/ringsec80_top.sv"
+    ],
+
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "PNR_SDC_FILE": "dir::constraints/impl.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints/signoff.sdc",
+
+    "SYNTH_STRATEGY": "AREA 0",
+
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 40,
+    "FP_ASPECT_RATIO": 1,
+    "PL_TARGET_DENSITY_PCT": 50,
+    "IO_PIN_ORDER_CFG": "dir::pin_order.cfg",
+
+    "DRT_THREADS": 8
+}

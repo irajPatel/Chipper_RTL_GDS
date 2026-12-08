@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796666482" />
+    <testcase name="hiding_off" classname="test_present80_ring_secure" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_secure.py" lineno="40" time="0.760751485824585" sim_time_ns="12310.001" ratio_time="16181.369644854634" />
+    <testcase name="hiding_on" classname="test_present80_ring_secure" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_secure.py" lineno="49" time="1.1226372718811035" sim_time_ns="21990.001" ratio_time="19587.805919852733" />
+    <testcase name="hiding_toggled" classname="test_present80_ring_secure" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_secure.py" lineno="60" time="0.9811196327209473" sim_time_ns="15720.000999999997" ratio_time="16022.511909585977" />
+    <testcase name="dummies_never_leave" classname="test_present80_ring_secure" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_secure.py" lineno="70" time="0.22908687591552734" sim_time_ns="6050.001000000004" ratio_time="26409.199461216012" />
+  </testsuite>
+</testsuites>

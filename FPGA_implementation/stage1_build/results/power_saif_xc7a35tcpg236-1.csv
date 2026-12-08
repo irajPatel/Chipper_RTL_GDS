@@ -1,0 +1,11 @@
+design,workload,blocks,gap_cycles,window_cycles,sustained_ii,dyn_mw_100mhz,static_mw,energy_pj_per_block_dyn,saif_nets_matched
+ring_S4_D1,back-to-back,200,0,1608,7.894,22.713,68.448,1826.1,"INFO: [Power 33-26] Design nets matched = 1251 of 1275 / 98% of nets annotated"
+ravi_v4,back-to-back,100,0,1704,17.000,14.547,68.431,2478.8,"INFO: [Power 33-26] Design nets matched = 550 of 774 / 71% of nets annotated"
+pipe_R1,back-to-back,400,0,435,1.000,103.693,68.619,1127.7,"INFO: [Power 33-26] Design nets matched = 6769 of 6835 / 99.034% of nets annotated"
+pipe_R1,1-in-20 (gap 20),100,20,2016,20.000,32.866,68.47,6625.8,"INFO: [Power 33-26] Design nets matched = 6769 of 6835 / 99.034% of nets annotated"
+ravi_v4,1-in-20 (gap 340),100,340,34003,340.000,1.369,68.404,4655,"INFO: [Power 33-26] Design nets matched = 550 of 774 / 71% of nets annotated"
+ring_S4_D1,1-in-20 (gap 160),100,160,16003,160.000,12.036,68.426,19261.2,"INFO: [Power 33-26] Design nets matched = 1251 of 1275 / 98% of nets annotated"
+ring_S8_D1_freeze,back-to-back,200,0,813,3.894,38.664,68.482,1571.7,"INFO: [Power 33-26] Design nets matched = 2197 of 2247 / 98% of nets annotated"
+ring_S8_D1_freeze,1-in-20 (gap 80),100,80,8103,81.000,9.604,68.421,7782.1,"INFO: [Power 33-26] Design nets matched = 2197 of 2247 / 98% of nets annotated"
+ring_S8_D1,back-to-back,200,0,812,3.894,34.395,68.473,1396.4,"INFO: [Power 33-26] Design nets matched = 2147 of 2187 / 98% of nets annotated"
+ring_S8_D1,1-in-20 (gap 80),100,80,8003,80.000,13.155,68.428,10527.9,"INFO: [Power 33-26] Design nets matched = 2147 of 2187 / 98% of nets annotated"

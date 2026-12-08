@@ -1,0 +1,3003 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/28-openroad-globalplacement/ringsec80_top.odb'…
+Reading design constraints file at '/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/constraints/impl.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+%OL_CREATE_REPORT min.rpt
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _22933_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     4    0.024516    0.115920    0.076088    4.076088 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.115939    0.000000    4.076088 ^ _22933_/SET_B (sky130_fd_sc_hd__dfstp_1)
+                                              4.076088   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.975683   17.975683 ^ clk (in)
+                                                         clk (net)
+                     24.363174    0.000000   17.975683 ^ _22933_/CLK (sky130_fd_sc_hd__dfstp_1)
+                                  0.250000   18.225683   clock uncertainty
+                                  0.000000   18.225683   clock reconvergence pessimism
+                                  2.788347   21.014029   library removal time
+                                             21.014029   data required time
+---------------------------------------------------------------------------------------------
+                                             21.014029   data required time
+                                             -4.076088   data arrival time
+---------------------------------------------------------------------------------------------
+                                            -16.937939   slack (VIOLATED)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _22934_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     4    0.024516    0.115920    0.076108    4.076108 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.115940    0.000000    4.076108 ^ _22934_/SET_B (sky130_fd_sc_hd__dfstp_1)
+                                              4.076108   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.975685   17.975685 ^ clk (in)
+                                                         clk (net)
+                     24.363174    0.000000   17.975685 ^ _22934_/CLK (sky130_fd_sc_hd__dfstp_1)
+                                  0.250000   18.225685   clock uncertainty
+                                  0.000000   18.225685   clock reconvergence pessimism
+                                  2.788347   21.014032   library removal time
+                                             21.014032   data required time
+---------------------------------------------------------------------------------------------
+                                             21.014032   data required time
+                                             -4.076108   data arrival time
+---------------------------------------------------------------------------------------------
+                                            -16.937923   slack (VIOLATED)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _22935_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     4    0.024516    0.115920    0.076128    4.076128 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.115940    0.000000    4.076128 ^ _22935_/SET_B (sky130_fd_sc_hd__dfstp_1)
+                                              4.076128   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.975712   17.975712 ^ clk (in)
+                                                         clk (net)
+                     24.363174    0.000000   17.975712 ^ _22935_/CLK (sky130_fd_sc_hd__dfstp_1)
+                                  0.250000   18.225712   clock uncertainty
+                                  0.000000   18.225712   clock reconvergence pessimism
+                                  2.788347   21.014059   library removal time
+                                             21.014059   data required time
+---------------------------------------------------------------------------------------------
+                                             21.014059   data required time
+                                             -4.076128   data arrival time
+---------------------------------------------------------------------------------------------
+                                            -16.937931   slack (VIOLATED)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _22936_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     4    0.024516    0.115920    0.076134    4.076134 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.115941    0.000000    4.076134 ^ _22936_/SET_B (sky130_fd_sc_hd__dfstp_1)
+                                              4.076134   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.975725   17.975725 ^ clk (in)
+                                                         clk (net)
+                     24.363174    0.000000   17.975725 ^ _22936_/CLK (sky130_fd_sc_hd__dfstp_1)
+                                  0.250000   18.225723   clock uncertainty
+                                  0.000000   18.225723   clock reconvergence pessimism
+                                  2.788347   21.014071   library removal time
+                                             21.014071   data required time
+---------------------------------------------------------------------------------------------
+                                             21.014071   data required time
+                                             -4.076134   data arrival time
+---------------------------------------------------------------------------------------------
+                                            -16.937937   slack (VIOLATED)
+
+
+Startpoint: _23813_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23899_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950932   15.950932 ^ clk (in)
+                                                         clk (net)
+                     24.349648    0.000000   15.950932 ^ _23813_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.009486    0.053853    2.626722   18.577654 v _23813_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[458] (net)
+                      0.053853    0.000041   18.577694 v _20079_/B (sky130_fd_sc_hd__and2_4)
+     1    0.006031    0.029767    0.151053   18.728746 v _20079_/X (sky130_fd_sc_hd__and2_4)
+                                                         _01828_ (net)
+                      0.029767    0.000108   18.728855 v _23899_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.728855   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.112324   18.112324 ^ clk (in)
+                                                         clk (net)
+                     24.372284    0.000000   18.112324 ^ _23899_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.362324   clock uncertainty
+                                  0.000000   18.362324   clock reconvergence pessimism
+                                  1.904511   20.266834   library hold time
+                                             20.266834   data required time
+---------------------------------------------------------------------------------------------
+                                             20.266834   data required time
+                                            -18.728855   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.537979   slack (VIOLATED)
+
+
+Startpoint: _23811_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23897_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950868   15.950868 ^ clk (in)
+                                                         clk (net)
+                     24.349646    0.000000   15.950868 ^ _23811_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.011757    0.066410    2.634167   18.585035 v _23811_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[456] (net)
+                      0.066410    0.000199   18.585234 v _20077_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001898    0.030430    0.146640   18.731873 v _20077_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01826_ (net)
+                      0.030430    0.000002   18.731874 v _23897_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.731874   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.112314   18.112314 ^ clk (in)
+                                                         clk (net)
+                     24.372284    0.000000   18.112314 ^ _23897_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.362312   clock uncertainty
+                                  0.000000   18.362312   clock reconvergence pessimism
+                                  1.904353   20.266665   library hold time
+                                             20.266665   data required time
+---------------------------------------------------------------------------------------------
+                                             20.266665   data required time
+                                            -18.731874   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.534790   slack (VIOLATED)
+
+
+Startpoint: _23796_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23882_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.951063   15.951063 ^ clk (in)
+                                                         clk (net)
+                     24.349651    0.000000   15.951063 ^ _23796_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.008448    0.049548    2.622915   18.573978 v _23796_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[441] (net)
+                      0.049548    0.000039   18.574017 v _20062_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001843    0.030448    0.139044   18.713062 v _20062_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01811_ (net)
+                      0.030448    0.000002   18.713064 v _23882_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.713064   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.084793   18.084793 ^ clk (in)
+                                                         clk (net)
+                     24.370285    0.000000   18.084793 ^ _23882_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.334791   clock uncertainty
+                                  0.000000   18.334791   clock reconvergence pessimism
+                                  1.904193   20.238987   library hold time
+                                             20.238987   data required time
+---------------------------------------------------------------------------------------------
+                                             20.238987   data required time
+                                            -18.713064   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.525923   slack (VIOLATED)
+
+
+Startpoint: _23802_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23888_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.951086   15.951086 ^ clk (in)
+                                                         clk (net)
+                     24.349651    0.000000   15.951086 ^ _23802_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.012314    0.069528    2.636051   18.587137 v _23802_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[447] (net)
+                      0.069528    0.000115   18.587254 v _20068_/B (sky130_fd_sc_hd__and2_1)
+     1    0.004621    0.041167    0.161705   18.748959 v _20068_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01817_ (net)
+                      0.041167    0.000059   18.749018 v _23888_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.749018   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.120586   18.120586 ^ clk (in)
+                                                         clk (net)
+                     24.372902    0.000000   18.120586 ^ _23888_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.370586   clock uncertainty
+                                  0.000000   18.370586   clock reconvergence pessimism
+                                  1.901836   20.272421   library hold time
+                                             20.272421   data required time
+---------------------------------------------------------------------------------------------
+                                             20.272421   data required time
+                                            -18.749018   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.523404   slack (VIOLATED)
+
+
+Startpoint: _23812_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23898_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.951030   15.951030 ^ clk (in)
+                                                         clk (net)
+                     24.349649    0.000000   15.951030 ^ _23812_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.013571    0.076486    2.640183   18.591213 v _23812_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[457] (net)
+                      0.076486    0.000192   18.591404 v _20078_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003987    0.038590    0.162018   18.753422 v _20078_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01827_ (net)
+                      0.038591    0.000043   18.753466 v _23898_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.753466   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.120605   18.120605 ^ clk (in)
+                                                         clk (net)
+                     24.372904    0.000000   18.120605 ^ _23898_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.370605   clock uncertainty
+                                  0.000000   18.370605   clock reconvergence pessimism
+                                  1.902452   20.273056   library hold time
+                                             20.273056   data required time
+---------------------------------------------------------------------------------------------
+                                             20.273056   data required time
+                                            -18.753466   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.519592   slack (VIOLATED)
+
+
+Startpoint: _23684_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23826_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950097   15.950097 ^ clk (in)
+                                                         clk (net)
+                     24.349630    0.000000   15.950097 ^ _23684_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.004648    0.034605    2.607841   18.557938 v _23684_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[330] (net)
+                      0.034605    0.000025   18.557962 v _20038_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002887    0.034013    0.138700   18.696663 v _20038_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01784_ (net)
+                      0.034013    0.000012   18.696674 v _23826_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.696674   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.054888   18.054888 ^ clk (in)
+                                                         clk (net)
+                     24.368212    0.000000   18.054888 ^ _23826_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.304888   clock uncertainty
+                                  0.000000   18.304888   clock reconvergence pessimism
+                                  1.903181   20.208069   library hold time
+                                             20.208069   data required time
+---------------------------------------------------------------------------------------------
+                                             20.208069   data required time
+                                            -18.696674   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.511394   slack (VIOLATED)
+
+
+Startpoint: _23806_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23892_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.951010   15.951010 ^ clk (in)
+                                                         clk (net)
+                     24.349649    0.000000   15.951010 ^ _23806_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.013340    0.075231    2.639446   18.590456 v _23806_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[451] (net)
+                      0.075231    0.000112   18.590569 v _20072_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003402    0.037474    0.158925   18.749493 v _20072_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01821_ (net)
+                      0.037474    0.000028   18.749521 v _23892_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.749521   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.107533   18.107533 ^ clk (in)
+                                                         clk (net)
+                     24.371929    0.000000   18.107533 ^ _23892_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.357531   clock uncertainty
+                                  0.000000   18.357531   clock reconvergence pessimism
+                                  1.902643   20.260174   library hold time
+                                             20.260174   data required time
+---------------------------------------------------------------------------------------------
+                                             20.260174   data required time
+                                            -18.749521   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.510653   slack (VIOLATED)
+
+
+Startpoint: _23803_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23889_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950834   15.950834 ^ clk (in)
+                                                         clk (net)
+                     24.349646    0.000000   15.950834 ^ _23803_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.011171    0.063190    2.632255   18.583090 v _23803_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[448] (net)
+                      0.063190    0.000087   18.583176 v _20069_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001888    0.030655    0.145178   18.728355 v _20069_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01818_ (net)
+                      0.030655    0.000002   18.728355 v _23889_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.728355   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.084763   18.084763 ^ clk (in)
+                                                         clk (net)
+                     24.370281    0.000000   18.084763 ^ _23889_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.334763   clock uncertainty
+                                  0.000000   18.334763   clock reconvergence pessimism
+                                  1.904144   20.238907   library hold time
+                                             20.238907   data required time
+---------------------------------------------------------------------------------------------
+                                             20.238907   data required time
+                                            -18.728355   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.510550   slack (VIOLATED)
+
+
+Startpoint: _23804_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23890_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950740   15.950740 ^ clk (in)
+                                                         clk (net)
+                     24.349646    0.000000   15.950740 ^ _23804_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.011696    0.066092    2.633968   18.584707 v _23804_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[449] (net)
+                      0.066092    0.000144   18.584852 v _20070_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001894    0.030684    0.146482   18.731333 v _20070_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01819_ (net)
+                      0.030684    0.000002   18.731335 v _23890_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.731335   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.087492   18.087492 ^ clk (in)
+                                                         clk (net)
+                     24.370476    0.000000   18.087492 ^ _23890_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.337490   clock uncertainty
+                                  0.000000   18.337490   clock reconvergence pessimism
+                                  1.904152   20.241642   library hold time
+                                             20.241642   data required time
+---------------------------------------------------------------------------------------------
+                                             20.241642   data required time
+                                            -18.731335   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.510307   slack (VIOLATED)
+
+
+Startpoint: _23795_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23881_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.951006   15.951006 ^ clk (in)
+                                                         clk (net)
+                     24.349649    0.000000   15.951006 ^ _23795_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.008977    0.051096    2.625020   18.576027 v _23795_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[440] (net)
+                      0.051096    0.000032   18.576059 v _20061_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001900    0.030708    0.140004   18.716063 v _20061_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01810_ (net)
+                      0.030708    0.000002   18.716064 v _23881_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.716064   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.069929   18.069929 ^ clk (in)
+                                                         clk (net)
+                     24.369240    0.000000   18.069929 ^ _23881_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.319927   clock uncertainty
+                                  0.000000   18.319927   clock reconvergence pessimism
+                                  1.904050   20.223978   library hold time
+                                             20.223978   data required time
+---------------------------------------------------------------------------------------------
+                                             20.223978   data required time
+                                            -18.716064   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.507914   slack (VIOLATED)
+
+
+Startpoint: _23746_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23808_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950462   15.950462 ^ clk (in)
+                                                         clk (net)
+                     24.349638    0.000000   15.950462 ^ _23746_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.009630    0.054655    2.627203   18.577665 v _23746_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[392] (net)
+                      0.054655    0.000020   18.577686 v _20020_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002118    0.031852    0.142732   18.720417 v _20020_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01766_ (net)
+                      0.031852    0.000004   18.720421 v _23808_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.720421   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.069876   18.069876 ^ clk (in)
+                                                         clk (net)
+                     24.369236    0.000000   18.069876 ^ _23808_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.319874   clock uncertainty
+                                  0.000000   18.319874   clock reconvergence pessimism
+                                  1.903777   20.223650   library hold time
+                                             20.223650   data required time
+---------------------------------------------------------------------------------------------
+                                             20.223650   data required time
+                                            -18.720421   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.503230   slack (VIOLATED)
+
+
+Startpoint: _23687_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23829_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950033   15.950033 ^ clk (in)
+                                                         clk (net)
+                     24.349628    0.000000   15.950033 ^ _23687_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.003851    0.033271    2.604688   18.554722 v _23687_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[333] (net)
+                      0.033271    0.000007   18.554728 v _20041_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003013    0.034596    0.138861   18.693590 v _20041_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01787_ (net)
+                      0.034596    0.000012   18.693602 v _23829_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.693602   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.040934   18.040934 ^ clk (in)
+                                                         clk (net)
+                     24.367279    0.000000   18.040934 ^ _23829_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.290932   clock uncertainty
+                                  0.000000   18.290932   clock reconvergence pessimism
+                                  1.902970   20.193903   library hold time
+                                             20.193903   data required time
+---------------------------------------------------------------------------------------------
+                                             20.193903   data required time
+                                            -18.693602   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.500300   slack (VIOLATED)
+
+
+Startpoint: _23747_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23809_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950328   15.950328 ^ clk (in)
+                                                         clk (net)
+                     24.349634    0.000000   15.950328 ^ _23747_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.009748    0.055306    2.627591   18.577919 v _23747_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[393] (net)
+                      0.055306    0.000037   18.577955 v _20021_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002798    0.033937    0.146812   18.724768 v _20021_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01767_ (net)
+                      0.033937    0.000016   18.724785 v _23809_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.724785   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.069910   18.069910 ^ clk (in)
+                                                         clk (net)
+                     24.369238    0.000000   18.069910 ^ _23809_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.319910   clock uncertainty
+                                  0.000000   18.319910   clock reconvergence pessimism
+                                  1.903279   20.223188   library hold time
+                                             20.223188   data required time
+---------------------------------------------------------------------------------------------
+                                             20.223188   data required time
+                                            -18.724785   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.498405   slack (VIOLATED)
+
+
+Startpoint: _23686_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23828_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.950058   15.950058 ^ clk (in)
+                                                         clk (net)
+                     24.349628    0.000000   15.950058 ^ _23686_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.004476    0.033956    2.607159   18.557217 v _23686_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[332] (net)
+                      0.033956    0.000021   18.557238 v _20040_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002517    0.033354    0.136353   18.693592 v _20040_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01786_ (net)
+                      0.033354    0.000007   18.693598 v _23828_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.693598   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.038570   18.038570 ^ clk (in)
+                                                         clk (net)
+                     24.367123    0.000000   18.038570 ^ _23828_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.288568   clock uncertainty
+                                  0.000000   18.288568   clock reconvergence pessimism
+                                  1.903254   20.191824   library hold time
+                                             20.191824   data required time
+---------------------------------------------------------------------------------------------
+                                             20.191824   data required time
+                                            -18.693598   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.498226   slack (VIOLATED)
+
+
+Startpoint: _23680_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23822_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.949754   15.949754 ^ clk (in)
+                                                         clk (net)
+                     24.349621    0.000000   15.949754 ^ _23680_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.004219    0.033002    2.606139   18.555893 v _23680_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[326] (net)
+                      0.033002    0.000020   18.555912 v _20034_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002006    0.031071    0.133078   18.688990 v _20034_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01780_ (net)
+                      0.031071    0.000004   18.688993 v _23822_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.688993   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.022346   18.022346 ^ clk (in)
+                                                         clk (net)
+                     24.366022    0.000000   18.022346 ^ _23822_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.272346   clock uncertainty
+                                  0.000000   18.272346   clock reconvergence pessimism
+                                  1.903714   20.176060   library hold time
+                                             20.176060   data required time
+---------------------------------------------------------------------------------------------
+                                             20.176060   data required time
+                                            -18.688993   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.487067   slack (VIOLATED)
+
+
+Startpoint: _23681_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23823_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.949532   15.949532 ^ clk (in)
+                                                         clk (net)
+                     24.349617    0.000000   15.949532 ^ _23681_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.004179    0.032858    2.605981   18.555513 v _23681_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[327] (net)
+                      0.032858    0.000018   18.555531 v _20035_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002754    0.033490    0.137231   18.692762 v _20035_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01781_ (net)
+                      0.033490    0.000014   18.692776 v _23823_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.692776   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.022341   18.022341 ^ clk (in)
+                                                         clk (net)
+                     24.366022    0.000000   18.022341 ^ _23823_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.272341   clock uncertainty
+                                  0.000000   18.272341   clock reconvergence pessimism
+                                  1.903137   20.175478   library hold time
+                                             20.175478   data required time
+---------------------------------------------------------------------------------------------
+                                             20.175478   data required time
+                                            -18.692776   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.482702   slack (VIOLATED)
+
+
+Startpoint: _23685_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23827_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.949764   15.949764 ^ clk (in)
+                                                         clk (net)
+                     24.349621    0.000000   15.949764 ^ _23685_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.003297    0.030763    2.602494   18.552259 v _23685_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[331] (net)
+                      0.030763    0.000005   18.552265 v _20039_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003369    0.036338    0.139835   18.692099 v _20039_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01785_ (net)
+                      0.036338    0.000018   18.692118 v _23827_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.692118   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.022312   18.022312 ^ clk (in)
+                                                         clk (net)
+                     24.366020    0.000000   18.022312 ^ _23827_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.272312   clock uncertainty
+                                  0.000000   18.272312   clock reconvergence pessimism
+                                  1.902456   20.174767   library hold time
+                                             20.174767   data required time
+---------------------------------------------------------------------------------------------
+                                             20.174767   data required time
+                                            -18.692118   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.482651   slack (VIOLATED)
+
+
+Startpoint: _23682_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23824_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.948896   15.948896 ^ clk (in)
+                                                         clk (net)
+                     24.349604    0.000000   15.948896 ^ _23682_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.004740    0.034954    2.608200   18.557096 v _23682_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[328] (net)
+                      0.034954    0.000034   18.557129 v _20036_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002575    0.032685    0.137092   18.694221 v _20036_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01782_ (net)
+                      0.032685    0.000009   18.694231 v _23824_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.694231   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.022341   18.022341 ^ clk (in)
+                                                         clk (net)
+                     24.366022    0.000000   18.022341 ^ _23824_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.272341   clock uncertainty
+                                  0.000000   18.272341   clock reconvergence pessimism
+                                  1.903329   20.175671   library hold time
+                                             20.175671   data required time
+---------------------------------------------------------------------------------------------
+                                             20.175671   data required time
+                                            -18.694231   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.481439   slack (VIOLATED)
+
+
+Startpoint: _23814_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23900_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.946263   15.946263 ^ clk (in)
+                                                         clk (net)
+                     24.349545    0.000000   15.946263 ^ _23814_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.021589    0.120706    2.666260   18.612524 v _23814_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[459] (net)
+                      0.120706    0.001148   18.613670 v _20080_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003625    0.037748    0.179847   18.793518 v _20080_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01829_ (net)
+                      0.037748    0.000034   18.793552 v _23900_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.793552   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.112293   18.112293 ^ clk (in)
+                                                         clk (net)
+                     24.372282    0.000000   18.112293 ^ _23900_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.362291   clock uncertainty
+                                  0.000000   18.362291   clock reconvergence pessimism
+                                  1.902605   20.264896   library hold time
+                                             20.264896   data required time
+---------------------------------------------------------------------------------------------
+                                             20.264896   data required time
+                                            -18.793552   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.471344   slack (VIOLATED)
+
+
+Startpoint: _23743_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23805_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.975874   15.975874 ^ clk (in)
+                                                         clk (net)
+                     24.350246    0.000000   15.975874 ^ _23743_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.011503    0.065031    2.633446   18.609320 v _23743_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[389] (net)
+                      0.065031    0.000087   18.609406 v _20017_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002326    0.032811    0.148431   18.757837 v _20017_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01763_ (net)
+                      0.032811    0.000007   18.757843 v _23805_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.757843   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.072044   18.072044 ^ clk (in)
+                                                         clk (net)
+                     24.369387    0.000000   18.072044 ^ _23805_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.322042   clock uncertainty
+                                  0.000000   18.322042   clock reconvergence pessimism
+                                  1.903560   20.225603   library hold time
+                                             20.225603   data required time
+---------------------------------------------------------------------------------------------
+                                             20.225603   data required time
+                                            -18.757843   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.467759   slack (VIOLATED)
+
+
+Startpoint: _24955_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24874_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.291357   16.291357 ^ clk (in)
+                                                         clk (net)
+                     24.365009    0.000000   16.291357 ^ _24955_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     5    0.014441    0.081332    2.644441   18.935797 v _24955_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.RC[22] (net)
+                      0.081332    0.000224   18.936022 v _17870_/B1 (sky130_fd_sc_hd__o21ai_1)
+     1    0.002474    0.073846    0.077332   19.013353 ^ _17870_/Y (sky130_fd_sc_hd__o21ai_1)
+                                                         _05965_ (net)
+                      0.073846    0.000000   19.013353 ^ _17871_/B (sky130_fd_sc_hd__nand2_1)
+     1    0.002287    0.028430    0.049669   19.063023 v _17871_/Y (sky130_fd_sc_hd__nand2_1)
+                                                         u_dec.RCn[27] (net)
+                      0.028430    0.000007   19.063028 v _24874_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.063028   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.373175   18.373175 ^ clk (in)
+                                                         clk (net)
+                     24.395716    0.000000   18.373175 ^ _24874_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.623173   clock uncertainty
+                                  0.000000   18.623173   clock reconvergence pessimism
+                                  1.906645   20.529818   library hold time
+                                             20.529818   data required time
+---------------------------------------------------------------------------------------------
+                                             20.529818   data required time
+                                            -19.063028   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.466789   slack (VIOLATED)
+
+
+Startpoint: _23745_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23807_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.972596   15.972596 ^ clk (in)
+                                                         clk (net)
+                     24.350164    0.000000   15.972596 ^ _23745_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.012142    0.068577    2.635506   18.608103 v _23745_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[391] (net)
+                      0.068577    0.000158   18.608261 v _20019_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002434    0.032316    0.150589   18.758850 v _20019_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01765_ (net)
+                      0.032316    0.000009   18.758858 v _23807_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.758858   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.069895   18.069895 ^ clk (in)
+                                                         clk (net)
+                     24.369238    0.000000   18.069895 ^ _23807_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.319893   clock uncertainty
+                                  0.000000   18.319893   clock reconvergence pessimism
+                                  1.903666   20.223560   library hold time
+                                             20.223560   data required time
+---------------------------------------------------------------------------------------------
+                                             20.223560   data required time
+                                            -18.758858   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.464702   slack (VIOLATED)
+
+
+Startpoint: _24965_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24895_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.325546   16.325546 ^ clk (in)
+                                                         clk (net)
+                     24.367483    0.000000   16.325546 ^ _24965_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.007314    0.045387    2.620043   18.945589 v _24965_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[323] (net)
+                      0.045387    0.000099   18.945688 v _21760_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001907    0.030655    0.137668   19.083355 v _21760_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02737_ (net)
+                      0.030655    0.000002   19.083357 v _24895_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.083357   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.387985   18.387985 ^ clk (in)
+                                                         clk (net)
+                     24.397293    0.000000   18.387985 ^ _24895_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.637983   clock uncertainty
+                                  0.000000   18.637983   clock reconvergence pessimism
+                                  1.906236   20.544222   library hold time
+                                             20.544222   data required time
+---------------------------------------------------------------------------------------------
+                                             20.544222   data required time
+                                            -19.083357   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.460863   slack (VIOLATED)
+
+
+Startpoint: _23748_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23810_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.974175   15.974175 ^ clk (in)
+                                                         clk (net)
+                     24.350204    0.000000   15.974175 ^ _23748_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.013501    0.076100    2.639963   18.614138 v _23748_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[394] (net)
+                      0.076100    0.000229   18.614367 v _20022_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001961    0.031130    0.151223   18.765591 v _20022_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01768_ (net)
+                      0.031130    0.000004   18.765594 v _23810_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.765594   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.068098   18.068098 ^ clk (in)
+                                                         clk (net)
+                     24.369114    0.000000   18.068098 ^ _23810_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.318098   clock uncertainty
+                                  0.000000   18.318098   clock reconvergence pessimism
+                                  1.903940   20.222038   library hold time
+                                             20.222038   data required time
+---------------------------------------------------------------------------------------------
+                                             20.222038   data required time
+                                            -18.765594   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.456444   slack (VIOLATED)
+
+
+Startpoint: _25011_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24945_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.291800   16.291800 ^ clk (in)
+                                                         clk (net)
+                     24.365040    0.000000   16.291800 ^ _25011_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.009979    0.056575    2.629731   18.921530 v _25011_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[373] (net)
+                      0.056575    0.000124   18.921654 v _21815_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003806    0.038008    0.152502   19.074156 v _21815_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02787_ (net)
+                      0.038008    0.000025   19.074181 v _24945_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.074181   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.375805   18.375805 ^ clk (in)
+                                                         clk (net)
+                     24.395994    0.000000   18.375805 ^ _24945_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.625803   clock uncertainty
+                                  0.000000   18.625803   clock reconvergence pessimism
+                                  1.904380   20.530184   library hold time
+                                             20.530184   data required time
+---------------------------------------------------------------------------------------------
+                                             20.530184   data required time
+                                            -19.074181   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.456003   slack (VIOLATED)
+
+
+Startpoint: _24967_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24897_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.325569   16.325569 ^ clk (in)
+                                                         clk (net)
+                     24.367485    0.000000   16.325569 ^ _24967_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.009543    0.054116    2.628504   18.954073 v _24967_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[325] (net)
+                      0.054116    0.000206   18.954279 v _21762_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002109    0.031591    0.142448   19.096727 v _21762_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02739_ (net)
+                      0.031591    0.000004   19.096729 v _24897_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.096729   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.389059   18.389059 ^ clk (in)
+                                                         clk (net)
+                     24.397409    0.000000   18.389059 ^ _24897_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.639059   clock uncertainty
+                                  0.000000   18.639059   clock reconvergence pessimism
+                                  1.906022   20.545080   library hold time
+                                             20.545080   data required time
+---------------------------------------------------------------------------------------------
+                                             20.545080   data required time
+                                            -19.096729   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.448351   slack (VIOLATED)
+
+
+Startpoint: _23782_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23868_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.052847   16.052847 ^ clk (in)
+                                                         clk (net)
+                     24.352612    0.000000   16.052847 ^ _23782_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.019751    0.110583    2.660540   18.713387 v _23782_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[427] (net)
+                      0.110583    0.000989   18.714376 v _20051_/B (sky130_fd_sc_hd__and2_1)
+     1    0.005995    0.046921    0.185645   18.900023 v _20051_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01797_ (net)
+                      0.046921    0.000107   18.900127 v _23868_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.900127   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.196787   18.196787 ^ clk (in)
+                                                         clk (net)
+                     24.378979    0.000000   18.196787 ^ _23868_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.446787   clock uncertainty
+                                  0.000000   18.446787   clock reconvergence pessimism
+                                  1.900933   20.347719   library hold time
+                                             20.347719   data required time
+---------------------------------------------------------------------------------------------
+                                             20.347719   data required time
+                                            -18.900127   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.447591   slack (VIOLATED)
+
+
+Startpoint: _24994_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24928_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.291704   16.291704 ^ clk (in)
+                                                         clk (net)
+                     24.365036    0.000000   16.291704 ^ _24994_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.015561    0.087468    2.648029   18.939734 v _24994_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[356] (net)
+                      0.087468    0.000536   18.940269 v _21798_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002081    0.031710    0.156868   19.097139 v _21798_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02770_ (net)
+                      0.031710    0.000004   19.097141 v _24928_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.097141   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.383461   18.383461 ^ clk (in)
+                                                         clk (net)
+                     24.396809    0.000000   18.383461 ^ _24928_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.633459   clock uncertainty
+                                  0.000000   18.633459   clock reconvergence pessimism
+                                  1.905947   20.539408   library hold time
+                                             20.539408   data required time
+---------------------------------------------------------------------------------------------
+                                             20.539408   data required time
+                                            -19.097141   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.442265   slack (VIOLATED)
+
+
+Startpoint: _24249_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24250_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.004044   16.004044 ^ clk (in)
+                                                         clk (net)
+                     24.351021    0.000000   16.004044 ^ _24249_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.003317    0.030890    2.602702   18.606745 v _24249_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.lfsr_d[35] (net)
+                      0.030890    0.000002   18.606747 v _20780_/B (sky130_fd_sc_hd__or2_1)
+     1    0.002647    0.048314    0.186088   18.792835 v _20780_/X (sky130_fd_sc_hd__or2_1)
+                                                         _07618_ (net)
+                      0.048314    0.000004   18.792837 v _20781_/C1 (sky130_fd_sc_hd__o211a_1)
+     1    0.001894    0.025691    0.094703   18.887541 v _20781_/X (sky130_fd_sc_hd__o211a_1)
+                                                         _02174_ (net)
+                      0.025691    0.000002   18.887543 v _24250_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.887543   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.173765   18.173765 ^ clk (in)
+                                                         clk (net)
+                     24.377071    0.000000   18.173765 ^ _24250_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.423765   clock uncertainty
+                                  0.000000   18.423765   clock reconvergence pessimism
+                                  1.905855   20.329620   library hold time
+                                             20.329620   data required time
+---------------------------------------------------------------------------------------------
+                                             20.329620   data required time
+                                            -18.887543   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.442077   slack (VIOLATED)
+
+
+Startpoint: _23688_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23830_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.970895   15.970895 ^ clk (in)
+                                                         clk (net)
+                     24.350121    0.000000   15.970895 ^ _23688_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.008304    0.049140    2.622349   18.593243 v _23688_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[334] (net)
+                      0.049140    0.000121   18.593365 v _20042_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002174    0.031759    0.140723   18.734087 v _20042_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01788_ (net)
+                      0.031759    0.000005   18.734093 v _23830_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.734093   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.022352   18.022352 ^ clk (in)
+                                                         clk (net)
+                     24.366022    0.000000   18.022352 ^ _23830_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.272350   clock uncertainty
+                                  0.000000   18.272350   clock reconvergence pessimism
+                                  1.903550   20.175901   library hold time
+                                             20.175901   data required time
+---------------------------------------------------------------------------------------------
+                                             20.175901   data required time
+                                            -18.734093   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.441808   slack (VIOLATED)
+
+
+Startpoint: _24993_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24927_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.291817   16.291817 ^ clk (in)
+                                                         clk (net)
+                     24.365042    0.000000   16.291817 ^ _24993_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.013764    0.077550    2.642171   18.933987 v _24993_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[355] (net)
+                      0.077550    0.000311   18.934298 v _21797_/B (sky130_fd_sc_hd__and2_1)
+     1    0.004156    0.039237    0.163215   19.097513 v _21797_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02769_ (net)
+                      0.039237    0.000044   19.097557 v _24927_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.097557   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.384295   18.384295 ^ clk (in)
+                                                         clk (net)
+                     24.396898    0.000000   18.384295 ^ _24927_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.634293   clock uncertainty
+                                  0.000000   18.634293   clock reconvergence pessimism
+                                  1.904157   20.538450   library hold time
+                                             20.538450   data required time
+---------------------------------------------------------------------------------------------
+                                             20.538450   data required time
+                                            -19.097557   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.440892   slack (VIOLATED)
+
+
+Startpoint: _23705_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23767_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.948885   15.948885 ^ clk (in)
+                                                         clk (net)
+                     24.349602    0.000000   15.948885 ^ _23705_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.010093    0.057208    2.628697   18.577583 v _23705_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[351] (net)
+                      0.057208    0.000092   18.577675 v _19974_/B (sky130_fd_sc_hd__and2_1)
+     1    0.003021    0.034590    0.148892   18.726568 v _19974_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01725_ (net)
+                      0.034590    0.000020   18.726587 v _23767_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.726587   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.008430   18.008430 ^ clk (in)
+                                                         clk (net)
+                     24.365147    0.000000   18.008430 ^ _23767_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.258430   clock uncertainty
+                                  0.000000   18.258430   clock reconvergence pessimism
+                                  1.902806   20.161236   library hold time
+                                             20.161236   data required time
+---------------------------------------------------------------------------------------------
+                                             20.161236   data required time
+                                            -18.726587   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.434648   slack (VIOLATED)
+
+
+Startpoint: _23674_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23816_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.949305   15.949305 ^ clk (in)
+                                                         clk (net)
+                     24.349613    0.000000   15.949305 ^ _23674_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.003519    0.031957    2.603368   18.552673 v _23674_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[320] (net)
+                      0.031957    0.000005   18.552679 v _20028_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001892    0.030544    0.132003   18.684681 v _20028_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01774_ (net)
+                      0.030544    0.000002   18.684683 v _23816_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.684683   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.963493   17.963493 ^ clk (in)
+                                                         clk (net)
+                     24.362469    0.000000   17.963493 ^ _23816_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.213491   clock uncertainty
+                                  0.000000   18.213491   clock reconvergence pessimism
+                                  1.903565   20.117058   library hold time
+                                             20.117058   data required time
+---------------------------------------------------------------------------------------------
+                                             20.117058   data required time
+                                            -18.684683   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.432374   slack (VIOLATED)
+
+
+Startpoint: _23675_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23817_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   15.949146   15.949146 ^ clk (in)
+                                                         clk (net)
+                     24.349609    0.000000   15.949146 ^ _23675_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.003644    0.032451    2.603862   18.553009 v _23675_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[321] (net)
+                      0.032451    0.000007   18.553015 v _20029_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001817    0.030194    0.131781   18.684797 v _20029_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01775_ (net)
+                      0.030194    0.000002   18.684797 v _23817_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.684797   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   17.963478   17.963478 ^ clk (in)
+                                                         clk (net)
+                     24.362469    0.000000   17.963478 ^ _23817_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.213478   clock uncertainty
+                                  0.000000   18.213478   clock reconvergence pessimism
+                                  1.903649   20.117126   library hold time
+                                             20.117126   data required time
+---------------------------------------------------------------------------------------------
+                                             20.117126   data required time
+                                            -18.684797   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.432328   slack (VIOLATED)
+
+
+Startpoint: _24964_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24894_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.330109   16.330109 ^ clk (in)
+                                                         clk (net)
+                     24.367819    0.000000   16.330109 ^ _24964_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.009922    0.056243    2.629795   18.959904 v _24964_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[322] (net)
+                      0.056243    0.000162   18.960066 v _21759_/B (sky130_fd_sc_hd__and2_1)
+     1    0.002179    0.031873    0.143771   19.103838 v _21759_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02736_ (net)
+                      0.031873    0.000005   19.103842 v _24894_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.103842   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.379133   18.379133 ^ clk (in)
+                                                         clk (net)
+                     24.396347    0.000000   18.379133 ^ _24894_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.629133   clock uncertainty
+                                  0.000000   18.629133   clock reconvergence pessimism
+                                  1.905872   20.535006   library hold time
+                                             20.535006   data required time
+---------------------------------------------------------------------------------------------
+                                             20.535006   data required time
+                                            -19.103842   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.431163   slack (VIOLATED)
+
+
+Startpoint: _23783_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _23869_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.052732   16.052732 ^ clk (in)
+                                                         clk (net)
+                     24.352608    0.000000   16.052732 ^ _23783_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     3    0.021352    0.119432    2.665759   18.718493 v _23783_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_enc.u_core.K[428] (net)
+                      0.119432    0.001183   18.719675 v _20052_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001920    0.032102    0.169919   18.889595 v _20052_/X (sky130_fd_sc_hd__and2_1)
+                                                         _01798_ (net)
+                      0.032102    0.000004   18.889599 v _23869_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             18.889599   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.166067   18.166067 ^ clk (in)
+                                                         clk (net)
+                     24.376446    0.000000   18.166067 ^ _23869_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.416065   clock uncertainty
+                                  0.000000   18.416065   clock reconvergence pessimism
+                                  1.904276   20.320341   library hold time
+                                             20.320341   data required time
+---------------------------------------------------------------------------------------------
+                                             20.320341   data required time
+                                            -18.889599   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.430744   slack (VIOLATED)
+
+
+Startpoint: _25046_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24980_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.321438   16.321438 ^ clk (in)
+                                                         clk (net)
+                     24.367184    0.000000   16.321438 ^ _25046_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.009554    0.054170    2.628482   18.949919 v _25046_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[243] (net)
+                      0.054170    0.000238   18.950157 v _21841_/B (sky130_fd_sc_hd__and2_1)
+     1    0.004108    0.039346    0.152751   19.102909 v _21841_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02813_ (net)
+                      0.039346    0.000044   19.102953 v _24980_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.102953   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.379154   18.379154 ^ clk (in)
+                                                         clk (net)
+                     24.396349    0.000000   18.379154 ^ _24980_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.629154   clock uncertainty
+                                  0.000000   18.629154   clock reconvergence pessimism
+                                  1.904089   20.533243   library hold time
+                                             20.533243   data required time
+---------------------------------------------------------------------------------------------
+                                             20.533243   data required time
+                                            -19.102953   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -1.430291   slack (VIOLATED)
+
+
+Startpoint: _24976_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _24906_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   16.328722   16.328722 ^ clk (in)
+                                                         clk (net)
+                     24.367716    0.000000   16.328722 ^ _24976_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.012960    0.073042    2.639730   18.968452 v _24976_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                         u_dec.K[334] (net)
+                      0.073042    0.000433   18.968885 v _21771_/B (sky130_fd_sc_hd__and2_1)
+     1    0.001913    0.030686    0.149621   19.118505 v _21771_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02748_ (net)
+                      0.030686    0.000002   19.118507 v _24906_/D (sky130_fd_sc_hd__dfxtp_1)
+                                             19.118507   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+  3267    8.449445   24.347706   18.389063   18.389063 ^ clk (in)
+                                                         clk (net)
+                     24.397409    0.000000   18.389063 ^ _24906_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.250000   18.639063   clock uncertainty
+
+... [103201 lines cut by collect_pd.py; full file: runs/pnr_v4/31-openroad-stamidpnr/openroad-stamidpnr.log] ...
+
+[hold reg-reg] _24238_/Q -> _23159_/D : -0.907864
+[hold reg-reg] _22469_/Q -> _22489_/D : -0.907797
+[hold reg-reg] _23608_/Q -> _22417_/D : -0.907633
+[hold reg-reg] _24234_/Q -> _23155_/D : -0.907583
+[hold reg-reg] _23499_/Q -> _23561_/D : -0.907576
+[hold reg-reg] _23228_/Q -> _23218_/D : -0.907532
+[hold reg-reg] _22479_/Q -> _22529_/D : -0.907425
+[hold reg-reg] _23274_/Q -> _23343_/D : -0.907306
+[hold reg-reg] _24622_/Q -> _24630_/D : -0.907304
+[hold reg-reg] _24225_/Q -> _23146_/D : -0.907271
+[hold reg-reg] _22640_/Q -> _23106_/D : -0.906962
+[hold reg-reg] _24338_/Q -> _24319_/D : -0.906697
+[hold reg-reg] _24273_/Q -> _23194_/D : -0.906502
+[hold reg-reg] _23911_/Q -> _23381_/D : -0.906095
+[hold reg-reg] _24940_/Q -> _23850_/D : -0.906068
+[hold reg-reg] _24621_/Q -> _24629_/D : -0.905819
+[hold reg-reg] _25037_/Q -> _23317_/D : -0.905676
+[hold reg-reg] _22851_/Q -> _25469_/D : -0.905665
+[hold reg-reg] _24146_/Q -> _24147_/D : -0.905615
+[hold reg-reg] _23846_/Q -> _24773_/D : -0.905381
+[hold reg-reg] _24272_/Q -> _23193_/D : -0.905033
+[hold reg-reg] _23626_/Q -> _23688_/D : -0.904658
+[hold reg-reg] _22353_/Q -> _22579_/D : -0.904603
+[hold reg-reg] _23713_/Q -> _22998_/D : -0.904560
+[hold reg-reg] _22847_/Q -> _25465_/D : -0.904361
+[hold reg-reg] _24628_/Q -> _24636_/D : -0.904354
+[hold reg-reg] _22616_/Q -> _25303_/D : -0.904336
+[hold reg-reg] _24228_/Q -> _23149_/D : -0.904288
+[hold reg-reg] _22358_/Q -> _22597_/D : -0.904086
+[hold reg-reg] _23733_/Q -> _22978_/D : -0.903832
+[hold reg-reg] _24470_/Q -> _24654_/D : -0.903665
+[hold reg-reg] _22928_/Q -> _22931_/D : -0.903182
+[hold reg-reg] _22476_/Q -> _22620_/D : -0.903050
+[hold reg-reg] _23081_/Q -> _23011_/D : -0.902954
+[hold reg-reg] _24788_/Q -> _25283_/D : -0.902661
+[hold reg-reg] _23081_/Q -> _23009_/D : -0.902508
+[hold reg-reg] _22495_/Q -> _22501_/D : -0.902420
+[hold reg-reg] _22367_/Q -> _22988_/D : -0.902308
+[hold reg-reg] _25195_/Q -> _22587_/D : -0.902237
+[hold reg-reg] _22737_/Q -> _24433_/D : -0.902009
+[hold reg-reg] _22821_/Q -> _22687_/D : -0.901979
+[hold reg-reg] _25373_/Q -> _23102_/D : -0.901867
+[hold reg-reg] _23620_/Q -> _23682_/D : -0.901846
+[hold reg-reg] _22625_/Q -> _25300_/D : -0.901808
+[hold reg-reg] _24582_/Q -> _24590_/D : -0.901373
+[hold reg-reg] _24354_/Q -> _24335_/D : -0.901329
+[hold reg-reg] _23584_/Q -> _23265_/D : -0.901231
+[hold reg-reg] _22582_/Q -> _22449_/D : -0.900975
+[hold reg-reg] _24355_/Q -> _24336_/D : -0.900846
+[hold reg-reg] _22393_/Q -> _22493_/D : -0.900734
+[hold reg-reg] _22396_/Q -> _22589_/D : -0.900480
+[hold reg-reg] _24642_/Q -> _24650_/D : -0.900439
+[hold reg-reg] _22624_/Q -> _25299_/D : -0.900410
+[hold reg-reg] _24817_/Q -> _24718_/D : -0.900249
+[hold reg-reg] _22450_/Q -> _24464_/D : -0.900208
+[hold reg-reg] _23923_/Q -> _23393_/D : -0.899631
+[hold reg-reg] _24072_/Q -> _25597_/D : -0.899528
+[hold reg-reg] _24476_/Q -> _23835_/D : -0.899419
+[hold reg-reg] _24267_/Q -> _24268_/D : -0.899416
+[hold reg-reg] _25374_/Q -> _23086_/D : -0.899245
+[hold reg-reg] _23411_/Q -> _24360_/D : -0.899227
+[hold reg-reg] _24268_/Q -> _23189_/D : -0.898652
+[hold reg-reg] _23301_/Q -> _24690_/D : -0.898510
+[hold reg-reg] _22478_/Q -> _22533_/D : -0.898471
+[hold reg-reg] _24605_/Q -> _24613_/D : -0.898371
+[hold reg-reg] _24506_/Q -> _24534_/D : -0.898361
+[hold reg-reg] _22729_/Q -> _24425_/D : -0.898034
+[hold reg-reg] _23625_/Q -> _23687_/D : -0.897963
+[hold reg-reg] _22581_/Q -> _22453_/D : -0.897183
+[hold reg-reg] _24617_/Q -> _24625_/D : -0.897000
+[hold reg-reg] _24232_/Q -> _24233_/D : -0.896511
+[hold reg-reg] _24245_/Q -> _24246_/D : -0.896101
+[hold reg-reg] _24183_/Q -> _24184_/D : -0.895948
+[hold reg-reg] _24363_/Q -> _24377_/D : -0.895771
+[hold reg-reg] _24612_/Q -> _24620_/D : -0.895518
+[hold reg-reg] _24307_/Q -> _24703_/D : -0.895495
+[hold reg-reg] _22946_/Q -> _23003_/D : -0.894882
+[hold reg-reg] _24602_/Q -> _24610_/D : -0.894792
+[hold reg-reg] _24296_/Q -> _22373_/D : -0.894493
+[hold reg-reg] _23419_/Q -> _24035_/D : -0.894081
+[hold reg-reg] _24308_/Q -> _24704_/D : -0.893911
+[hold reg-reg] _24243_/Q -> _24244_/D : -0.893632
+[hold reg-reg] _24614_/Q -> _24622_/D : -0.893589
+[hold reg-reg] _24229_/Q -> _24230_/D : -0.893497
+[hold reg-reg] _24469_/Q -> _24502_/D : -0.893312
+[hold reg-reg] _22994_/Q -> _22940_/D : -0.893284
+[hold reg-reg] _25373_/Q -> _23101_/D : -0.893218
+[hold reg-reg] _24604_/Q -> _24612_/D : -0.893120
+[hold reg-reg] _22609_/Q -> _22513_/D : -0.892916
+[hold reg-reg] _22509_/Q -> _22950_/D : -0.892882
+[hold reg-reg] _23619_/Q -> _23681_/D : -0.892827
+[hold reg-reg] _23511_/Q -> _23657_/D : -0.892806
+[hold reg-reg] _24789_/Q -> _25284_/D : -0.892760
+[hold reg-reg] _23006_/Q -> _22410_/D : -0.892749
+[hold reg-reg] _24272_/Q -> _24273_/D : -0.892664
+[hold reg-reg] _24163_/Q -> _24164_/D : -0.892614
+[hold reg-reg] _23782_/Q -> _22548_/D : -0.892227
+[hold reg-reg] _24675_/Q -> _23957_/D : -0.892189
+[hold reg-reg] _24258_/Q -> _24259_/D : -0.892175
+[hold reg-reg] _22395_/Q -> _22605_/D : -0.892058
+[hold reg-reg] _25409_/Q -> _22654_/D : -0.891930
+[hold reg-reg] _24271_/Q -> _24272_/D : -0.891859
+[hold reg-reg] _22511_/Q -> _23094_/D : -0.891566
+[hold reg-reg] _23459_/Q -> _23521_/D : -0.891046
+[hold reg-reg] _22391_/Q -> _22426_/D : -0.890994
+[hold reg-reg] _22580_/Q -> _22498_/D : -0.890818
+[hold reg-reg] _24266_/Q -> _24267_/D : -0.890653
+[hold reg-reg] _24306_/Q -> _24702_/D : -0.890520
+[hold reg-reg] _24587_/Q -> _24595_/D : -0.889980
+[hold reg-reg] _24344_/Q -> _24740_/D : -0.889891
+[hold reg-reg] _24071_/Q -> _25598_/D : -0.889846
+[hold reg-reg] _24341_/Q -> _24737_/D : -0.889560
+[hold reg-reg] _22596_/Q -> _22457_/D : -0.889518
+[hold reg-reg] _22362_/Q -> _22431_/D : -0.889413
+[hold reg-reg] _23114_/Q -> _22695_/D : -0.889404
+[hold reg-reg] _24256_/Q -> _23177_/D : -0.889157
+[hold reg-reg] _22655_/Q -> _23017_/D : -0.889154
+[hold reg-reg] _24809_/Q -> _24706_/D : -0.889111
+[hold reg-reg] _22528_/Q -> _23237_/D : -0.889019
+[hold reg-reg] _23791_/Q -> _23877_/D : -0.889003
+[hold reg-reg] _22488_/Q -> _22679_/D : -0.888882
+[hold reg-reg] _24603_/Q -> _24611_/D : -0.888823
+[hold reg-reg] _22444_/Q -> _22528_/D : -0.888573
+[hold reg-reg] _24787_/Q -> _25282_/D : -0.888250
+[hold reg-reg] _24311_/Q -> _24707_/D : -0.888143
+[hold reg-reg] _24345_/Q -> _24741_/D : -0.888043
+[hold reg-reg] _23381_/Q -> _22799_/D : -0.887942
+[hold reg-reg] _24326_/Q -> _24722_/D : -0.887775
+[hold reg-reg] _23445_/Q -> _25461_/D : -0.887692
+[hold reg-reg] _24325_/Q -> _24721_/D : -0.887546
+[hold reg-reg] _24676_/Q -> _23958_/D : -0.887436
+[hold reg-reg] _24242_/Q -> _24243_/D : -0.887432
+[hold reg-reg] _24214_/Q -> _23135_/D : -0.887356
+[hold reg-reg] _24938_/Q -> _24800_/D : -0.887221
+[hold reg-reg] _23628_/Q -> _22413_/D : -0.887196
+[hold reg-reg] _24228_/Q -> _24229_/D : -0.887107
+[hold reg-reg] _25441_/Q -> _22635_/D : -0.886997
+[hold reg-reg] _23066_/Q -> _22990_/D : -0.886784
+[hold reg-reg] _22822_/Q -> _22688_/D : -0.886770
+[hold reg-reg] _24468_/Q -> _24506_/D : -0.886711
+[hold reg-reg] _24790_/Q -> _25285_/D : -0.886653
+[hold reg-reg] _24331_/Q -> _24727_/D : -0.886599
+[hold reg-reg] _22823_/Q -> _22689_/D : -0.886489
+[hold reg-reg] _24284_/Q -> _24680_/D : -0.886306
+[hold reg-reg] _24613_/Q -> _24621_/D : -0.886281
+[hold reg-reg] _25118_/Q -> _23235_/D : -0.886105
+[hold reg-reg] _23299_/Q -> _23291_/D : -0.886077
+[hold reg-reg] _23419_/Q -> _24554_/D : -0.885649
+[hold reg-reg] _24583_/Q -> _24591_/D : -0.885638
+[hold reg-reg] _22452_/Q -> _22681_/D : -0.885368
+[hold reg-reg] _24266_/Q -> _23187_/D : -0.885338
+[hold reg-reg] _23131_/Q -> _23132_/D : -0.885287
+[hold reg-reg] _22827_/Q -> _22693_/D : -0.885267
+[hold reg-reg] _25320_/Q -> _22786_/D : -0.885262
+[hold reg-reg] _22445_/Q -> _22672_/D : -0.885214
+[hold reg-reg] _22826_/Q -> _22692_/D : -0.885064
+[hold reg-reg] _23419_/Q -> _24563_/D : -0.884945
+[hold reg-reg] _23301_/Q -> _24691_/D : -0.884929
+[hold reg-reg] _23569_/Q -> _23635_/D : -0.884912
+[hold reg-reg] _22820_/Q -> _22686_/D : -0.884851
+[hold reg-reg] _22824_/Q -> _22690_/D : -0.884658
+[hold reg-reg] _22626_/Q -> _25301_/D : -0.884555
+[hold reg-reg] _24685_/Q -> _23967_/D : -0.884132
+[hold reg-reg] _23301_/Q -> _24750_/D : -0.884119
+[hold reg-reg] _24720_/Q -> _24002_/D : -0.884075
+[hold reg-reg] _22993_/Q -> _22556_/D : -0.884070
+[hold reg-reg] _23301_/Q -> _24751_/D : -0.883739
+[hold reg-reg] _25292_/Q -> _24499_/D : -0.883635
+[hold reg-reg] _24365_/Q -> _24373_/D : -0.883208
+[hold reg-reg] _23618_/Q -> _23680_/D : -0.883103
+[hold reg-reg] _22989_/Q -> _22554_/D : -0.883059
+[hold reg-reg] _23005_/Q -> _22561_/D : -0.882448
+[hold reg-reg] _25312_/Q -> _22778_/D : -0.882348
+[hold reg-reg] _24327_/Q -> _24723_/D : -0.882150
+[hold reg-reg] _24216_/Q -> _24217_/D : -0.881991
+[hold reg-reg] _24285_/Q -> _24681_/D : -0.881913
+[hold reg-reg] _24329_/Q -> _24725_/D : -0.881464
+[hold reg-reg] _23526_/Q -> _25393_/D : -0.881286
+[hold reg-reg] _24932_/Q -> _24387_/D : -0.881251
+[hold reg-reg] _24261_/Q -> _24262_/D : -0.880663
+[hold reg-reg] _24479_/Q -> _22615_/D : -0.880487
+[hold reg-reg] _24416_/Q -> _22405_/D : -0.880194
+[hold reg-reg] _25103_/Q -> _23312_/D : -0.879904
+[hold reg-reg] _22825_/Q -> _22691_/D : -0.879883
+[hold reg-reg] _23484_/Q -> _23546_/D : -0.879632
+[hold reg-reg] _24247_/Q -> _24248_/D : -0.879597
+[hold reg-reg] _22447_/Q -> _22603_/D : -0.879556
+[hold reg-reg] _22851_/Q -> _25471_/D : -0.879446
+[hold reg-reg] _24236_/Q -> _24237_/D : -0.879419
+[hold reg-reg] _24219_/Q -> _24220_/D : -0.879339
+[hold reg-reg] _22355_/Q -> _22537_/D : -0.879188
+[hold reg-reg] _24237_/Q -> _24238_/D : -0.878853
+[hold reg-reg] _24218_/Q -> _24219_/D : -0.878552
+[hold reg-reg] _24817_/Q -> _25307_/D : -0.878442
+[hold reg-reg] _24292_/Q -> _24688_/D : -0.878245
+[hold reg-reg] _23421_/Q -> _23410_/D : -0.877872
+[hold reg-reg] _22475_/Q -> _22632_/D : -0.877710
+[hold reg-reg] _23419_/Q -> _24555_/D : -0.877444
+[hold reg-reg] _25270_/Q -> _22487_/D : -0.877224
+[hold reg-reg] _22617_/Q -> _24760_/D : -0.877149
+[hold reg-reg] _25037_/Q -> _23316_/D : -0.877098
+[hold reg-reg] _22481_/Q -> _22671_/D : -0.876899
+[hold reg-reg] _22847_/Q -> _25464_/D : -0.876506
+[hold reg-reg] _23485_/Q -> _23547_/D : -0.876437
+[hold reg-reg] _22607_/Q -> _22462_/D : -0.876243
+[hold reg-reg] _24274_/Q -> _23195_/D : -0.876133
+[hold reg-reg] _23773_/Q -> _23024_/D : -0.876129
+[hold reg-reg] _22883_/Q -> _25500_/D : -0.875964
+[hold reg-reg] _25341_/Q -> _22807_/D : -0.875778
+[hold reg-reg] _24220_/Q -> _24221_/D : -0.875712
+[hold reg-reg] _25280_/Q -> _22439_/D : -0.875669
+[hold reg-reg] _24584_/Q -> _24592_/D : -0.875662
+[hold reg-reg] _24689_/Q -> _23971_/D : -0.874913
+[hold reg-reg] _25461_/Q -> _23651_/D : -0.874875
+[hold reg-reg] _25355_/Q -> _22821_/D : -0.874842
+[hold reg-reg] _24224_/Q -> _24225_/D : -0.874671
+[hold reg-reg] _23461_/Q -> _23523_/D : -0.874651
+[hold reg-reg] _24298_/Q -> _24694_/D : -0.874440
+[hold reg-reg] _23846_/Q -> _25317_/D : -0.874374
+[hold reg-reg] _24842_/Q -> _24743_/D : -0.874294
+[hold reg-reg] _22891_/Q -> _25508_/D : -0.874268
+[hold reg-reg] _23585_/Q -> _23261_/D : -0.874113
+[hold reg-reg] _25195_/Q -> _22588_/D : -0.873785
+[hold reg-reg] _24382_/Q -> _22626_/D : -0.872955
+[hold reg-reg] _24590_/Q -> _24598_/D : -0.872952
+[hold reg-reg] _23419_/Q -> _24571_/D : -0.872857
+[hold reg-reg] _22469_/Q -> _22491_/D : -0.872852
+[hold reg-reg] _24253_/Q -> _24254_/D : -0.872751
+[hold reg-reg] _24466_/Q -> _24670_/D : -0.872701
+[hold reg-reg] _24238_/Q -> _24239_/D : -0.872529
+[hold reg-reg] _24852_/Q -> _24753_/D : -0.872191
+[hold reg-reg] _24588_/Q -> _24596_/D : -0.872161
+[hold reg-reg] _24952_/Q -> _24500_/D : -0.871555
+[hold reg-reg] _24287_/Q -> _24683_/D : -0.871513
+[hold reg-reg] _22528_/Q -> _23239_/D : -0.871125
+[hold reg-reg] _24225_/Q -> _24226_/D : -0.871015
+[hold reg-reg] _24016_/Q -> _22575_/D : -0.870966
+[hold reg-reg] _23070_/Q -> _22992_/D : -0.870791
+[hold reg-reg] _24598_/Q -> _24606_/D : -0.870452
+[hold reg-reg] _23114_/Q -> _23293_/D : -0.870408
+[hold reg-reg] _23998_/Q -> _25205_/D : -0.870159
+[hold reg-reg] _24313_/Q -> _24709_/D : -0.869834
+[hold reg-reg] _23031_/Q -> _23392_/D : -0.869671
+[hold reg-reg] _23259_/Q -> _23341_/D : -0.869648
+[hold reg-reg] _24017_/Q -> _23422_/D : -0.869592
+[hold reg-reg] _25349_/Q -> _22815_/D : -0.869360
+[hold reg-reg] _23773_/Q -> _23023_/D : -0.869296
+[hold reg-reg] _24288_/Q -> _24684_/D : -0.869084
+[hold reg-reg] _24276_/Q -> _23197_/D : -0.868907
+[hold reg-reg] _24673_/Q -> _24529_/D : -0.868830
+[hold reg-reg] _24276_/Q -> _24277_/D : -0.868795
+[hold reg-reg] _24390_/Q -> _24460_/D : -0.868496
+[hold reg-reg] _24340_/Q -> _24736_/D : -0.868390
+[hold reg-reg] _25375_/Q -> _23069_/D : -0.868388
+[hold reg-reg] _23489_/Q -> _23551_/D : -0.868031
+[hold reg-reg] _23260_/Q -> _23337_/D : -0.868015
+[hold reg-reg] _24214_/Q -> _24215_/D : -0.867743
+[hold reg-reg] _24223_/Q -> _24224_/D : -0.867390
+[hold reg-reg] _24788_/Q -> _23973_/D : -0.867251
+[hold reg-reg] _23488_/Q -> _23550_/D : -0.867116
+[hold reg-reg] _25441_/Q -> _22637_/D : -0.867104
+[hold reg-reg] _24349_/Q -> _24745_/D : -0.866951
+[hold reg-reg] _22679_/Q -> _23249_/D : -0.866693
+[hold reg-reg] _22505_/Q -> _22340_/D : -0.866514
+[hold reg-reg] _24309_/Q -> _24705_/D : -0.866203
+[hold reg-reg] _23486_/Q -> _23548_/D : -0.865805
+[hold reg-reg] _22382_/Q -> _22568_/D : -0.865727
+[hold reg-reg] _24342_/Q -> _24738_/D : -0.865050
+[hold reg-reg] _24330_/Q -> _24726_/D : -0.864937
+[hold reg-reg] _23582_/Q -> _23648_/D : -0.864839
+[hold reg-reg] _23029_/Q -> _23360_/D : -0.864691
+[hold reg-reg] _23842_/Q -> _25321_/D : -0.864510
+[hold reg-reg] _23373_/Q -> _22791_/D : -0.864237
+[hold reg-reg] _22457_/Q -> _22570_/D : -0.864118
+[hold reg-reg] _22453_/Q -> _23232_/D : -0.863507
+[hold reg-reg] _22919_/Q -> _22920_/D : -0.863400
+[hold reg-reg] _22357_/Q -> _22612_/D : -0.863286
+[hold reg-reg] _25462_/Q -> _23652_/D : -0.863112
+[hold reg-reg] _24654_/Q -> _25330_/D : -0.863020
+[hold reg-reg] _23732_/Q -> _22980_/D : -0.862935
+[hold reg-reg] _25463_/Q -> _23653_/D : -0.862618
+[hold reg-reg] _24719_/Q -> _24001_/D : -0.862515
+[hold reg-reg] _24851_/Q -> _24752_/D : -0.862242
+[hold reg-reg] _22606_/Q -> _22466_/D : -0.862164
+[hold reg-reg] _23242_/Q -> _23345_/D : -0.862134
+[hold reg-reg] _24872_/Q -> _24791_/D : -0.862048
+[hold reg-reg] _23419_/Q -> _24034_/D : -0.862038
+[hold reg-reg] _22537_/Q -> _22476_/D : -0.861991
+[hold reg-reg] _24254_/Q -> _23175_/D : -0.861476
+[hold reg-reg] _23660_/Q -> _23078_/D : -0.861391
+[hold reg-reg] _23017_/Q -> _22562_/D : -0.861144
+[hold reg-reg] _22920_/Q -> _22921_/D : -0.860947
+[hold reg-reg] _23782_/Q -> _22547_/D : -0.860723
+[hold reg-reg] _22577_/Q -> _22516_/D : -0.860370
+[hold reg-reg] _23855_/Q -> _23936_/D : -0.860336
+[hold reg-reg] _22361_/Q -> _22436_/D : -0.860048
+[hold reg-reg] _24328_/Q -> _24724_/D : -0.859998
+[hold reg-reg] _24841_/Q -> _24742_/D : -0.859659
+[hold reg-reg] _22400_/Q -> _22517_/D : -0.859311
+[hold reg-reg] _23419_/Q -> _24042_/D : -0.859275
+[hold reg-reg] _25442_/Q -> _25368_/D : -0.859144
+[hold reg-reg] _22491_/Q -> _22631_/D : -0.859091
+[hold reg-reg] _23061_/Q -> _23352_/D : -0.858837
+[hold reg-reg] _23487_/Q -> _23549_/D : -0.858551
+[hold reg-reg] _24343_/Q -> _24739_/D : -0.858398
+[hold reg-reg] _22353_/Q -> _22578_/D : -0.858364
+[hold reg-reg] _23063_/Q -> _23384_/D : -0.858357
+[hold reg-reg] _23062_/Q -> _23368_/D : -0.857876
+[hold reg-reg] _23133_/Q -> _23134_/D : -0.857629
+[hold reg-reg] _22639_/Q -> _22946_/D : -0.857609
+[hold reg-reg] _22636_/Q -> _23108_/D : -0.857472
+[hold reg-reg] _22565_/Q -> _22492_/D : -0.857359
+[hold reg-reg] _24274_/Q -> _24275_/D : -0.857044
+[hold reg-reg] _23358_/Q -> _22776_/D : -0.856865
+[hold reg-reg] _24472_/Q -> _24664_/D : -0.856717
+[hold reg-reg] _23101_/Q -> _23013_/D : -0.856604
+[hold reg-reg] _25441_/Q -> _22636_/D : -0.856465
+[hold reg-reg] _24350_/Q -> _24746_/D : -0.856375
+[hold reg-reg] _22358_/Q -> _22599_/D : -0.856295
+[hold reg-reg] _22590_/Q -> _22451_/D : -0.856009
+[hold reg-reg] _24348_/Q -> _24744_/D : -0.855771
+[hold reg-reg] _23411_/Q -> _22929_/D : -0.855735
+[hold reg-reg] _24599_/Q -> _24607_/D : -0.855579
+[hold reg-reg] _23046_/Q -> _23372_/D : -0.855435
+[hold reg-reg] _22367_/Q -> _22985_/D : -0.855394
+[hold reg-reg] _24871_/Q -> _25361_/D : -0.855307
+[hold reg-reg] _22398_/Q -> _22565_/D : -0.854891
+[hold reg-reg] _23317_/Q -> _23852_/D : -0.854529
+[hold reg-reg] _23021_/Q -> _23406_/D : -0.854504
+[hold reg-reg] _25460_/Q -> _23650_/D : -0.854230
+[hold reg-reg] _24657_/Q -> _25333_/D : -0.854190
+[hold reg-reg] _22445_/Q -> _22674_/D : -0.853762
+[hold reg-reg] _23733_/Q -> _22977_/D : -0.853561
+[hold reg-reg] _22359_/Q -> _22594_/D : -0.853470
+[hold reg-reg] _22355_/Q -> _22540_/D : -0.853326
+[hold reg-reg] _23038_/Q -> _23374_/D : -0.853234
+[hold reg-reg] _25118_/Q -> _23234_/D : -0.852941
+[hold reg-reg] _23030_/Q -> _23376_/D : -0.852641
+[hold reg-reg] _23713_/Q -> _22999_/D : -0.852420
+[hold reg-reg] _22590_/Q -> _22452_/D : -0.851937
+[hold reg-reg] _24352_/Q -> _24748_/D : -0.851928
+[hold reg-reg] _24351_/Q -> _24747_/D : -0.851907
+[hold reg-reg] _22658_/Q -> _22970_/D : -0.851825
+[hold reg-reg] _24383_/Q -> _22616_/D : -0.851468
+[hold reg-reg] _22471_/Q -> _22483_/D : -0.851154
+[hold reg-reg] _22591_/Q -> _22447_/D : -0.850930
+[hold reg-reg] _24796_/Q -> _24693_/D : -0.850632
+[hold reg-reg] _23660_/Q -> _23077_/D : -0.850452
+[hold reg-reg] _24389_/Q -> _24692_/D : -0.850230
+[hold reg-reg] _24868_/Q -> _25358_/D : -0.850164
+[hold reg-reg] _22413_/Q -> _23014_/D : -0.850129
+[hold reg-reg] _24286_/Q -> _24682_/D : -0.849475
+[hold reg-reg] _23082_/Q -> _22994_/D : -0.849457
+[hold reg-reg] _24335_/Q -> _24731_/D : -0.849388
+[hold reg-reg] _23579_/Q -> _23645_/D : -0.848809
+[hold reg-reg] _22364_/Q -> _22343_/D : -0.848733
+[hold reg-reg] _22655_/Q -> _23019_/D : -0.848729
+[hold reg-reg] _23016_/Q -> _23039_/D : -0.848715
+[hold reg-reg] _23242_/Q -> _23344_/D : -0.848685
+[hold reg-reg] _25456_/Q -> _22647_/D : -0.848543
+[hold reg-reg] _25280_/Q -> _22438_/D : -0.848436
+[hold reg-reg] _23039_/Q -> _23390_/D : -0.848125
+[hold reg-reg] _24658_/Q -> _25334_/D : -0.847958
+[hold reg-reg] _24332_/Q -> _24728_/D : -0.847599
+[hold reg-reg] _22592_/Q -> _22443_/D : -0.847141
+[hold reg-reg] _22462_/Q -> _22670_/D : -0.847031
+[hold reg-reg] _24678_/Q -> _23960_/D : -0.846837
+[hold reg-reg] _22454_/Q -> _23109_/D : -0.846748
+[hold reg-reg] _22641_/Q -> _23089_/D : -0.846571
+[hold reg-reg] _23055_/Q -> _23386_/D : -0.846329
+[hold reg-reg] _24586_/Q -> _24594_/D : -0.846251
+[hold reg-reg] _24733_/Q -> _24015_/D : -0.846219
+[hold reg-reg] _24661_/Q -> _25337_/D : -0.846045
+[hold reg-reg] _24477_/Q -> _23831_/D : -0.845914
+[hold reg-reg] _23032_/Q -> _23408_/D : -0.845390
+[hold reg-reg] _23415_/Q -> _23646_/D : -0.845285
+[hold reg-reg] _23042_/Q -> _23373_/D : -0.845249
+[hold reg-reg] _24290_/Q -> _24686_/D : -0.844304
+[hold reg-reg] _23081_/Q -> _23012_/D : -0.844000
+[hold reg-reg] _22454_/Q -> _23112_/D : -0.843666
+[hold reg-reg] _24732_/Q -> _24014_/D : -0.843608
+[hold reg-reg] _25199_/Q -> _22523_/D : -0.843368
+[hold reg-reg] _22351_/Q -> _22607_/D : -0.843258
+[hold reg-reg] _23581_/Q -> _23647_/D : -0.843123
+[hold reg-reg] _23836_/Q -> _24779_/D : -0.842974
+[hold reg-reg] _22592_/Q -> _22444_/D : -0.842945
+[hold reg-reg] _24363_/Q -> _24381_/D : -0.842622
+[hold reg-reg] _24787_/Q -> _23972_/D : -0.842590
+[hold reg-reg] _24852_/Q -> _25342_/D : -0.842102
+[hold reg-reg] _24717_/Q -> _23999_/D : -0.841988
+[hold reg-reg] _25270_/Q -> _22486_/D : -0.841316
+[hold reg-reg] _23044_/Q -> _23405_/D : -0.840529
+[hold reg-reg] _24278_/Q -> _24674_/D : -0.839989
+[hold reg-reg] _22675_/Q -> _22952_/D : -0.839600
+[hold reg-reg] _25509_/Q -> _25420_/D : -0.839504
+[hold reg-reg] _22618_/Q -> _24761_/D : -0.839403
+[hold reg-reg] _25391_/Q -> _23066_/D : -0.839396
+[hold reg-reg] _24715_/Q -> _23997_/D : -0.839110
+[hold reg-reg] _23064_/Q -> _23400_/D : -0.839037
+[hold reg-reg] _23043_/Q -> _23389_/D : -0.838933
+[hold reg-reg] _24291_/Q -> _24687_/D : -0.838606
+[hold reg-reg] _24601_/Q -> _24609_/D : -0.838579
+[hold reg-reg] _23025_/Q -> _23361_/D : -0.838298
+[hold reg-reg] _22455_/Q -> _22634_/D : -0.838147
+[hold reg-reg] _23037_/Q -> _23358_/D : -0.837804
+[hold reg-reg] _23059_/Q -> _24561_/D : -0.837222
+[hold reg-reg] _22845_/Q -> _25530_/D : -0.837185
+[hold reg-reg] _24339_/Q -> _24735_/D : -0.837062
+[hold reg-reg] _23841_/Q -> _24776_/D : -0.836341
+[hold reg-reg] _22443_/Q -> _22532_/D : -0.836168
+[hold reg-reg] _23341_/Q -> _24669_/D : -0.836167
+[hold reg-reg] _23054_/Q -> _23370_/D : -0.836080
+[hold reg-reg] _23974_/Q -> _22598_/D : -0.835851
+[hold reg-reg] _22349_/Q -> _22496_/D : -0.835787
+[hold reg-reg] _23348_/Q -> _22702_/D : -0.835753
+[hold reg-reg] _23050_/Q -> _23371_/D : -0.835509
+[hold reg-reg] _23706_/Q -> _23002_/D : -0.835186
+[hold reg-reg] _24353_/Q -> _24749_/D : -0.835103
+[hold reg-reg] _25459_/Q -> _25389_/D : -0.834666
+[hold reg-reg] _24418_/Q -> _22397_/D : -0.834429
+[hold reg-reg] _23138_/Q -> _25533_/D : -0.834396
+[hold reg-reg] _23162_/Q -> _25556_/D : -0.834303
+[hold reg-reg] _22560_/Q -> _22581_/D : -0.834211
+[hold reg-reg] _25456_/Q -> _22648_/D : -0.834049
+[hold reg-reg] _22357_/Q -> _22610_/D : -0.834010
+[hold reg-reg] _24677_/Q -> _23959_/D : -0.833937
+[hold reg-reg] _24870_/Q -> _25360_/D : -0.833861
+[hold reg-reg] _22871_/Q -> _25488_/D : -0.833635
+[hold reg-reg] _24093_/Q -> _25552_/D : -0.833589
+[hold reg-reg] _24016_/Q -> _22574_/D : -0.833476
+[hold reg-reg] _23066_/Q -> _22989_/D : -0.833046
+[hold reg-reg] _23570_/Q -> _23636_/D : -0.832829
+[hold reg-reg] _22845_/Q -> _25528_/D : -0.832765
+[hold reg-reg] _24869_/Q -> _25359_/D : -0.832610
+[hold reg-reg] _24803_/Q -> _24700_/D : -0.832596
+[hold reg-reg] _23000_/Q -> _23035_/D : -0.832348
+[hold reg-reg] _23067_/Q -> _22974_/D : -0.832294
+[hold reg-reg] _25374_/Q -> _23088_/D : -0.831975
+[hold reg-reg] _22356_/Q -> _22520_/D : -0.831754
+[hold reg-reg] _23024_/Q -> _23409_/D : -0.831696
+[hold reg-reg] _22485_/Q -> _22337_/D : -0.831683
+[hold reg-reg] _24670_/Q -> _25346_/D : -0.831484
+[hold reg-reg] _22637_/Q -> _23092_/D : -0.831024
+[hold reg-reg] _25270_/Q -> _22485_/D : -0.830516
+[hold reg-reg] _23125_/Q -> _22630_/D : -0.829566
+[hold reg-reg] _23017_/Q -> _22563_/D : -0.829386
+[hold reg-reg] _24591_/Q -> _24599_/D : -0.829358
+[hold reg-reg] _22607_/Q -> _22461_/D : -0.829225
+[hold reg-reg] _25409_/Q -> _22652_/D : -0.828866
+[hold reg-reg] _24467_/Q -> _24960_/D : -0.828408
+[hold reg-reg] _23100_/Q -> _22966_/D : -0.828214
+[hold reg-reg] _23347_/Q -> _22701_/D : -0.828031
+[hold reg-reg] _24669_/Q -> _25345_/D : -0.827912
+[hold reg-reg] _24662_/Q -> _25338_/D : -0.827782
+[hold reg-reg] _23190_/Q -> _25584_/D : -0.827686
+[hold reg-reg] _23350_/Q -> _22704_/D : -0.827585
+[hold reg-reg] _22580_/Q -> _22500_/D : -0.827351
+[hold reg-reg] _24833_/Q -> _24734_/D : -0.826949
+[hold reg-reg] _23378_/Q -> _22732_/D : -0.826846
+[hold reg-reg] _25030_/Q -> _24385_/D : -0.826706
+[hold reg-reg] _23052_/Q -> _23403_/D : -0.826599
+[hold reg-reg] _22452_/Q -> _22680_/D : -0.826573
+[hold reg-reg] _24470_/Q -> _24656_/D : -0.826093
+[hold reg-reg] _24700_/Q -> _23982_/D : -0.826056
+[hold reg-reg] _22540_/Q -> _22460_/D : -0.825912
+[hold reg-reg] _23026_/Q -> _23377_/D : -0.825832
+[hold reg-reg] _22479_/Q -> _22531_/D : -0.825764
+[hold reg-reg] _23510_/Q -> _23656_/D : -0.825716
+[hold reg-reg] _22606_/Q -> _22468_/D : -0.825567
+[hold reg-reg] _24699_/Q -> _23981_/D : -0.824985
+[hold reg-reg] _24802_/Q -> _24699_/D : -0.824803
+[hold reg-reg] _22635_/Q -> _22948_/D : -0.824679
+[hold reg-reg] _24941_/Q -> _23845_/D : -0.824569
+[hold reg-reg] _23383_/Q -> _22737_/D : -0.824562
+[hold reg-reg] _23513_/Q -> _23659_/D : -0.824478
+[hold reg-reg] _22589_/Q -> _22456_/D : -0.824322
+[hold reg-reg] _22456_/Q -> _22622_/D : -0.824201
+[hold reg-reg] _25199_/Q -> _22522_/D : -0.823883
+[hold reg-reg] _25281_/Q -> _25200_/D : -0.823352
+[hold reg-reg] _23082_/Q -> _22993_/D : -0.823244
+[hold reg-reg] _22656_/Q -> _23001_/D : -0.823073
+[hold reg-reg] _25459_/Q -> _25388_/D : -0.823022
+[hold reg-reg] _23845_/Q -> _24772_/D : -0.822803
+[hold reg-reg] _24701_/Q -> _23983_/D : -0.822791
+[hold reg-reg] _22951_/Q -> _22987_/D : -0.822419
+[hold reg-reg] _22464_/Q -> _22585_/D : -0.822046
+[hold reg-reg] _23902_/Q -> _24077_/D : -0.821940
+[hold reg-reg] _24673_/Q -> _25349_/D : -0.821590
+[hold reg-reg] _25600_/Q -> _25602_/D : -0.821316
+[hold reg-reg] _22386_/Q -> _22600_/D : -0.821252
+[hold reg-reg] _23114_/Q -> _22761_/D : -0.821240
+[hold reg-reg] _24665_/Q -> _25341_/D : -0.820920
+[hold reg-reg] _22511_/Q -> _23095_/D : -0.820847
+[hold reg-reg] _22539_/Q -> _22464_/D : -0.820766
+[hold reg-reg] _24589_/Q -> _24597_/D : -0.820760
+[hold reg-reg] _23056_/Q -> _23402_/D : -0.820759
+[hold reg-reg] _24958_/Q -> _25350_/D : -0.820396
+[hold reg-reg] _24600_/Q -> _24608_/D : -0.820371
+[hold reg-reg] _22396_/Q -> _22591_/D : -0.820338
+[hold reg-reg] _23273_/Q -> _24384_/D : -0.820075
+[hold reg-reg] _24506_/Q -> _25354_/D : -0.819693
+[hold reg-reg] _25119_/Q -> _25038_/D : -0.819504
+[hold reg-reg] _22612_/Q -> _22497_/D : -0.819272
+[hold reg-reg] _23611_/Q -> _22418_/D : -0.818604
+[hold reg-reg] _23081_/Q -> _23010_/D : -0.818174
+[hold reg-reg] _25200_/Q -> _25119_/D : -0.817787
+[hold reg-reg] _23802_/Q -> _23057_/D : -0.817133
+[hold reg-reg] _23469_/Q -> _25423_/D : -0.817048
+[hold reg-reg] _22599_/Q -> _22482_/D : -0.816979
+[hold reg-reg] _24667_/Q -> _25343_/D : -0.816739
+[hold reg-reg] _23362_/Q -> _22716_/D : -0.816629
+[hold reg-reg] _22430_/Q -> _22488_/D : -0.816602
+[hold reg-reg] _22392_/Q -> _22344_/D : -0.816531
+[hold reg-reg] _24487_/Q -> _24661_/D : -0.816456
+[hold reg-reg] _22350_/Q -> _22472_/D : -0.816055
+[hold reg-reg] _23349_/Q -> _22703_/D : -0.816000
+[hold reg-reg] _22591_/Q -> _22448_/D : -0.815703
+[hold reg-reg] _24800_/Q -> _24697_/D : -0.815479
+[hold reg-reg] _23689_/Q -> _22954_/D : -0.815369
+[hold reg-reg] _22360_/Q -> _22582_/D : -0.815037
+[hold reg-reg] _22913_/Q -> _22914_/D : -0.814794
+[hold reg-reg] _24509_/Q -> _25357_/D : -0.814651
+[hold reg-reg] _23842_/Q -> _24777_/D : -0.814534
+[hold reg-reg] _22929_/Q -> _22685_/D : -0.814470
+[hold reg-reg] _22891_/Q -> _25509_/D : -0.814435
+[hold reg-reg] _22394_/Q -> _22471_/D : -0.814385
+[hold reg-reg] _23583_/Q -> _23649_/D : -0.814023
+[hold reg-reg] _25574_/Q -> _25507_/D : -0.813945
+[hold reg-reg] _24471_/Q -> _24658_/D : -0.813012
+[hold reg-reg] _23319_/Q -> _24961_/D : -0.812962
+[hold reg-reg] _23885_/Q -> _24060_/D : -0.812864
+[hold reg-reg] _23320_/Q -> _24509_/D : -0.812777
+[hold reg-reg] _22466_/Q -> _24465_/D : -0.812648
+[hold reg-reg] _23051_/Q -> _23387_/D : -0.812262
+[hold reg-reg] _24663_/Q -> _25339_/D : -0.812012
+[hold reg-reg] _22360_/Q -> _22583_/D : -0.811911
+[hold reg-reg] _24560_/Q -> _25573_/D : -0.811744
+[hold reg-reg] _22895_/Q -> _25513_/D : -0.811543
+[hold reg-reg] _23502_/Q -> _23564_/D : -0.811454
+[hold reg-reg] _22413_/Q -> _23015_/D : -0.811376
+[hold reg-reg] _23381_/Q -> _22735_/D : -0.811234
+[hold reg-reg] _25443_/Q -> _25385_/D : -0.810887
+[hold reg-reg] _24170_/Q -> _24171_/D : -0.810292
+[hold reg-reg] _24172_/Q -> _24173_/D : -0.809729
+[hold reg-reg] _24660_/Q -> _25336_/D : -0.809676
+[hold reg-reg] _22352_/Q -> _22592_/D : -0.809601
+[hold reg-reg] _24729_/Q -> _24011_/D : -0.809530
+[hold reg-reg] _22442_/Q -> _22535_/D : -0.809354
+[hold reg-reg] _24574_/Q -> _24134_/D : -0.809088
+[hold reg-reg] _23419_/Q -> _24033_/D : -0.808896
+[hold reg-reg] _23648_/Q -> _23091_/D : -0.808868
+[hold reg-reg] _23006_/Q -> _22412_/D : -0.808779
+[hold reg-reg] _22472_/Q -> _22480_/D : -0.808722
+[hold reg-reg] _24695_/Q -> _23977_/D : -0.808287
+[hold reg-reg] _22351_/Q -> _22608_/D : -0.807844
+[hold reg-reg] _23713_/Q -> _23000_/D : -0.807658
+[hold reg-reg] _24944_/Q -> _23834_/D : -0.807633
+[hold reg-reg] _22484_/Q -> _22586_/D : -0.807615
+[hold reg-reg] _25363_/Q -> _24366_/D : -0.807477
+[hold reg-reg] _22600_/Q -> _22477_/D : -0.807361
+[hold reg-reg] _22412_/Q -> _24048_/D : -0.807264
+[hold reg-reg] _24713_/Q -> _23995_/D : -0.807127
+[hold reg-reg] _24655_/Q -> _25331_/D : -0.807100
+[hold reg-reg] _25103_/Q -> _23313_/D : -0.807095
+[hold reg-reg] _23222_/Q -> _23223_/D : -0.807040
+[hold reg-reg] _22472_/Q -> _22478_/D : -0.806796
+[hold reg-reg] _22529_/Q -> _23268_/D : -0.806098
+[hold reg-reg] _22560_/Q -> _22584_/D : -0.805851
+[hold reg-reg] _22989_/Q -> _22555_/D : -0.805784
+[hold reg-reg] _23993_/Q -> _22580_/D : -0.805434
+[hold reg-reg] _23340_/Q -> _24665_/D : -0.805034
+[hold reg-reg] _25492_/Q -> _25401_/D : -0.805020
+[hold reg-reg] _24575_/Q -> _24583_/D : -0.804961
+[hold reg-reg] _24668_/Q -> _25344_/D : -0.804897
+[hold reg-reg] _22452_/Q -> _22682_/D : -0.804468
+[hold reg-reg] _23086_/Q -> _22996_/D : -0.804292
+[hold reg-reg] _23220_/Q -> _23221_/D : -0.804192
+[hold reg-reg] _24468_/Q -> _24508_/D : -0.804182
+[hold reg-reg] _23419_/Q -> _24552_/D : -0.804153
+[hold reg-reg] _23413_/Q -> _25504_/D : -0.804015
+[hold reg-reg] _23691_/Q -> _22955_/D : -0.803979
+[hold reg-reg] _22579_/Q -> _22504_/D : -0.803878
+[hold reg-reg] _25473_/Q -> _25415_/D : -0.803503
+[hold reg-reg] _23454_/Q -> _23516_/D : -0.803439
+[hold reg-reg] _24656_/Q -> _25332_/D : -0.803427
+[hold reg-reg] _22393_/Q -> _22495_/D : -0.803068
+[hold reg-reg] _22581_/Q -> _22455_/D : -0.803052
+[hold reg-reg] _22366_/Q -> _23004_/D : -0.802761
+[hold reg-reg] _25557_/Q -> _25487_/D : -0.802146
+[hold reg-reg] _22456_/Q -> _22619_/D : -0.801863
+[hold reg-reg] _24679_/Q -> _23961_/D : -0.801835
+[hold reg-reg] _25589_/Q -> _25495_/D : -0.801673
+[hold reg-reg] _23608_/Q -> _22420_/D : -0.801462
+[hold reg-reg] _24576_/Q -> _24584_/D : -0.801226
+[hold reg-reg] _23346_/Q -> _22700_/D : -0.801002
+[hold reg-reg] _22463_/Q -> _22604_/D : -0.800895
+[hold reg-reg] _25384_/Q -> _22658_/D : -0.800695
+[hold reg-reg] _24507_/Q -> _25355_/D : -0.800558
+[hold reg-reg] _22606_/Q -> _22467_/D : -0.800519
+[hold reg-reg] _22444_/Q -> _22527_/D : -0.800085
+[hold reg-reg] _23351_/Q -> _22705_/D : -0.799915
+[hold reg-reg] _22913_/Q -> _22916_/D : -0.799838
+[hold reg-reg] _23801_/Q -> _23060_/D : -0.799410
+[hold reg-reg] _22605_/Q -> _22475_/D : -0.799311
+[hold reg-reg] _23970_/Q -> _22430_/D : -0.799034
+[hold reg-reg] _24664_/Q -> _25340_/D : -0.798918
+[hold reg-reg] _23458_/Q -> _23520_/D : -0.798764
+[hold reg-reg] _25600_/Q -> _25601_/D : -0.798531
+[hold reg-reg] _24959_/Q -> _25351_/D : -0.798480
+[hold reg-reg] _23068_/Q -> _22958_/D : -0.798448
+[hold reg-reg] _24578_/Q -> _24586_/D : -0.797924
+[hold reg-reg] _24961_/Q -> _25353_/D : -0.797694
+[hold reg-reg] _24417_/Q -> _22401_/D : -0.797659
+[hold reg-reg] _25590_/Q -> _25511_/D : -0.797172
+[hold reg-reg] _24697_/Q -> _23979_/D : -0.797108
+[hold reg-reg] _22678_/Q -> _23080_/D : -0.796913
+[hold reg-reg] _22607_/Q -> _22463_/D : -0.796806
+[hold reg-reg] _23884_/Q -> _24059_/D : -0.796637
+[hold reg-reg] _23903_/Q -> _24078_/D : -0.795499
+[hold reg-reg] _25443_/Q -> _25384_/D : -0.795392
+[hold reg-reg] _25521_/Q -> _25427_/D : -0.795133
+[hold reg-reg] _22851_/Q -> _25470_/D : -0.794412
+[hold reg-reg] _22847_/Q -> _25467_/D : -0.794298
+[hold reg-reg] _23790_/Q -> _23876_/D : -0.794193
+[hold reg-reg] _24577_/Q -> _24585_/D : -0.794083
+[hold reg-reg] _24659_/Q -> _25335_/D : -0.793879
+[hold reg-reg] _22409_/Q -> _24024_/D : -0.793358
+[hold reg-reg] _22919_/Q -> _22924_/D : -0.793266
+[hold reg-reg] _22975_/Q -> _23045_/D : -0.792854
+[hold reg-reg] _22895_/Q -> _25512_/D : -0.792623
+[hold reg-reg] _22899_/Q -> _25516_/D : -0.792502
+[hold reg-reg] _22567_/Q -> _22484_/D : -0.792015
+[hold reg-reg] _25520_/Q -> _25411_/D : -0.791955
+[hold reg-reg] _23162_/Q -> _25557_/D : -0.791939
+[hold reg-reg] _24960_/Q -> _25352_/D : -0.791857
+[hold reg-reg] _23323_/Q -> _24660_/D : -0.791768
+[hold reg-reg] _24672_/Q -> _25348_/D : -0.791333
+[hold reg-reg] _23457_/Q -> _23519_/D : -0.790502
+[hold reg-reg] _24469_/Q -> _24504_/D : -0.790362
+[hold reg-reg] _23132_/Q -> _23133_/D : -0.790200
+[hold reg-reg] _23347_/Q -> _22765_/D : -0.790106
+[hold reg-reg] _23379_/Q -> _22733_/D : -0.790056
+[hold reg-reg] _25385_/Q -> _23100_/D : -0.789886
+[hold reg-reg] _22525_/Q -> _23251_/D : -0.789743
+[hold reg-reg] _25504_/Q -> _25407_/D : -0.788956
+[hold reg-reg] _23445_/Q -> _25463_/D : -0.788726
+[hold reg-reg] _24470_/Q -> _24657_/D : -0.788429
+[hold reg-reg] _24235_/Q -> _24236_/D : -0.787795
+[hold reg-reg] _24363_/Q -> _24365_/D : -0.787720
+[hold reg-reg] _23886_/Q -> _24061_/D : -0.787617
+[hold reg-reg] _22526_/Q -> _23247_/D : -0.787571
+[hold reg-reg] _22628_/Q -> _23122_/D : -0.787306
+[hold reg-reg] _22453_/Q -> _23231_/D : -0.787278
+[hold reg-reg] _23119_/Q -> _23118_/D : -0.787219
+[hold reg-reg] _23366_/Q -> _22720_/D : -0.787185
+[hold reg-reg] _25522_/Q -> _25443_/D : -0.787125
+[hold reg-reg] _23375_/Q -> _22729_/D : -0.787077
+[hold reg-reg] _23452_/Q -> _23514_/D : -0.786988
+[hold reg-reg] _24508_/Q -> _25356_/D : -0.786725
+[hold reg-reg] _22628_/Q -> _23121_/D : -0.786669
+[hold reg-reg] _22628_/Q -> _23119_/D : -0.786359
+[hold reg-reg] _22362_/Q -> _22432_/D : -0.786207
+[hold reg-reg] _22628_/Q -> _23120_/D : -0.786187
+[hold reg-reg] _22710_/Q -> _24406_/D : -0.785896
+[hold reg-reg] _25387_/Q -> _23068_/D : -0.785521
+[hold reg-reg] _22509_/Q -> _22951_/D : -0.785471
+[hold reg-reg] _22928_/Q -> _22684_/D : -0.785469
+[hold reg-reg] _22628_/Q -> _23117_/D : -0.785160
+[hold reg-reg] _22628_/Q -> _23116_/D : -0.784864
+[hold reg-reg] _23138_/Q -> _25532_/D : -0.784588
+[hold reg-reg] _23318_/Q -> _24673_/D : -0.784475
+[hold reg-reg] _25366_/Q -> _23087_/D : -0.784457
+[hold reg-reg] _24233_/Q -> _24234_/D : -0.784249
+[hold reg-reg] _22359_/Q -> _22596_/D : -0.784155
+[hold reg-reg] _23358_/Q -> _22712_/D : -0.784130
+[hold reg-reg] _23474_/Q -> _25424_/D : -0.783926
+[hold reg-reg] _23348_/Q -> _22766_/D : -0.783874
+[hold reg-reg] _24101_/Q -> _25560_/D : -0.783695
+[hold reg-reg] _24401_/Q -> _22404_/D : -0.783597
+[hold reg-reg] _24688_/Q -> _23970_/D : -0.783349
+[hold reg-reg] _23455_/Q -> _23517_/D : -0.783265
+[hold reg-reg] _24790_/Q -> _23975_/D : -0.783164
+[hold reg-reg] _22434_/Q -> _22508_/D : -0.782872
+[hold reg-reg] _24092_/Q -> _25555_/D : -0.782764
+[hold reg-reg] _22628_/Q -> _23115_/D : -0.782755
+[hold reg-reg] _24684_/Q -> _23966_/D : -0.782750
+[hold reg-reg] _25386_/Q -> _23084_/D : -0.782407
+[hold reg-reg] _25457_/Q -> _22643_/D : -0.782267
+[hold reg-reg] _25382_/Q -> _23083_/D : -0.782164
+[hold reg-reg] _24466_/Q -> _24672_/D : -0.782006
+[hold reg-reg] _24246_/Q -> _24247_/D : -0.781380
+[hold reg-reg] _24445_/Q -> _22557_/D : -0.781249
+[hold reg-reg] _23802_/Q -> _23059_/D : -0.781224
+[hold reg-reg] _24687_/Q -> _23969_/D : -0.781004
+[hold reg-reg] _22463_/Q -> _22602_/D : -0.780853
+[hold reg-reg] _25542_/Q -> _25499_/D : -0.780849
+[hold reg-reg] _22361_/Q -> _22435_/D : -0.780400
+[hold reg-reg] _22903_/Q -> _25521_/D : -0.779743
+[hold reg-reg] _22998_/Q -> _22939_/D : -0.779377
+[hold reg-reg] _22711_/Q -> _24407_/D : -0.779229
+[hold reg-reg] _24580_/Q -> _24588_/D : -0.778941
+[hold reg-reg] _23419_/Q -> _24040_/D : -0.778913
+[hold reg-reg] _24320_/Q -> _24716_/D : -0.778213
+[hold reg-reg] _22548_/Q -> _24047_/D : -0.777906
+[hold reg-reg] _23374_/Q -> _22728_/D : -0.777170
+[hold reg-reg] _24789_/Q -> _23974_/D : -0.776637
+[hold reg-reg] _24674_/Q -> _23956_/D : -0.776611
+[hold reg-reg] _22706_/Q -> _24402_/D : -0.776277
+[hold reg-reg] _23526_/Q -> _25395_/D : -0.775911
+[hold reg-reg] _23036_/Q -> _24572_/D : -0.775810
+[hold reg-reg] _24696_/Q -> _23978_/D : -0.775136
+[hold reg-reg] _24444_/Q -> _22663_/D : -0.774996
+[hold reg-reg] _22774_/Q -> _22782_/D : -0.774691
+[hold reg-reg] _24316_/Q -> _24712_/D : -0.774598
+[hold reg-reg] _25588_/Q -> _25479_/D : -0.774239
+[hold reg-reg] _22859_/Q -> _25477_/D : -0.774225
+[hold reg-reg] _24671_/Q -> _25347_/D : -0.774218
+[hold reg-reg] _22526_/Q -> _23246_/D : -0.773893
+[hold reg-reg] _22608_/Q -> _22459_/D : -0.773866
+[hold reg-reg] _22766_/Q -> _22774_/D : -0.773786
+[hold reg-reg] _24492_/Q -> _23838_/D : -0.773657
+[hold reg-reg] _22771_/Q -> _22779_/D : -0.773591
+[hold reg-reg] _22797_/Q -> _22805_/D : -0.773527
+[hold reg-reg] _23190_/Q -> _25585_/D : -0.773435
+[hold reg-reg] _22497_/Q -> _22572_/D : -0.773372
+[hold reg-reg] _22764_/Q -> _22772_/D : -0.773342
+[hold reg-reg] _22777_/Q -> _22785_/D : -0.772772
+[hold reg-reg] _25572_/Q -> _25475_/D : -0.772175
+[hold reg-reg] _22779_/Q -> _22787_/D : -0.771909
+[hold reg-reg] _22790_/Q -> _22798_/D : -0.771024
+[hold reg-reg] _22787_/Q -> _22795_/D : -0.770989
+[hold reg-reg] _22810_/Q -> _22818_/D : -0.770658
+[hold reg-reg] _24321_/Q -> _24717_/D : -0.770575
+[hold reg-reg] _22472_/Q -> _22479_/D : -0.770573
+[hold reg-reg] _22767_/Q -> _22775_/D : -0.770561
+[hold reg-reg] _22392_/Q -> _22341_/D : -0.770157
+[hold reg-reg] _25369_/Q -> _23104_/D : -0.770037
+[hold reg-reg] _22883_/Q -> _25501_/D : -0.769861
+[hold reg-reg] _24718_/Q -> _24000_/D : -0.769845
+[hold reg-reg] _22765_/Q -> _22773_/D : -0.769816
+[hold reg-reg] _24318_/Q -> _24714_/D : -0.769806
+[hold reg-reg] _22772_/Q -> _22780_/D : -0.769523
+[hold reg-reg] _25411_/Q -> _25377_/D : -0.769479
+[hold reg-reg] _24281_/Q -> _24677_/D : -0.769138
+[hold reg-reg] _24579_/Q -> _24587_/D : -0.768932
+[hold reg-reg] _22867_/Q -> _25484_/D : -0.768875
+[hold reg-reg] _22816_/Q -> _22824_/D : -0.768871
+[hold reg-reg] _24940_/Q -> _23849_/D : -0.768736
+[hold reg-reg] _23321_/Q -> _24505_/D : -0.768688
+[hold reg-reg] _24283_/Q -> _24679_/D : -0.768653
+[hold reg-reg] _25363_/Q -> _24363_/D : -0.768582
+[hold reg-reg] _24120_/Q -> _25583_/D : -0.768489
+[hold reg-reg] _22818_/Q -> _22826_/D : -0.768251
+[hold reg-reg] _22796_/Q -> _22804_/D : -0.768184
+[hold reg-reg] _22804_/Q -> _22812_/D : -0.768164
+[hold reg-reg] _22803_/Q -> _22811_/D : -0.768054
+[hold reg-reg] _23238_/Q -> _23327_/D : -0.767994
+[hold reg-reg] _24319_/Q -> _24715_/D : -0.767676
+[hold reg-reg] _22795_/Q -> _22803_/D : -0.767610
+[hold reg-reg] _25477_/Q -> _25412_/D : -0.767518
+[hold reg-reg] _24120_/Q -> _25580_/D : -0.767489
+[hold reg-reg] _25538_/Q -> _25497_/D : -0.767443
+[hold reg-reg] _25425_/Q -> _22640_/D : -0.767427
+[hold reg-reg] _22493_/Q -> _22515_/D : -0.766685
+[hold reg-reg] _22811_/Q -> _22819_/D : -0.766589
+[hold reg-reg] _22801_/Q -> _22809_/D : -0.766356
+[hold reg-reg] _22780_/Q -> _22788_/D : -0.766187
+[hold reg-reg] _24470_/Q -> _24655_/D : -0.766066
+[hold reg-reg] _22495_/Q -> _22503_/D : -0.765890
+[hold reg-reg] _24324_/Q -> _24720_/D : -0.765816
+[hold reg-reg] _23346_/Q -> _22764_/D : -0.765771
+[hold reg-reg] _22556_/Q -> _24566_/D : -0.765654
+[hold reg-reg] _22808_/Q -> _22816_/D : -0.765612
+[hold reg-reg] _24336_/Q -> _24732_/D : -0.765592
+[hold reg-reg] _22363_/Q -> _22428_/D : -0.765455
+[hold reg-reg] _22800_/Q -> _22808_/D : -0.765247
+[hold reg-reg] _22819_/Q -> _22827_/D : -0.765194
+[hold reg-reg] _24476_/Q -> _23836_/D : -0.765136
+[hold reg-reg] _22785_/Q -> _22793_/D : -0.765077
+[hold reg-reg] _22789_/Q -> _22797_/D : -0.764839
+[hold reg-reg] _22809_/Q -> _22817_/D : -0.764810
+[hold reg-reg] _23316_/Q -> _22618_/D : -0.764668
+[hold reg-reg] _22784_/Q -> _22792_/D : -0.764580
+[hold reg-reg] _22792_/Q -> _22800_/D : -0.764413
+[hold reg-reg] _22707_/Q -> _24403_/D : -0.764343
+[hold reg-reg] _23898_/Q -> _24073_/D : -0.764153
+[hold reg-reg] _22782_/Q -> _22790_/D : -0.764134
+[hold reg-reg] _24714_/Q -> _23996_/D : -0.764125
+[hold reg-reg] _24199_/Q -> _24200_/D : -0.764061
+[hold reg-reg] _22814_/Q -> _22822_/D : -0.764016
+[hold reg-reg] _24337_/Q -> _24733_/D : -0.763958
+[hold reg-reg] _23445_/Q -> _25462_/D : -0.763833
+[hold reg-reg] _23883_/Q -> _24058_/D : -0.763794
+[hold reg-reg] _24948_/Q -> _24668_/D : -0.763650
+[hold reg-reg] _25472_/Q -> _25399_/D : -0.762830
+[hold reg-reg] _22817_/Q -> _22825_/D : -0.762421
+[hold reg-reg] _23349_/Q -> _22767_/D : -0.762251
+[hold reg-reg] _23243_/Q -> _23339_/D : -0.762183
+[hold reg-reg] _24405_/Q -> _22388_/D : -0.761546
+[hold reg-reg] _24282_/Q -> _24678_/D : -0.761204
+[hold reg-reg] _24574_/Q -> _24582_/D : -0.760393
+[hold reg-reg] _24041_/Q -> _25541_/D : -0.760009
+[hold reg-reg] _24323_/Q -> _24719_/D : -0.759544
+[hold reg-reg] _25421_/Q -> _22642_/D : -0.759469
+[hold reg-reg] _24705_/Q -> _23987_/D : -0.759181
+[hold reg-reg] _22354_/Q -> _22567_/D : -0.759171
+[hold reg-reg] _24280_/Q -> _24676_/D : -0.759112
+[hold reg-reg] _25436_/Q -> _22678_/D : -0.759110
+[hold reg-reg] _24698_/Q -> _23980_/D : -0.759094
+[hold reg-reg] _23895_/Q -> _23365_/D : -0.759000
+[hold reg-reg] _22564_/Q -> _24046_/D : -0.758766
+[hold reg-reg] _22788_/Q -> _22796_/D : -0.758764
+[hold reg-reg] _24317_/Q -> _24713_/D : -0.758513
+[hold reg-reg] _22806_/Q -> _22814_/D : -0.758279
+[hold reg-reg] _25388_/Q -> _22655_/D : -0.757977
+[hold reg-reg] _23243_/Q -> _23340_/D : -0.757519
+[hold reg-reg] _23413_/Q -> _25505_/D : -0.757273
+[hold reg-reg] _24305_/Q -> _24701_/D : -0.757197
+[hold reg-reg] _24300_/Q -> _24696_/D : -0.757103
+[hold reg-reg] _22793_/Q -> _22801_/D : -0.756641
+[hold reg-reg] _22798_/Q -> _22806_/D : -0.756247
+[hold reg-reg] _22354_/Q -> _22566_/D : -0.756122
+[hold reg-reg] _22855_/Q -> _25473_/D : -0.755803
+[hold reg-reg] _24109_/Q -> _25569_/D : -0.755776
+[hold reg-reg] _22683_/Q -> _23126_/D : -0.755369
+[hold reg-reg] _25508_/Q -> _25406_/D : -0.755145
+[hold reg-reg] _25454_/Q -> _25375_/D : -0.754588
+[hold reg-reg] _22455_/Q -> _22633_/D : -0.754554
+[hold reg-reg] _22445_/Q -> _22673_/D : -0.754401
+[hold reg-reg] _24405_/Q -> _22385_/D : -0.754307
+[hold reg-reg] _23813_/Q -> _23048_/D : -0.754119
+[hold reg-reg] _22356_/Q -> _22519_/D : -0.754016
+[hold reg-reg] _25523_/Q -> _25459_/D : -0.753879
+[hold reg-reg] _24394_/Q -> _22376_/D : -0.753412
+[hold reg-reg] _22903_/Q -> _25520_/D : -0.753399
+[hold reg-reg] _24473_/Q -> _24667_/D : -0.753387
+[hold reg-reg] _22651_/Q -> _22947_/D : -0.753015
+[hold reg-reg] _22469_/Q -> _22490_/D : -0.752882
+[hold reg-reg] _25520_/Q -> _25408_/D : -0.752827
+[hold reg-reg] _22871_/Q -> _25489_/D : -0.752447
+[hold reg-reg] _24683_/Q -> _23965_/D : -0.752411
+[hold reg-reg] _23138_/Q -> _25535_/D : -0.752269
+[hold reg-reg] _22867_/Q -> _25485_/D : -0.752056
+[hold reg-reg] _25430_/Q -> _25370_/D : -0.751982
+[hold reg-reg] _24400_/Q -> _22408_/D : -0.751273
+[hold reg-reg] _24581_/Q -> _24589_/D : -0.751147
+[hold reg-reg] _24731_/Q -> _24013_/D : -0.750864
+[hold reg-reg] _23419_/Q -> _24560_/D : -0.750790
+[hold reg-reg] _24730_/Q -> _24012_/D : -0.750687
+[hold reg-reg] _22528_/Q -> _23238_/D : -0.750667
+[hold reg-reg] _22845_/Q -> _25529_/D : -0.750648
+[hold reg-reg] _24780_/Q -> _22389_/D : -0.750484
+[hold reg-reg] _24101_/Q -> _25562_/D : -0.749878
+[hold reg-reg] _24721_/Q -> _24003_/D : -0.749772
+[hold reg-reg] _22875_/Q -> _25493_/D : -0.749527
+[hold reg-reg] _22662_/Q -> _23397_/D : -0.748443
+[hold reg-reg] _25589_/Q -> _25492_/D : -0.748370
+[hold reg-reg] _25488_/Q -> _25403_/D : -0.748198
+[hold reg-reg] _24362_/Q -> _24375_/D : -0.748157
+[hold reg-reg] _22583_/Q -> _22446_/D : -0.747876
+[hold reg-reg] _22456_/Q -> _22621_/D : -0.747674
+[hold reg-reg] _25440_/Q -> _22676_/D : -0.747407
+[hold reg-reg] _22722_/Q -> _24418_/D : -0.746828
+[hold reg-reg] _23523_/Q -> _25394_/D : -0.746793
+[hold reg-reg] _23244_/Q -> _23336_/D : -0.746732
+[hold reg-reg] _23887_/Q -> _24062_/D : -0.745697
+[hold reg-reg] _23422_/Q -> _23503_/D : -0.745509
+[hold reg-reg] _22646_/Q -> _23076_/D : -0.745450
+[hold reg-reg] _24279_/Q -> _24675_/D : -0.745004
+[hold reg-reg] _24467_/Q -> _24959_/D : -0.744716
+[hold reg-reg] _24362_/Q -> _24367_/D : -0.744462
+[hold reg-reg] _24817_/Q -> _24763_/D : -0.743810
+[hold reg-reg] _23009_/Q -> _22564_/D : -0.743400
+[hold reg-reg] _25569_/Q -> _25491_/D : -0.743096
+[hold reg-reg] _24201_/Q -> _24202_/D : -0.742792
+[hold reg-reg] _22546_/Q -> _24031_/D : -0.742123
+[hold reg-reg] _25522_/Q -> _25440_/D : -0.741963
+[hold reg-reg] _24093_/Q -> _25553_/D : -0.741110
+[hold reg-reg] _24302_/Q -> _24698_/D : -0.741073
+[hold reg-reg] _23749_/Q -> _22962_/D : -0.740574
+[hold reg-reg] _22940_/Q -> _24568_/D : -0.740354
+[hold reg-reg] _24943_/Q -> _23837_/D : -0.740263
+[hold reg-reg] _23628_/Q -> _22416_/D : -0.739700
+[hold reg-reg] _24334_/Q -> _24730_/D : -0.739693
+[hold reg-reg] _22743_/Q -> _24439_/D : -0.739510
+[hold reg-reg] _25425_/Q -> _22639_/D : -0.739373
+[hold reg-reg] _25459_/Q -> _25391_/D : -0.738915
+[hold reg-reg] _25588_/Q -> _25476_/D : -0.738771
+[hold reg-reg] _25538_/Q -> _25496_/D : -0.738204
+[hold reg-reg] _22709_/Q -> _24405_/D : -0.737924
+[hold reg-reg] _22640_/Q -> _23107_/D : -0.737673
+[hold reg-reg] _24289_/Q -> _24685_/D : -0.737542
+[hold reg-reg] _22658_/Q -> _22971_/D : -0.737431
+[hold reg-reg] _24233_/Q -> _23154_/D : -0.737096
+[hold reg-reg] _22590_/Q -> _22450_/D : -0.737094
+[hold reg-reg] _24299_/Q -> _24695_/D : -0.737050
+[hold reg-reg] _24257_/Q -> _23178_/D : -0.736764
+[hold reg-reg] _22654_/Q -> _23075_/D : -0.736650
+[hold reg-reg] _22480_/Q -> _22526_/D : -0.736531
+[hold reg-reg] _23162_/Q -> _25559_/D : -0.736236
+[hold reg-reg] _25438_/Q -> _25371_/D : -0.736186
+[hold reg-reg] _22926_/Q -> _22927_/D : -0.735847
+[hold reg-reg] _23446_/Q -> _25397_/D : -0.735280
+[hold reg-reg] _24296_/Q -> _22375_/D : -0.734444
+[hold reg-reg] _22562_/Q -> _24030_/D : -0.733989
+[hold reg-reg] _23305_/Q -> _23335_/D : -0.733820
+[hold reg-reg] _22449_/Q -> _22338_/D : -0.732905
+[hold reg-reg] _23731_/Q -> _22979_/D : -0.732793
+[hold reg-reg] _22554_/Q -> _24550_/D : -0.732451
+[hold reg-reg] _22592_/Q -> _22442_/D : -0.732420
+[hold reg-reg] _22855_/Q -> _25472_/D : -0.731989
+[hold reg-reg] _22708_/Q -> _24404_/D : -0.730063
+[hold reg-reg] _23353_/Q -> _22771_/D : -0.729683
+[hold reg-reg] _22899_/Q -> _25517_/D : -0.729575
+[hold reg-reg] _22895_/Q -> _25515_/D : -0.729525
+[hold reg-reg] _24703_/Q -> _23985_/D : -0.729234
+[hold reg-reg] _25375_/Q -> _23072_/D : -0.729113
+[hold reg-reg] _25523_/Q -> _25456_/D : -0.728740
+[hold reg-reg] _23210_/Q -> _23209_/D : -0.728621
+[hold reg-reg] _24402_/Q -> _22400_/D : -0.728535
+[hold reg-reg] _23213_/Q -> _23212_/D : -0.728297
+[hold reg-reg] _25439_/Q -> _25387_/D : -0.728205
+[hold reg-reg] _23273_/Q -> _24383_/D : -0.728024
+[hold reg-reg] _23212_/Q -> _23211_/D : -0.727887
+[hold reg-reg] _25426_/Q -> _25365_/D : -0.727583
+[hold reg-reg] _23071_/Q -> _22976_/D : -0.727303
+[hold reg-reg] _24296_/Q -> _22374_/D : -0.726985
+[hold reg-reg] _23211_/Q -> _23210_/D : -0.726796
+[hold reg-reg] _22392_/Q -> _22342_/D : -0.726663
+[hold reg-reg] _22723_/Q -> _24419_/D : -0.725947
+[hold reg-reg] _25440_/Q -> _22675_/D : -0.725143
+[hold reg-reg] _23214_/Q -> _23213_/D : -0.724924
+[hold reg-reg] _24412_/Q -> _22666_/D : -0.724871
+[hold reg-reg] _23209_/Q -> _23208_/D : -0.724580
+[hold reg-reg] _24396_/Q -> _22665_/D : -0.724564
+[hold reg-reg] _24472_/Q -> _24663_/D : -0.724075
+[hold reg-reg] _23412_/Q -> _23411_/D : -0.723942
+[hold reg-reg] _25427_/Q -> _25381_/D : -0.723768
+[hold reg-reg] _22351_/Q -> _22606_/D : -0.723553
+[hold reg-reg] _24704_/Q -> _23986_/D : -0.722926
+[hold reg-reg] _23090_/Q -> _22995_/D : -0.722881
+[hold reg-reg] _22449_/Q -> _22339_/D : -0.722661
+[hold reg-reg] _23588_/Q -> _23669_/D : -0.721366
+[hold reg-reg] _24072_/Q -> _25599_/D : -0.721267
+[hold reg-reg] _25424_/Q -> _22509_/D : -0.721252
+[hold reg-reg] _23006_/Q -> _22411_/D : -0.720686
+[hold reg-reg] _22860_/Q -> _25481_/D : -0.720632
+[hold reg-reg] _24077_/Q -> _22832_/D : -0.720327
+[hold reg-reg] _23719_/Q -> _22991_/D : -0.720247
+[hold reg-reg] _24333_/Q -> _24729_/D : -0.720158
+[hold reg-reg] _22721_/Q -> _24417_/D : -0.719989
+[hold reg-reg] _24241_/Q -> _23162_/D : -0.719679
+[hold reg-reg] _22494_/Q -> _22507_/D : -0.719533
+[hold reg-reg] _25434_/Q -> _25369_/D : -0.718075
+[hold reg-reg] _25458_/Q -> _25373_/D : -0.717954
+[hold reg-reg] _22537_/Q -> _22474_/D : -0.717487
+[hold reg-reg] _24515_/Q -> _22393_/D : -0.716565
+[hold reg-reg] _24660_/Q -> _24516_/D : -0.716540
+[hold reg-reg] _23190_/Q -> _25587_/D : -0.716362
+[hold reg-reg] _25372_/Q -> _22368_/D : -0.715067
+[hold reg-reg] _23330_/Q -> _22625_/D : -0.714806
+[hold reg-reg] _25424_/Q -> _22511_/D : -0.713774
+[hold reg-reg] _24100_/Q -> _25563_/D : -0.713765
+[hold reg-reg] _24416_/Q -> _22406_/D : -0.713632
+[hold reg-reg] _23574_/Q -> _25379_/D : -0.713555
+[hold reg-reg] _24663_/Q -> _24519_/D : -0.713122
+[hold reg-reg] _24706_/Q -> _23988_/D : -0.712120
+[hold reg-reg] _23492_/Q -> _25444_/D : -0.711969
+[hold reg-reg] _24793_/Q -> _24788_/D : -0.711877
+[hold reg-reg] _24681_/Q -> _23963_/D : -0.711792
+[hold reg-reg] _22356_/Q -> _22518_/D : -0.711678
+[hold reg-reg] _24656_/Q -> _24512_/D : -0.711017
+[hold reg-reg] _22363_/Q -> _22427_/D : -0.710878
+[hold reg-reg] _25427_/Q -> _25380_/D : -0.710445
+[hold reg-reg] _25599_/Q -> _25525_/D : -0.710436
+[hold reg-reg] _24722_/Q -> _24004_/D : -0.709836
+[hold reg-reg] _23608_/Q -> _22419_/D : -0.708555
+[hold reg-reg] _24215_/Q -> _24216_/D : -0.708527
+[hold reg-reg] _24536_/Q -> _22369_/D : -0.708395
+[hold reg-reg] _24961_/Q -> _24533_/D : -0.707205
+[hold reg-reg] _22756_/Q -> _24270_/D : -0.707114
+[hold reg-reg] _25426_/Q -> _25364_/D : -0.707113
+[hold reg-reg] _22898_/Q -> _25519_/D : -0.706574
+[hold reg-reg] _22451_/Q -> _23585_/D : -0.706478
+[hold reg-reg] _24738_/Q -> _23944_/D : -0.706292
+[hold reg-reg] _23197_/Q -> _25592_/D : -0.706052
+[hold reg-reg] _24707_/Q -> _23989_/D : -0.705906
+[hold reg-reg] _23323_/Q -> _24659_/D : -0.705871
+[hold reg-reg] _24735_/Q -> _23941_/D : -0.705770
+[hold reg-reg] _24740_/Q -> _23946_/D : -0.705496
+[hold reg-reg] _25365_/Q -> _23103_/D : -0.705247
+[hold reg-reg] _25591_/Q -> _25527_/D : -0.704803
+[hold reg-reg] _24406_/Q -> _22381_/D : -0.704715
+[hold reg-reg] _25400_/Q -> _22378_/D : -0.704505
+[hold reg-reg] _24625_/Q -> _24633_/D : -0.703874
+[hold reg-reg] _25364_/Q -> _22367_/D : -0.703370
+[hold reg-reg] _25422_/Q -> _25367_/D : -0.702899
+[hold reg-reg] _25538_/Q -> _25498_/D : -0.702396
+[hold reg-reg] _22443_/Q -> _22530_/D : -0.702386
+[hold reg-reg] _23154_/Q -> _25550_/D : -0.702121
+[hold reg-reg] _25452_/Q -> _22650_/D : -0.702002
+[hold reg-reg] _25518_/Q -> _25441_/D : -0.701840
+[hold reg-reg] _24749_/Q -> _23955_/D : -0.701775
+[hold reg-reg] _24626_/Q -> _24634_/D : -0.701686
+[hold reg-reg] _24627_/Q -> _24635_/D : -0.701096
+[hold reg-reg] _24507_/Q -> _24535_/D : -0.700796
+[hold reg-reg] _24073_/Q -> _22828_/D : -0.700586
+[hold reg-reg] _24686_/Q -> _23968_/D : -0.700288
+[hold reg-reg] _24573_/Q -> _25544_/D : -0.699666
+[hold reg-reg] _25457_/Q -> _22645_/D : -0.699176
+[hold reg-reg] _23574_/Q -> _25376_/D : -0.698892
+[hold reg-reg] _24737_/Q -> _23943_/D : -0.698433
+[hold reg-reg] _25456_/Q -> _22649_/D : -0.698421
+[hold reg-reg] _24573_/Q -> _25545_/D : -0.698389
+[hold reg-reg] _25510_/Q -> _25436_/D : -0.697897
+[hold reg-reg] _25410_/Q -> _22421_/D : -0.697414
+[hold reg-reg] _24708_/Q -> _23990_/D : -0.697291
+[hold reg-reg] _24734_/Q -> _24016_/D : -0.696854
+[hold reg-reg] _24702_/Q -> _23984_/D : -0.696458
+[hold reg-reg] _25380_/Q -> _22657_/D : -0.696295
+[hold reg-reg] _22496_/Q -> _22499_/D : -0.696161
+[hold reg-reg] _22349_/Q -> _22494_/D : -0.695664
+[hold reg-reg] _25599_/Q -> _25524_/D : -0.695565
+[hold reg-reg] _22428_/Q -> _22458_/D : -0.695517
+[hold reg-reg] _25311_/Q -> _22777_/D : -0.695405
+[hold reg-reg] _22394_/Q -> _22470_/D : -0.694051
+[hold reg-reg] _24723_/Q -> _24005_/D : -0.693964
+[hold reg-reg] _24726_/Q -> _24008_/D : -0.693879
+[hold reg-reg] _22396_/Q -> _22590_/D : -0.693719
+[hold reg-reg] _24404_/Q -> _22390_/D : -0.693664
+[hold reg-reg] _23226_/Q -> _23215_/D : -0.693642
+[hold reg-reg] _24672_/Q -> _24528_/D : -0.692447
+[hold reg-reg] _23146_/Q -> _25540_/D : -0.692152
+[hold reg-reg] _24712_/Q -> _23994_/D : -0.691863
+[hold reg-reg] _24960_/Q -> _24532_/D : -0.691470
+[hold reg-reg] _22442_/Q -> _22534_/D : -0.690609
+[hold reg-reg] _23371_/Q -> _22789_/D : -0.689568
+[hold reg-reg] _22589_/Q -> _22454_/D : -0.688905
+[hold reg-reg] _25454_/Q -> _25372_/D : -0.688607
+[hold reg-reg] _23170_/Q -> _25564_/D : -0.688546
+[hold reg-reg] _24736_/Q -> _23942_/D : -0.688077
+[hold reg-reg] _25328_/Q -> _22794_/D : -0.687493
+[hold reg-reg] _23446_/Q -> _25396_/D : -0.687338
+[hold reg-reg] _24725_/Q -> _24007_/D : -0.686981
+[hold reg-reg] _25344_/Q -> _22810_/D : -0.685976
+[hold reg-reg] _23498_/Q -> _25449_/D : -0.685009
+[hold reg-reg] _24412_/Q -> _22664_/D : -0.683766
+[hold reg-reg] _24402_/Q -> _22399_/D : -0.683285
+[hold reg-reg] _25357_/Q -> _22823_/D : -0.682984
+[hold reg-reg] _23584_/Q -> _23266_/D : -0.682661
+[hold reg-reg] _24469_/Q -> _24503_/D : -0.682313
+[hold reg-reg] _24791_/Q -> _24786_/D : -0.682242
+[hold reg-reg] _25565_/Q -> _25490_/D : -0.682201
+[hold reg-reg] _24694_/Q -> _23976_/D : -0.682153
+[hold reg-reg] _22451_/Q -> _23586_/D : -0.681647
+[hold reg-reg] _24293_/Q -> _24689_/D : -0.681464
+[hold reg-reg] _25318_/Q -> _22784_/D : -0.681107
+[hold reg-reg] _22525_/Q -> _23250_/D : -0.681050
+[hold reg-reg] _23320_/Q -> _24507_/D : -0.680540
+[hold reg-reg] _25457_/Q -> _22646_/D : -0.680499
+[hold reg-reg] _24680_/Q -> _23962_/D : -0.678407
+[hold reg-reg] _23178_/Q -> _25572_/D : -0.676893
+[hold reg-reg] _23502_/Q -> _25453_/D : -0.676643
+[hold reg-reg] _24573_/Q -> _25546_/D : -0.675771
+[hold reg-reg] _24727_/Q -> _24009_/D : -0.675749
+[hold reg-reg] _23318_/Q -> _24671_/D : -0.675236
+[hold reg-reg] _24747_/Q -> _23953_/D : -0.674769
+[hold reg-reg] _24944_/Q -> _23833_/D : -0.674616
+[hold reg-reg] _22355_/Q -> _22539_/D : -0.674302
+[hold reg-reg] _24406_/Q -> _22384_/D : -0.673451
+[hold reg-reg] _25424_/Q -> _22510_/D : -0.672848
+[hold reg-reg] _24273_/Q -> _24214_/D : -0.672831
+[hold reg-reg] _25493_/Q -> _25416_/D : -0.671159
+[hold reg-reg] _24728_/Q -> _24010_/D : -0.671012
+[hold reg-reg] _23498_/Q -> _25448_/D : -0.670742
+[hold reg-reg] _23331_/Q -> _22617_/D : -0.670482
+[hold reg-reg] _24748_/Q -> _23954_/D : -0.670465
+[hold reg-reg] _24739_/Q -> _23945_/D : -0.668891
+[hold reg-reg] _23474_/Q -> _25425_/D : -0.668809
+[hold reg-reg] _24118_/Q -> _25581_/D : -0.668655
+[hold reg-reg] _25510_/Q -> _25437_/D : -0.668599
+[hold reg-reg] _23154_/Q -> _25551_/D : -0.668079
+[hold reg-reg] _25404_/Q -> _22377_/D : -0.665855
+[hold reg-reg] _24536_/Q -> _22372_/D : -0.664773
+[hold reg-reg] _23370_/Q -> _22724_/D : -0.663359
+[hold reg-reg] _23076_/Q -> _22959_/D : -0.663245
+[hold reg-reg] _24561_/Q -> _25590_/D : -0.662531
+[hold reg-reg] _23159_/Q -> _25558_/D : -0.661849
+[hold reg-reg] _23419_/Q -> _24551_/D : -0.661363
+[hold reg-reg] _24406_/Q -> _22383_/D : -0.660913
+[hold reg-reg] _23114_/Q -> _22698_/D : -0.660874
+[hold reg-reg] _23021_/Q -> _24052_/D : -0.660741
+[hold reg-reg] _23502_/Q -> _25452_/D : -0.660720
+[hold reg-reg] _25508_/Q -> _25405_/D : -0.660059
+[hold reg-reg] _23419_/Q -> _24562_/D : -0.660030
+[hold reg-reg] _23578_/Q -> _25383_/D : -0.659425
+[hold reg-reg] _24075_/Q -> _25538_/D : -0.658751
+[hold reg-reg] _24741_/Q -> _23947_/D : -0.658062
+[hold reg-reg] _25383_/Q -> _23067_/D : -0.657973
+[hold reg-reg] _23032_/Q -> _24053_/D : -0.657133
+[hold reg-reg] _23861_/Q -> _24116_/D : -0.656710
+[hold reg-reg] _25489_/Q -> _25419_/D : -0.656696
+[hold reg-reg] _24682_/Q -> _23964_/D : -0.656579
+[hold reg-reg] _24724_/Q -> _24006_/D : -0.656264
+[hold reg-reg] _22889_/Q -> _25510_/D : -0.655207
+[hold reg-reg] _23873_/Q -> _24128_/D : -0.653923
+[hold reg-reg] _23628_/Q -> _22415_/D : -0.653195
+[hold reg-reg] _23377_/Q -> _22731_/D : -0.652999
+[hold reg-reg] _23860_/Q -> _24115_/D : -0.652786
+[hold reg-reg] _25479_/Q -> _25445_/D : -0.652772
+[hold reg-reg] _23503_/Q -> _23588_/D : -0.652694
+[hold reg-reg] _24751_/Q -> _22345_/D : -0.651555
+[hold reg-reg] _23872_/Q -> _24127_/D : -0.651529
+[hold reg-reg] _25600_/Q -> _25603_/D : -0.651347
+[hold reg-reg] _25475_/Q -> _25447_/D : -0.650863
+[hold reg-reg] _25468_/Q -> _25398_/D : -0.649722
+[hold reg-reg] _25409_/Q -> _22653_/D : -0.649299
+[hold reg-reg] _24746_/Q -> _23952_/D : -0.649266
+[hold reg-reg] _24744_/Q -> _23950_/D : -0.649171
+[hold reg-reg] _23297_/Q -> _22932_/D : -0.648861
+[hold reg-reg] _24780_/Q -> _22392_/D : -0.648782
+[hold reg-reg] _23355_/Q -> _22709_/D : -0.647809
+[hold reg-reg] _24104_/Q -> _25567_/D : -0.647749
+[hold reg-reg] _24710_/Q -> _23992_/D : -0.646899
+[hold reg-reg] _23413_/Q -> _25506_/D : -0.646496
+[hold reg-reg] _22736_/Q -> _23171_/D : -0.645658
+[hold reg-reg] _23812_/Q -> _23047_/D : -0.645640
+[hold reg-reg] _23387_/Q -> _22741_/D : -0.645430
+[hold reg-reg] _23394_/Q -> _22748_/D : -0.644947
+[hold reg-reg] _24129_/Q -> _25588_/D : -0.643997
+[hold reg-reg] _25404_/Q -> _22380_/D : -0.643489
+[hold reg-reg] _24709_/Q -> _23991_/D : -0.643054
+[hold reg-reg] _25435_/Q -> _25386_/D : -0.643038
+[hold reg-reg] _25432_/Q -> _22677_/D : -0.642988
+[hold reg-reg] _23357_/Q -> _22711_/D : -0.642988
+[hold reg-reg] _25518_/Q -> _25442_/D : -0.642549
+[hold reg-reg] _22893_/Q -> _25514_/D : -0.641762
+[hold reg-reg] _23388_/Q -> _22742_/D : -0.641402
+[hold reg-reg] _23363_/Q -> _22717_/D : -0.640318
+[hold reg-reg] _23170_/Q -> _25565_/D : -0.639966
+[hold reg-reg] _25531_/Q -> _25457_/D : -0.639748
+[hold reg-reg] _23364_/Q -> _22718_/D : -0.639538
+[hold reg-reg] _24405_/Q -> _22386_/D : -0.638833
+[hold reg-reg] _25441_/Q -> _22638_/D : -0.638437
+[hold reg-reg] _23380_/Q -> _22734_/D : -0.638236
+[hold reg-reg] _23359_/Q -> _22713_/D : -0.638185
+[hold reg-reg] _23398_/Q -> _22752_/D : -0.637742
+[hold reg-reg] _23867_/Q -> _24122_/D : -0.637726
+[hold reg-reg] _23386_/Q -> _22740_/D : -0.637691
+[hold reg-reg] _23024_/Q -> _24573_/D : -0.637671
+[hold reg-reg] _23391_/Q -> _22745_/D : -0.637030
+[hold reg-reg] _22512_/Q -> _23079_/D : -0.636938
+[hold reg-reg] _24745_/Q -> _23951_/D : -0.636915
+[hold reg-reg] _24477_/Q -> _23832_/D : -0.636602
+[hold reg-reg] _23382_/Q -> _22736_/D : -0.636327
+[hold reg-reg] _23385_/Q -> _22739_/D : -0.636245
+[hold reg-reg] _23390_/Q -> _22744_/D : -0.636042
+[hold reg-reg] _24363_/Q -> _24376_/D : -0.635737
+[hold reg-reg] _24743_/Q -> _23949_/D : -0.635648
+[hold reg-reg] _24742_/Q -> _23948_/D : -0.635305
+[hold reg-reg] _23064_/Q -> _24049_/D : -0.634806
+[hold reg-reg] _23395_/Q -> _22749_/D : -0.634714
+[hold reg-reg] _24445_/Q -> _22558_/D : -0.634193
+[hold reg-reg] _25508_/Q -> _25404_/D : -0.634076
+[hold reg-reg] _23401_/Q -> _22755_/D : -0.633740
+[hold reg-reg] _23405_/Q -> _22759_/D : -0.633555
+[hold reg-reg] _25492_/Q -> _25400_/D : -0.633163
+[hold reg-reg] _24555_/Q -> _25536_/D : -0.632436
+[hold reg-reg] _23393_/Q -> _22747_/D : -0.632211
+[hold reg-reg] _22754_/Q -> _22762_/D : -0.631132
+[hold reg-reg] _24251_/Q -> _23172_/D : -0.630974
+[hold reg-reg] _24117_/Q -> _25576_/D : -0.630413
+[hold reg-reg] _23400_/Q -> _22754_/D : -0.630255
+[hold reg-reg] _25418_/Q -> _25366_/D : -0.629814
+[hold reg-reg] _24129_/Q -> _25589_/D : -0.629024
+[hold reg-reg] _23372_/Q -> _22726_/D : -0.628710
+[hold reg-reg] _23389_/Q -> _22743_/D : -0.628384
+[hold reg-reg] _24417_/Q -> _22402_/D : -0.628264
+[hold reg-reg] _23376_/Q -> _22730_/D : -0.628258
+[hold reg-reg] _24117_/Q -> _25577_/D : -0.628171
+[hold reg-reg] _24711_/Q -> _23993_/D : -0.628027
+[hold reg-reg] _24106_/Q -> _25568_/D : -0.626672
+[hold reg-reg] _24417_/Q -> _22403_/D : -0.626281
+[hold reg-reg] _24515_/Q -> _22395_/D : -0.625874
+[hold reg-reg] _23371_/Q -> _22725_/D : -0.624937
+[hold reg-reg] _23365_/Q -> _22719_/D : -0.624624
+[hold reg-reg] _22750_/Q -> _22758_/D : -0.622890
+[hold reg-reg] _23301_/Q -> _25294_/D : -0.622874
+[hold reg-reg] _23075_/Q -> _22975_/D : -0.622501
+[hold reg-reg] _23354_/Q -> _22708_/D : -0.621256
+[hold reg-reg] _22355_/Q -> _22538_/D : -0.621197
+[hold reg-reg] _23373_/Q -> _22727_/D : -0.620647
+[hold reg-reg] _25381_/Q -> _23099_/D : -0.620453
+[hold reg-reg] _23485_/Q -> _25439_/D : -0.620423
+[hold reg-reg] _23356_/Q -> _22710_/D : -0.620375
+[hold reg-reg] _23369_/Q -> _22723_/D : -0.620130
+[hold reg-reg] _25296_/Q -> _22928_/D : -0.619174
+[hold reg-reg] _22755_/Q -> _22763_/D : -0.619119
+[hold reg-reg] _23114_/Q -> _22746_/D : -0.618945
+[hold reg-reg] _25417_/Q -> _22641_/D : -0.618519
+[hold reg-reg] _23052_/Q -> _24570_/D : -0.617678
+[hold reg-reg] _23360_/Q -> _22714_/D : -0.617520
+[hold reg-reg] _23501_/Q -> _25455_/D : -0.616858
+[hold reg-reg] _23406_/Q -> _22760_/D : -0.616689
+[hold reg-reg] _25367_/Q -> _23071_/D : -0.616510
+[hold reg-reg] _23099_/Q -> _22983_/D : -0.616369
+[hold reg-reg] _25400_/Q -> _22379_/D : -0.615490
+[hold reg-reg] _25484_/Q -> _25402_/D : -0.615408
+[hold reg-reg] _23368_/Q -> _22722_/D : -0.615101
+[hold reg-reg] _23403_/Q -> _22757_/D : -0.613849
+[hold reg-reg] _23384_/Q -> _22738_/D : -0.613403
+[hold reg-reg] _23367_/Q -> _22721_/D : -0.613257
+[hold reg-reg] _24786_/Q -> _25281_/D : -0.613042
+[hold reg-reg] _24363_/Q -> _24380_/D : -0.611999
+[hold reg-reg] _23396_/Q -> _22750_/D : -0.611319
+[hold reg-reg] _23397_/Q -> _22751_/D : -0.610129
+[hold reg-reg] _24403_/Q -> _22396_/D : -0.608850
+[hold reg-reg] _23399_/Q -> _22753_/D : -0.608839
+[hold reg-reg] _25585_/Q -> _25494_/D : -0.606535
+[hold reg-reg] _23743_/Q -> _22967_/D : -0.605267
+[hold reg-reg] _23056_/Q -> _24050_/D : -0.603516
+[hold reg-reg] _24091_/Q -> _25554_/D : -0.603078
+[hold reg-reg] _22705_/Q -> _24401_/D : -0.602917
+[hold reg-reg] _23352_/Q -> _22706_/D : -0.601649
+[hold reg-reg] _22853_/Q -> _25474_/D : -0.600746
+[hold reg-reg] _22704_/Q -> _24400_/D : -0.599641
+[hold reg-reg] _23361_/Q -> _22715_/D : -0.598806
+[hold reg-reg] _23353_/Q -> _22707_/D : -0.598245
+[hold reg-reg] _25524_/Q -> _25409_/D : -0.598035
+[hold reg-reg] _24515_/Q -> _22394_/D : -0.597360
+[hold reg-reg] _24119_/Q -> _25582_/D : -0.596986
+[hold reg-reg] _22720_/Q -> _24416_/D : -0.596966
+[hold reg-reg] _23198_/Q -> _25593_/D : -0.596900
+[hold reg-reg] _22847_/Q -> _25466_/D : -0.594687
+[hold reg-reg] _24363_/Q -> _24369_/D : -0.592889
+[hold reg-reg] _23497_/Q -> _25451_/D : -0.590758
+[hold reg-reg] _23190_/Q -> _25586_/D : -0.589489
+[hold reg-reg] _24570_/Q -> _25579_/D : -0.589338
+[hold reg-reg] _22857_/Q -> _25478_/D : -0.588752
+[hold reg-reg] _23024_/Q -> _24114_/D : -0.587557
+[hold reg-reg] _23022_/Q -> _24112_/D : -0.587448
+[hold reg-reg] _24554_/Q -> _25571_/D : -0.586741
+[hold reg-reg] _25486_/Q -> _25433_/D : -0.583478
+[hold reg-reg] _24075_/Q -> _25537_/D : -0.583372
+[hold reg-reg] _24078_/Q -> _22833_/D : -0.581666
+[hold reg-reg] _23924_/Q -> _24099_/D : -0.580789
+[hold reg-reg] _23492_/Q -> _25446_/D : -0.578380
+[hold reg-reg] _22917_/Q -> _22918_/D : -0.577247
+[hold reg-reg] _25516_/Q -> _25410_/D : -0.576946
+[hold reg-reg] _25466_/Q -> _25431_/D : -0.573383
+[hold reg-reg] _25597_/Q -> _25526_/D : -0.572307
+[hold reg-reg] _25458_/Q -> _25374_/D : -0.570047
+[hold reg-reg] _22925_/Q -> _22926_/D : -0.568184
+[hold reg-reg] _22921_/Q -> _22922_/D : -0.564649
+[hold reg-reg] _23413_/Q -> _25531_/D : -0.564429
+[hold reg-reg] _24560_/Q -> _25574_/D : -0.561995
+[hold reg-reg] _23573_/Q -> _25378_/D : -0.561363
+[hold reg-reg] _25486_/Q -> _25435_/D : -0.558034
+[hold reg-reg] _25469_/Q -> _25414_/D : -0.557547
+[hold reg-reg] _25509_/Q -> _25421_/D : -0.556460
+[hold reg-reg] _25517_/Q -> _25426_/D : -0.555799
+[hold reg-reg] _24041_/Q -> _25542_/D : -0.553120
+[hold reg-reg] _25419_/Q -> _25382_/D : -0.552364
+[hold reg-reg] _23837_/Q -> _24780_/D : -0.549676
+[hold reg-reg] _22863_/Q -> _25482_/D : -0.549241
+[hold reg-reg] _23197_/Q -> _25595_/D : -0.547969
+[hold reg-reg] _23482_/Q -> _25432_/D : -0.547121
+[hold reg-reg] _25466_/Q -> _25429_/D : -0.545715
+[hold reg-reg] _23170_/Q -> _25566_/D : -0.543533
+[hold reg-reg] _25410_/Q -> _22423_/D : -0.543125
+[hold reg-reg] _23138_/Q -> _25534_/D : -0.542956
+[hold reg-reg] _25459_/Q -> _25390_/D : -0.542350
+[hold reg-reg] _23865_/Q -> _24120_/D : -0.539950
+[hold reg-reg] _23478_/Q -> _25428_/D : -0.539771
+[hold reg-reg] _22662_/Q -> _24567_/D : -0.537211
+[hold reg-reg] _24536_/Q -> _22370_/D : -0.535264
+[hold reg-reg] _23840_/Q -> _24775_/D : -0.535115
+[hold reg-reg] _23558_/Q -> _22424_/D : -0.534209
+[hold reg-reg] _25554_/Q -> _25502_/D : -0.534163
+[hold reg-reg] _24752_/Q -> _22348_/D : -0.531923
+[hold reg-reg] _25509_/Q -> _25422_/D : -0.531765
+[hold reg-reg] _25477_/Q -> _25413_/D : -0.531147
+[hold reg-reg] _23874_/Q -> _24129_/D : -0.527809
+[hold reg-reg] _23933_/Q -> _24108_/D : -0.524615
+[hold reg-reg] _23871_/Q -> _24126_/D : -0.524276
+[hold reg-reg] _23844_/Q -> _24771_/D : -0.523528
+[hold reg-reg] _25486_/Q -> _25434_/D : -0.522297
+[hold reg-reg] _25493_/Q -> _25417_/D : -0.521368
+[hold reg-reg] _23853_/Q -> _24764_/D : -0.518295
+[hold reg-reg] _22903_/Q -> _25523_/D : -0.517488
+[hold reg-reg] _22755_/Q -> _23190_/D : -0.515144
+[hold reg-reg] _23496_/Q -> _25450_/D : -0.514932
+[hold reg-reg] _24561_/Q -> _25591_/D : -0.514341
+[hold reg-reg] _23196_/Q -> _25594_/D : -0.513404
+[hold reg-reg] _23862_/Q -> _24117_/D : -0.511639
+[hold reg-reg] _23863_/Q -> _24118_/D : -0.510184
+[hold reg-reg] _23866_/Q -> _24121_/D : -0.509482
+[hold reg-reg] _25410_/Q -> _22422_/D : -0.508553
+[hold reg-reg] _25523_/Q -> _25458_/D : -0.508427
+[hold reg-reg] _23864_/Q -> _24119_/D : -0.505809
+[hold reg-reg] _24362_/Q -> _24379_/D : -0.505102
+[hold reg-reg] _25466_/Q -> _25430_/D : -0.504858
+[hold reg-reg] _24362_/Q -> _24371_/D : -0.503521
+[hold reg-reg] _23911_/Q -> _24086_/D : -0.499950
+[hold reg-reg] _25510_/Q -> _25438_/D : -0.498170
+[hold reg-reg] _24405_/Q -> _22387_/D : -0.498112
+[hold reg-reg] _24107_/Q -> _25570_/D : -0.494588
+[hold reg-reg] _25363_/Q -> _24109_/D : -0.493960
+[hold reg-reg] _25363_/Q -> _24105_/D : -0.493131
+[hold reg-reg] _22616_/Q -> _24759_/D : -0.491957
+[hold reg-reg] _23940_/Q -> _24021_/D : -0.487761
+[hold reg-reg] _24571_/Q -> _25547_/D : -0.487374
+[hold reg-reg] _22625_/Q -> _24756_/D : -0.485752
+[hold reg-reg] _22936_/Q -> _25292_/D : -0.482736
+[hold reg-reg] _22624_/Q -> _24755_/D : -0.482348
+[hold reg-reg] _23923_/Q -> _24098_/D : -0.481402
+[hold reg-reg] _24560_/Q -> _25575_/D : -0.480263
+[hold reg-reg] _25412_/Q -> _22512_/D : -0.480121
+[hold reg-reg] _23938_/Q -> _24019_/D : -0.477259
+[hold reg-reg] _24780_/Q -> _22391_/D : -0.476003
+[hold reg-reg] _24753_/Q -> _22347_/D : -0.475408
+[hold reg-reg] _24416_/Q -> _22407_/D : -0.473399
+[hold reg-reg] _25553_/Q -> _25486_/D : -0.466503
+[hold reg-reg] _23912_/Q -> _24087_/D : -0.466159
+[hold reg-reg] _24536_/Q -> _22371_/D : -0.465754
+[hold reg-reg] _24555_/Q -> _25539_/D : -0.462469
+[hold reg-reg] _23297_/Q -> _25600_/D : -0.462469
+[hold reg-reg] _22897_/Q -> _25518_/D : -0.460570
+[hold reg-reg] _23869_/Q -> _24124_/D : -0.460464
+[hold reg-reg] _24426_/Q -> _22353_/D : -0.457721
+[hold reg-reg] _24222_/Q -> _24223_/D : -0.455882
+[hold reg-reg] _24761_/Q -> _22349_/D : -0.453495
+[hold reg-reg] _24139_/Q -> _24140_/D : -0.452760
+[hold reg-reg] _23937_/Q -> _24018_/D : -0.450692
+[hold reg-reg] _22903_/Q -> _25522_/D : -0.450425
+[hold reg-reg] _24362_/Q -> _24372_/D : -0.449626
+[hold reg-reg] _24753_/Q -> _22346_/D : -0.446521
+[hold reg-reg] _24568_/Q -> _25578_/D : -0.444174
+[hold reg-reg] _23868_/Q -> _24123_/D : -0.439606
+[hold reg-reg] _25481_/Q -> _25418_/D : -0.437598
+[hold reg-reg] _23925_/Q -> _24100_/D : -0.437160
+[hold reg-reg] _23021_/Q -> _24111_/D : -0.436204
+[hold reg-reg] _24780_/Q -> _22382_/D : -0.434261
+[hold reg-reg] _23928_/Q -> _24103_/D : -0.433014
+[hold reg-reg] _23939_/Q -> _24020_/D : -0.432948
+[hold reg-reg] _22944_/Q -> _24133_/D : -0.431958
+[hold reg-reg] _23146_/Q -> _25543_/D : -0.431044
+[hold reg-reg] _24251_/Q -> _24252_/D : -0.427901
+[hold reg-reg] _24402_/Q -> _22398_/D : -0.427747
+[hold reg-reg] _24363_/Q -> _24368_/D : -0.425979
+[hold reg-reg] _24447_/Q -> _22541_/D : -0.423851
+[hold reg-reg] _23500_/Q -> _25454_/D : -0.423364
+[hold reg-reg] _24414_/Q -> _22552_/D : -0.422792
+[hold reg-reg] _22942_/Q -> _24131_/D : -0.418709
+[hold reg-reg] _23292_/Q -> _22820_/D : -0.413547
+[hold reg-reg] _22943_/Q -> _24132_/D : -0.411861
+[hold reg-reg] _22941_/Q -> _24130_/D : -0.411658
+[hold reg-reg] _24410_/Q -> _22354_/D : -0.410440
+[hold reg-reg] _24426_/Q -> _22356_/D : -0.408923
+[hold reg-reg] _24533_/Q -> _22361_/D : -0.408653
+[hold reg-reg] _24426_/Q -> _22355_/D : -0.408496
+[hold reg-reg] _24655_/Q -> _24511_/D : -0.403684
+[hold reg-reg] _24659_/Q -> _24515_/D : -0.400240
+[hold reg-reg] _24664_/Q -> _24520_/D : -0.399927
+[hold reg-reg] _24440_/Q -> _22364_/D : -0.399726
+[hold reg-reg] _23880_/Q -> _24055_/D : -0.391584
+[hold reg-reg] _24959_/Q -> _24531_/D : -0.391543
+[hold reg-reg] _24414_/Q -> _22549_/D : -0.390326
+[hold reg-reg] _24364_/Q -> _24378_/D : -0.386756
+[hold reg-reg] _24508_/Q -> _24536_/D : -0.385905
+[hold reg-reg] _24409_/Q -> _22358_/D : -0.385882
+[hold reg-reg] _24409_/Q -> _22359_/D : -0.385830
+[hold reg-reg] _24447_/Q -> _22542_/D : -0.385793
+[hold reg-reg] _24364_/Q -> _24370_/D : -0.382778
+[hold reg-reg] _23906_/Q -> _24081_/D : -0.382467
+[hold reg-reg] _23888_/Q -> _24063_/D : -0.382085
+[hold reg-reg] _24425_/Q -> _22360_/D : -0.379684
+[hold reg-reg] _25363_/Q -> _24066_/D : -0.379597
+[hold reg-reg] _25363_/Q -> _24085_/D : -0.379496
+[hold reg-reg] _25363_/Q -> _24080_/D : -0.378694
+[hold reg-reg] _25363_/Q -> _24091_/D : -0.376460
+[hold reg-reg] _24671_/Q -> _24527_/D : -0.374977
+[hold reg-reg] _23899_/Q -> _24074_/D : -0.374204
+[hold reg-reg] _23023_/Q -> _24113_/D : -0.366819
+[hold reg-reg] _23908_/Q -> _24083_/D : -0.362993
+[hold reg-reg] _23881_/Q -> _24056_/D : -0.360204
+[hold reg-reg] _23882_/Q -> _24057_/D : -0.359735
+[hold reg-reg] _23921_/Q -> _24096_/D : -0.357417
+[hold reg-reg] _23915_/Q -> _24090_/D : -0.354794
+[hold reg-reg] _23920_/Q -> _24095_/D : -0.354749
+[hold reg-reg] _24533_/Q -> _22362_/D : -0.353939
+[hold reg-reg] _23889_/Q -> _24064_/D : -0.353719
+[hold reg-reg] _23914_/Q -> _24089_/D : -0.353536
+[hold reg-reg] _23913_/Q -> _24088_/D : -0.353118
+[hold reg-reg] _25363_/Q -> _24093_/D : -0.348885
+[hold reg-reg] _25363_/Q -> _24094_/D : -0.346839
+[hold reg-reg] _23890_/Q -> _24065_/D : -0.345118
+[hold reg-reg] _25363_/Q -> _24072_/D : -0.343155
+[hold reg-reg] _24457_/Q -> _22357_/D : -0.342556
+[hold reg-reg] _25363_/Q -> _24097_/D : -0.342135
+[hold reg-reg] _25363_/Q -> _24071_/D : -0.341089
+[hold reg-reg] _25363_/Q -> _24070_/D : -0.340135
+[hold reg-reg] _23893_/Q -> _24068_/D : -0.335634
+[hold reg-reg] _24533_/Q -> _22363_/D : -0.335556
+[hold reg-reg] _23909_/Q -> _24084_/D : -0.335280
+[hold reg-reg] _23900_/Q -> _24075_/D : -0.334937
+[hold reg-reg] _25295_/Q -> _25296_/D : -0.334433
+[hold reg-reg] _23907_/Q -> _24082_/D : -0.331154
+[hold reg-reg] _23892_/Q -> _24067_/D : -0.327656
+[hold reg-reg] _25363_/Q -> _24054_/D : -0.324935
+[hold reg-reg] _23904_/Q -> _24079_/D : -0.324137
+[hold reg-reg] _23931_/Q -> _24106_/D : -0.323789
+[hold reg-reg] _25363_/Q -> _24101_/D : -0.323066
+[hold reg-reg] _25363_/Q -> _24102_/D : -0.322730
+[hold reg-reg] _23870_/Q -> _24125_/D : -0.320645
+[hold reg-reg] _24443_/Q -> _22351_/D : -0.312335
+[hold reg-reg] _23917_/Q -> _24092_/D : -0.310001
+[hold reg-reg] _23901_/Q -> _24076_/D : -0.307900
+[hold reg-reg] _23935_/Q -> _24110_/D : -0.307281
+[hold reg-reg] _25363_/Q -> _24107_/D : -0.303780
+[hold reg-reg] _23929_/Q -> _24104_/D : -0.295156
+[hold reg-reg] _23413_/Q -> _23414_/D : -0.293428
+[hold reg-reg] _24443_/Q -> _22352_/D : -0.277424
+[hold reg-reg] _22936_/Q -> _25290_/D : -0.267532
+[hold reg-reg] _24445_/Q -> _22559_/D : -0.267308
+[hold reg-reg] _24446_/Q -> _22550_/D : -0.263809
+[hold reg-reg] _23894_/Q -> _24069_/D : -0.263254
+[hold reg-reg] _22936_/Q -> _25289_/D : -0.259703
+[hold reg-reg] _23296_/Q -> _22904_/D : -0.257620
+[hold reg-reg] _24761_/Q -> _22350_/D : -0.257012
+[hold reg-reg] _24447_/Q -> _22543_/D : -0.253051
+[hold reg-reg] _24447_/Q -> _22544_/D : -0.245837
+[hold reg-reg] _22936_/Q -> _25288_/D : -0.243945
+[hold reg-reg] _25290_/Q -> _25291_/D : -0.238170
+[hold reg-reg] _24397_/Q -> _22560_/D : -0.214342
+[hold reg-reg] _22936_/Q -> _25287_/D : -0.208505
+[hold reg-reg] _22627_/Q -> _23114_/D : -0.188805
+[hold reg-reg] _23416_/Q -> _23417_/D : -0.174742
+[hold reg-reg] _23936_/Q -> _24017_/D : -0.151932
+[hold reg-reg] _25292_/Q -> _25293_/D : -0.150179
+[hold reg-reg] _24414_/Q -> _22551_/D : -0.134589
+[hold reg-reg] _25363_/Q -> _23420_/D : -0.071932
+[setup reg-out] _23290_/Q -> busy : -7.335544
+[setup reg-out] _23227_/Q -> uart_tx : -6.975784
+[setup reg-out] _22685_/Q -> selftest_pass : -5.978501
+[setup reg-out] _22684_/Q -> selftest_done : -5.897059
+[setup reg-out] _22694_/Q -> remanence_alarm : -5.702040
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 3262
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: -1.537979
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 3258
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 5
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 11.325718
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+%OL_END_REPORT
+%OL_CREATE_REPORT unpropagated.rpt
+%OL_END_REPORT
+%OL_CREATE_REPORT clock.rpt
+Clock: clk
+Sources: clk 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 20.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                  20.000000    0.000000 10.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock clk
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+15.886491         network latency _23071_/CLK
+        18.391836 network latency _23248_/CLK
+---------------
+15.886491 18.391836 latency
+        2.505345 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+9.837295         network latency _23071_/CLK
+        11.649577 network latency _23325_/CLK
+---------------
+9.837295 11.649577 latency
+        1.812282 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+clk period_min = 8.67 fmax = 115.28
+%OL_END_REPORT

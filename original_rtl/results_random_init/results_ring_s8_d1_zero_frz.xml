@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796664522" />
+    <testcase name="official_vectors" classname="test_present80_ring" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring.py" lineno="39" time="0.03772783279418945" sim_time_ns="820.001" ratio_time="21734.643611076706" />
+    <testcase name="back_to_back_throughput" classname="test_present80_ring" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring.py" lineno="55" time="0.8669521808624268" sim_time_ns="13350.001" ratio_time="15398.774343839455" />
+    <testcase name="random_traffic" classname="test_present80_ring" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring.py" lineno="78" time="0.9274001121520996" sim_time_ns="15480.001" ratio_time="16691.825671745424" />
+    <testcase name="reset_mid_stream" classname="test_present80_ring" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring.py" lineno="94" time="0.11831164360046387" sim_time_ns="2030.0010000000002" ratio_time="17158.08299354943" />
+  </testsuite>
+</testsuites>

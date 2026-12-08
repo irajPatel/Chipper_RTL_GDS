@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/39-openroad-globalrouting/or_metrics_out.json /nix/store/p1iwjlvmsjzi9j2m3jsvxcp3v4ni19ds-python3-3.12.10-env/lib/python3.12/site-packages/librelane/scripts/openroad/grt.tcl

@@ -1,0 +1,11 @@
+UNPROTECTED: n=4000/group~, noise=2.0, dummy_shares=0
+max |t| = 73.01  (threshold 4.5)  ->  LEAK DETECTED
+  round 1: t =   -0.81
+  round 2: t =   +2.26
+  round 3: t =  +10.80
+  round 4: t =  +36.79
+  round 5: t =  -73.01
+  round 6: t =   +0.14
+  round 7: t =  +26.83
+  round 8: t =  +38.52
+wrote tvla.png

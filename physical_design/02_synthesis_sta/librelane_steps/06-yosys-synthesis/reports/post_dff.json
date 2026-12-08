@@ -1,0 +1,61 @@
+{
+   "creator": "Yosys 0.54 (git sha1 db72ec3bde296a9512b2d1e6fabf81cfb07c2c1b, clang++ 19.1.7 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/tmp/1680771853144a5085c1c24799823cbe.lib ",
+   "modules": {
+      "\\ringsec80_top": {
+         "num_wires":         13490,
+         "num_wire_bits":     21218,
+         "num_pub_wires":     103,
+         "num_pub_wire_bits": 6853,
+         "num_ports":         9,
+         "num_port_bits":     9,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         18108,
+         "area":              69510.416000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1900,
+            "$_AND_": 497,
+            "$_MUX_": 6471,
+            "$_NAND_": 408,
+            "$_NOR_": 346,
+            "$_NOT_": 551,
+            "$_ORNOT_": 338,
+            "$_OR_": 2297,
+            "$_XNOR_": 1339,
+            "$_XOR_": 694,
+            "sky130_fd_sc_hd__dfstp_2": 4,
+            "sky130_fd_sc_hd__dfxtp_2": 3263
+         }
+      }
+   },
+      "design": {
+         "num_wires":         13490,
+         "num_wire_bits":     21218,
+         "num_pub_wires":     103,
+         "num_pub_wire_bits": 6853,
+         "num_ports":         9,
+         "num_port_bits":     9,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         18108,
+         "area":              69510.416000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1900,
+            "$_AND_": 497,
+            "$_MUX_": 6471,
+            "$_NAND_": 408,
+            "$_NOR_": 346,
+            "$_NOT_": 551,
+            "$_ORNOT_": 338,
+            "$_OR_": 2297,
+            "$_XNOR_": 1339,
+            "$_XOR_": 694,
+            "sky130_fd_sc_hd__dfstp_2": 4,
+            "sky130_fd_sc_hd__dfxtp_2": 3263
+         }
+      }
+}
+

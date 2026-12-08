@@ -1,0 +1,42 @@
+Reading technology LEF file at '/home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef'…
+[INFO ODB-0227] LEF file: /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef, created 14 layers, 25 vias
+Reading cell LEF file at '/home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef, created 8 library cells
+Reading cell LEF file at '/home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef, created 437 library cells
+[INFO ODB-0127] Reading DEF file: /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/55-odb-cellfrequencytables/ringsec80_top.def
+[INFO ODB-0128] Design: ringsec80_top
+[INFO ODB-0130]     Created 11 pins.
+[INFO ODB-0131]     Created 94147 components and 425140 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 364144 connections.
+[INFO ODB-0133]     Created 19278 nets and 60707 connections.
+[INFO ODB-0134] Finished DEF file: /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/55-odb-cellfrequencytables/ringsec80_top.def
+Using RCX ruleset '/home/iraj/.ciel/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre'…
+[INFO RCX-0431] Defined process_corner CURRENT_CORNER with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner CURRENT_CORNER
++ extract_parasitics  -ext_model_file /home/iraj/.ciel/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre -lef_res
+[INFO RCX-0435] Reading extraction model file /home/iraj/.ciel/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre ...
+[INFO RCX-0436] RC segment generation ringsec80_top (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 68839 rc segments
+[INFO RCX-0439] Coupling Cap extraction ringsec80_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 51% of 128414 wires extracted
+[INFO RCX-0442] 100% of 128414 wires extracted
+[INFO RCX-0045] Extract 19278 nets, 88117 rsegs, 88117 caps, 159197 ccs
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                             68148  232638.12
+  Tap cell                               6222    7784.97
+  Antenna cell                            215     538.02
+  Standard cell                         19562  193240.33
+  Total                                 94147  434201.43
+Writing extracted parasitics to '/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/56-openroad-rcx/nom/ringsec80_top.nom.spef'…
+[INFO RCX-0443] 19278 nets finished

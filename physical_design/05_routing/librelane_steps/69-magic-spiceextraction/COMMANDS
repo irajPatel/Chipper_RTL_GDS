@@ -1,0 +1,1 @@
+magic -dnull -noconsole -rcfile /home/iraj/.ciel/sky130A/libs.tech/magic/sky130A.magicrc /nix/store/p1iwjlvmsjzi9j2m3jsvxcp3v4ni19ds-python3-3.12.10-env/lib/python3.12/site-packages/librelane/scripts/magic/wrapper.tcl

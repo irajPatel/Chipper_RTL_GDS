@@ -1,0 +1,11 @@
+PATCHED (masking): n=4000/group~, noise=2.0, dummy_shares=0
+max |t| = 1.27  (threshold 4.5)  ->  no first-order leak detected
+  round 1: t =   -0.40
+  round 2: t =   -0.29
+  round 3: t =   +0.83
+  round 4: t =   +0.93
+  round 5: t =   -0.51
+  round 6: t =   +0.29
+  round 7: t =   +1.27
+  round 8: t =   -0.39
+wrote tvla_masking.png

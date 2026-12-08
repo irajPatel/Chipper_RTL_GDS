@@ -1,0 +1,11 @@
+traces=4000  noise=2.0
+recovered K1 = 0123456789abcdef
+true      K1 = 0123456789abcdef   nibbles correct: 16/16
+full key     = 0123456789abcdef1357
+SUCCESS: recovered the 80-bit secret key
+traces to break (all 16 nibbles correct): 1400
+wrote cpa_result.png
+
+real	0m7.713s
+user	0m8.593s
+sys	0m0.162s

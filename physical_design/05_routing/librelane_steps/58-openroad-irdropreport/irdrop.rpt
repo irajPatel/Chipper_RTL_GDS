@@ -1,0 +1,24 @@
++ analyze_power_grid -net VPWR -voltage_file /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/58-openroad-irdropreport/net-VPWR.csv
+[INFO PSM-0040] All shapes on net VPWR are connected.
+########## IR report #################
+Net              : VPWR
+Corner           : nom_tt_025C_1v80
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 7.32e-05 V
+Worstcase IR drop: 5.78e-04 V
+Percentage drop  : 0.03 %
+######################################
++ analyze_power_grid -net VGND -voltage_file /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/58-openroad-irdropreport/net-VGND.csv
+[INFO PSM-0040] All shapes on net VGND are connected.
+########## IR report #################
+Net              : VGND
+Corner           : nom_tt_025C_1v80
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 5.55e-04 V
+Average voltage  : 7.25e-05 V
+Average IR drop  : 7.25e-05 V
+Worstcase IR drop: 5.55e-04 V
+Percentage drop  : 0.03 %
+######################################

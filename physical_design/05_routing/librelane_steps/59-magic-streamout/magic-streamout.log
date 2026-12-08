@@ -1,0 +1,1591 @@
+
+Magic 8.3 revision 528 - Compiled on Sat Jun 21 19:19:56 UTC 2025.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/nix/store/p1iwjlvmsjzi9j2m3jsvxcp3v4ni19ds-python3-3.12.10-env/lib/python3.12/site-packages/librelane/scripts/magic/wrapper.tcl" from command line.
+> gds read /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: sky130_fd_sc_hd
+Reading "sky130_fd_sc_hd__or4bb_4".
+Reading "sky130_fd_sc_hd__probe_p_8".
+Reading "sky130_fd_sc_hd__probec_p_8".
+Reading "sky130_fd_sc_hd__sdfbbn_1".
+Reading "sky130_fd_sc_hd__sdfbbn_2".
+Reading "sky130_fd_sc_hd__sdfbbp_1".
+Reading "sky130_fd_sc_hd__sdfrbp_1".
+Reading "sky130_fd_sc_hd__sdfrbp_2".
+Reading "sky130_fd_sc_hd__sdfrtn_1".
+Reading "sky130_fd_sc_hd__sdfrtp_1".
+Reading "sky130_fd_sc_hd__sdfrtp_2".
+Reading "sky130_fd_sc_hd__sdfrtp_4".
+Reading "sky130_fd_sc_hd__sdfsbp_1".
+Reading "sky130_fd_sc_hd__sdfsbp_2".
+Reading "sky130_fd_sc_hd__sdfstp_1".
+Reading "sky130_fd_sc_hd__sdfstp_2".
+Reading "sky130_fd_sc_hd__sdfstp_4".
+Reading "sky130_fd_sc_hd__sdfxbp_1".
+Reading "sky130_fd_sc_hd__sdfxbp_2".
+Reading "sky130_fd_sc_hd__sdfxtp_1".
+Reading "sky130_fd_sc_hd__sdfxtp_2".
+Reading "sky130_fd_sc_hd__sdfxtp_4".
+Reading "sky130_fd_sc_hd__sdlclkp_1".
+Reading "sky130_fd_sc_hd__sdlclkp_2".
+Reading "sky130_fd_sc_hd__sdlclkp_4".
+Reading "sky130_fd_sc_hd__sedfxbp_1".
+Reading "sky130_fd_sc_hd__sedfxbp_2".
+Reading "sky130_fd_sc_hd__xnor2_2".
+Reading "sky130_fd_sc_hd__xnor2_1".
+Reading "sky130_fd_sc_hd__tapvpwrvgnd_1".
+Reading "sky130_fd_sc_hd__tapvgnd_1".
+Reading "sky130_fd_sc_hd__tapvgnd2_1".
+Reading "sky130_fd_sc_hd__tap_2".
+Reading "sky130_fd_sc_hd__tap_1".
+Reading "sky130_fd_sc_hd__sedfxtp_4".
+Reading "sky130_fd_sc_hd__sedfxtp_2".
+Reading "sky130_fd_sc_hd__sedfxtp_1".
+Reading "sky130_fd_sc_hd__xnor2_4".
+Reading "sky130_fd_sc_hd__xnor3_1".
+Reading "sky130_fd_sc_hd__xnor3_2".
+Reading "sky130_fd_sc_hd__xnor3_4".
+Reading "sky130_fd_sc_hd__xor2_1".
+Reading "sky130_fd_sc_hd__xor2_2".
+Reading "sky130_fd_sc_hd__xor2_4".
+Reading "sky130_fd_sc_hd__xor3_1".
+Reading "sky130_fd_sc_hd__xor3_2".
+Reading "sky130_fd_sc_hd__xor3_4".
+Reading "sky130_fd_sc_hd__o41a_2".
+Reading "sky130_fd_sc_hd__o41a_4".
+Reading "sky130_fd_sc_hd__o41ai_1".
+Reading "sky130_fd_sc_hd__o41ai_2".
+Reading "sky130_fd_sc_hd__o41ai_4".
+Reading "sky130_fd_sc_hd__o211a_1".
+Reading "sky130_fd_sc_hd__o211a_2".
+Reading "sky130_fd_sc_hd__o211a_4".
+Reading "sky130_fd_sc_hd__o211ai_1".
+Reading "sky130_fd_sc_hd__o211ai_2".
+Reading "sky130_fd_sc_hd__o211ai_4".
+Reading "sky130_fd_sc_hd__o221a_1".
+Reading "sky130_fd_sc_hd__o221a_2".
+Reading "sky130_fd_sc_hd__o221a_4".
+Reading "sky130_fd_sc_hd__o221ai_1".
+Reading "sky130_fd_sc_hd__o221ai_2".
+Reading "sky130_fd_sc_hd__o311a_1".
+Reading "sky130_fd_sc_hd__o311a_2".
+Reading "sky130_fd_sc_hd__o311a_4".
+Reading "sky130_fd_sc_hd__o311ai_0".
+Reading "sky130_fd_sc_hd__o311ai_1".
+Reading "sky130_fd_sc_hd__o221ai_4".
+Reading "sky130_fd_sc_hd__o311ai_2".
+Reading "sky130_fd_sc_hd__o311ai_4".
+Reading "sky130_fd_sc_hd__o2111a_1".
+Reading "sky130_fd_sc_hd__o2111a_2".
+Reading "sky130_fd_sc_hd__o2111a_4".
+Reading "sky130_fd_sc_hd__o2111ai_1".
+Reading "sky130_fd_sc_hd__o2111ai_2".
+Reading "sky130_fd_sc_hd__o2111ai_4".
+Reading "sky130_fd_sc_hd__or2_0".
+Reading "sky130_fd_sc_hd__or2_1".
+Reading "sky130_fd_sc_hd__or2_2".
+Reading "sky130_fd_sc_hd__or2_4".
+Reading "sky130_fd_sc_hd__or2b_1".
+Reading "sky130_fd_sc_hd__or2b_2".
+Reading "sky130_fd_sc_hd__or2b_4".
+Reading "sky130_fd_sc_hd__or3_1".
+Reading "sky130_fd_sc_hd__or3_2".
+Reading "sky130_fd_sc_hd__or3_4".
+Reading "sky130_fd_sc_hd__or3b_4".
+Reading "sky130_fd_sc_hd__or3b_2".
+Reading "sky130_fd_sc_hd__or3b_1".
+Reading "sky130_fd_sc_hd__or4_4".
+Reading "sky130_fd_sc_hd__or4_2".
+Reading "sky130_fd_sc_hd__or4_1".
+Reading "sky130_fd_sc_hd__or4b_4".
+Reading "sky130_fd_sc_hd__or4b_2".
+Reading "sky130_fd_sc_hd__or4b_1".
+Reading "sky130_fd_sc_hd__or4bb_1".
+Reading "sky130_fd_sc_hd__or4bb_2".
+Reading "sky130_fd_sc_hd__nor3_4".
+Reading "sky130_fd_sc_hd__nor3b_1".
+Reading "sky130_fd_sc_hd__nor3b_2".
+Reading "sky130_fd_sc_hd__nor3b_4".
+Reading "sky130_fd_sc_hd__nor4_1".
+Reading "sky130_fd_sc_hd__nor4_2".
+Reading "sky130_fd_sc_hd__nor4_4".
+Reading "sky130_fd_sc_hd__nor4b_1".
+Reading "sky130_fd_sc_hd__nor4b_2".
+Reading "sky130_fd_sc_hd__nor4b_4".
+Reading "sky130_fd_sc_hd__nor4bb_1".
+Reading "sky130_fd_sc_hd__nor4bb_2".
+Reading "sky130_fd_sc_hd__nor4bb_4".
+Moving label "k" from mvpsubdiff to ndiff in cell sky130_fd_sc_hd__nor4bb_4.
+Reading "sky130_fd_sc_hd__o2bb2a_1".
+Reading "sky130_fd_sc_hd__o2bb2a_2".
+Reading "sky130_fd_sc_hd__o2bb2a_4".
+Reading "sky130_fd_sc_hd__o21ai_4".
+Reading "sky130_fd_sc_hd__o21ai_2".
+Reading "sky130_fd_sc_hd__o21ai_1".
+Reading "sky130_fd_sc_hd__o21ai_0".
+Reading "sky130_fd_sc_hd__o21a_4".
+Reading "sky130_fd_sc_hd__o21a_2".
+Reading "sky130_fd_sc_hd__o21a_1".
+Reading "sky130_fd_sc_hd__o2bb2ai_4".
+Reading "sky130_fd_sc_hd__o2bb2ai_2".
+Reading "sky130_fd_sc_hd__o2bb2ai_1".
+Reading "sky130_fd_sc_hd__o21ba_1".
+Reading "sky130_fd_sc_hd__o21ba_2".
+Reading "sky130_fd_sc_hd__o21ba_4".
+Reading "sky130_fd_sc_hd__o21bai_1".
+Reading "sky130_fd_sc_hd__o21bai_2".
+Reading "sky130_fd_sc_hd__o21bai_4".
+Reading "sky130_fd_sc_hd__o22a_1".
+Reading "sky130_fd_sc_hd__o22a_2".
+Reading "sky130_fd_sc_hd__o22a_4".
+Reading "sky130_fd_sc_hd__o22ai_1".
+Reading "sky130_fd_sc_hd__o22ai_2".
+Reading "sky130_fd_sc_hd__o22ai_4".
+Reading "sky130_fd_sc_hd__o31a_1".
+Reading "sky130_fd_sc_hd__o31a_2".
+Reading "sky130_fd_sc_hd__o31a_4".
+Reading "sky130_fd_sc_hd__o31ai_1".
+Reading "sky130_fd_sc_hd__o31ai_2".
+Reading "sky130_fd_sc_hd__o31ai_4".
+Reading "sky130_fd_sc_hd__o32a_1".
+Reading "sky130_fd_sc_hd__o32a_2".
+Reading "sky130_fd_sc_hd__o32a_4".
+Reading "sky130_fd_sc_hd__o32ai_1".
+Reading "sky130_fd_sc_hd__o32ai_2".
+Reading "sky130_fd_sc_hd__o32ai_4".
+Reading "sky130_fd_sc_hd__o41a_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_16".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrckapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1".
+CIF file read warning: CIF style sky130(): units rescaled by factor of 5 / 1
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4".
+Reading "sky130_fd_sc_hd__nor2_2".
+Reading "sky130_fd_sc_hd__nand2_2".
+Reading "sky130_fd_sc_hd__inv_2".
+Reading "sky130_fd_sc_hd__conb_1".
+Reading "sky130_fd_sc_hd__macro_sparecell".
+Reading "sky130_fd_sc_hd__maj3_1".
+Reading "sky130_fd_sc_hd__maj3_2".
+Reading "sky130_fd_sc_hd__maj3_4".
+Reading "sky130_fd_sc_hd__mux2_1".
+Reading "sky130_fd_sc_hd__mux2_2".
+Reading "sky130_fd_sc_hd__mux2_4".
+Reading "sky130_fd_sc_hd__mux2i_1".
+Reading "sky130_fd_sc_hd__mux2i_2".
+Reading "sky130_fd_sc_hd__mux2_8".
+Reading "sky130_fd_sc_hd__mux2i_4".
+Reading "sky130_fd_sc_hd__mux4_1".
+Reading "sky130_fd_sc_hd__mux4_2".
+Reading "sky130_fd_sc_hd__mux4_4".
+Reading "sky130_fd_sc_hd__nand2_1".
+Reading "sky130_fd_sc_hd__nand2_4".
+Reading "sky130_fd_sc_hd__nand2_8".
+Reading "sky130_fd_sc_hd__nand2b_1".
+Reading "sky130_fd_sc_hd__nand2b_2".
+Reading "sky130_fd_sc_hd__nand2b_4".
+Reading "sky130_fd_sc_hd__nand3_1".
+Reading "sky130_fd_sc_hd__nand3_2".
+Reading "sky130_fd_sc_hd__nand3_4".
+Reading "sky130_fd_sc_hd__nand3b_1".
+Reading "sky130_fd_sc_hd__nand3b_2".
+Reading "sky130_fd_sc_hd__nand3b_4".
+Reading "sky130_fd_sc_hd__nand4_1".
+Reading "sky130_fd_sc_hd__nand4_2".
+Reading "sky130_fd_sc_hd__nand4_4".
+Reading "sky130_fd_sc_hd__nand4b_1".
+Reading "sky130_fd_sc_hd__nand4b_2".
+Reading "sky130_fd_sc_hd__nand4bb_1".
+Reading "sky130_fd_sc_hd__nand4bb_2".
+Reading "sky130_fd_sc_hd__nor2_1".
+Reading "sky130_fd_sc_hd__nor2_4".
+Reading "sky130_fd_sc_hd__nor2_8".
+Reading "sky130_fd_sc_hd__nor2b_1".
+Reading "sky130_fd_sc_hd__nor2b_2".
+Reading "sky130_fd_sc_hd__nor2b_4".
+Reading "sky130_fd_sc_hd__nand4b_4".
+Reading "sky130_fd_sc_hd__nand4bb_4".
+Reading "sky130_fd_sc_hd__nor3_1".
+Reading "sky130_fd_sc_hd__nor3_2".
+Reading "sky130_fd_sc_hd__einvn_2".
+Reading "sky130_fd_sc_hd__einvn_4".
+Reading "sky130_fd_sc_hd__einvn_8".
+Reading "sky130_fd_sc_hd__einvp_1".
+Reading "sky130_fd_sc_hd__einvp_2".
+Reading "sky130_fd_sc_hd__einvp_4".
+Reading "sky130_fd_sc_hd__einvp_8".
+Reading "sky130_fd_sc_hd__fa_1".
+Reading "sky130_fd_sc_hd__fa_2".
+Reading "sky130_fd_sc_hd__fa_4".
+Reading "sky130_fd_sc_hd__fah_1".
+Reading "sky130_fd_sc_hd__fahcin_1".
+Reading "sky130_fd_sc_hd__fahcon_1".
+Reading "sky130_fd_sc_hd__fill_1".
+Reading "sky130_fd_sc_hd__fill_2".
+Reading "sky130_fd_sc_hd__fill_4".
+Reading "sky130_fd_sc_hd__inv_16".
+Reading "sky130_fd_sc_hd__inv_12".
+Reading "sky130_fd_sc_hd__inv_8".
+Reading "sky130_fd_sc_hd__inv_6".
+Reading "sky130_fd_sc_hd__inv_4".
+Reading "sky130_fd_sc_hd__inv_1".
+Reading "sky130_fd_sc_hd__ha_4".
+Reading "sky130_fd_sc_hd__ha_2".
+Reading "sky130_fd_sc_hd__ha_1".
+Reading "sky130_fd_sc_hd__fill_8".
+Reading "sky130_fd_sc_hd__lpflow_bleeder_1".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_1".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_2".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_1".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_2".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_inputiso1n_1".
+Reading "sky130_fd_sc_hd__lpflow_inputiso0p_1".
+Reading "sky130_fd_sc_hd__lpflow_inputiso0n_1".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_12".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_6".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_3".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_inputiso1p_1".
+Reading "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_2".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_4".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_8".
+Reading "sky130_fd_sc_hd__dfrbp_2".
+Reading "sky130_fd_sc_hd__dfrtn_1".
+Reading "sky130_fd_sc_hd__dfrtp_1".
+Reading "sky130_fd_sc_hd__dfrtp_2".
+Reading "sky130_fd_sc_hd__dfrtp_4".
+Reading "sky130_fd_sc_hd__dfsbp_1".
+Reading "sky130_fd_sc_hd__dfsbp_2".
+Reading "sky130_fd_sc_hd__dfstp_1".
+Reading "sky130_fd_sc_hd__dfstp_2".
+Reading "sky130_fd_sc_hd__dfstp_4".
+Reading "sky130_fd_sc_hd__dfxtp_1".
+Reading "sky130_fd_sc_hd__dfxtp_2".
+Reading "sky130_fd_sc_hd__diode_2".
+Reading "sky130_fd_sc_hd__dlclkp_1".
+Reading "sky130_fd_sc_hd__dlclkp_2".
+Reading "sky130_fd_sc_hd__dlclkp_4".
+Reading "sky130_fd_sc_hd__dlrbn_1".
+Reading "sky130_fd_sc_hd__dfxbp_1".
+Reading "sky130_fd_sc_hd__dfxbp_2".
+Reading "sky130_fd_sc_hd__dfxtp_4".
+Reading "sky130_fd_sc_hd__dlrbn_2".
+Reading "sky130_fd_sc_hd__dlrbp_1".
+Reading "sky130_fd_sc_hd__dlrbp_2".
+Reading "sky130_fd_sc_hd__dlrtn_1".
+Reading "sky130_fd_sc_hd__dlrtn_2".
+Reading "sky130_fd_sc_hd__dlrtn_4".
+Reading "sky130_fd_sc_hd__dlrtp_1".
+Reading "sky130_fd_sc_hd__dlrtp_2".
+Reading "sky130_fd_sc_hd__dlrtp_4".
+Reading "sky130_fd_sc_hd__dlxbn_1".
+Reading "sky130_fd_sc_hd__dlxbn_2".
+Reading "sky130_fd_sc_hd__dlxbp_1".
+Reading "sky130_fd_sc_hd__dlxtn_1".
+Reading "sky130_fd_sc_hd__dlxtn_2".
+Reading "sky130_fd_sc_hd__dlxtn_4".
+Reading "sky130_fd_sc_hd__dlxtp_1".
+Reading "sky130_fd_sc_hd__dlygate4sd1_1".
+Reading "sky130_fd_sc_hd__dlygate4sd2_1".
+Reading "sky130_fd_sc_hd__dlygate4sd3_1".
+Reading "sky130_fd_sc_hd__dlymetal6s2s_1".
+Reading "sky130_fd_sc_hd__dlymetal6s4s_1".
+Reading "sky130_fd_sc_hd__dlymetal6s6s_1".
+Reading "sky130_fd_sc_hd__ebufn_1".
+Reading "sky130_fd_sc_hd__ebufn_2".
+Reading "sky130_fd_sc_hd__ebufn_4".
+Reading "sky130_fd_sc_hd__ebufn_8".
+Reading "sky130_fd_sc_hd__edfxbp_1".
+Reading "sky130_fd_sc_hd__edfxtp_1".
+Reading "sky130_fd_sc_hd__einvn_0".
+Reading "sky130_fd_sc_hd__einvn_1".
+Reading "sky130_fd_sc_hd__and3b_2".
+Reading "sky130_fd_sc_hd__and3b_4".
+Reading "sky130_fd_sc_hd__and4_1".
+Reading "sky130_fd_sc_hd__and4_2".
+Reading "sky130_fd_sc_hd__and4_4".
+Reading "sky130_fd_sc_hd__and4b_1".
+Reading "sky130_fd_sc_hd__and4b_2".
+Reading "sky130_fd_sc_hd__and4b_4".
+Reading "sky130_fd_sc_hd__and4bb_1".
+Reading "sky130_fd_sc_hd__and4bb_2".
+Reading "sky130_fd_sc_hd__and4bb_4".
+Reading "sky130_fd_sc_hd__buf_1".
+Reading "sky130_fd_sc_hd__buf_2".
+Reading "sky130_fd_sc_hd__buf_4".
+Reading "sky130_fd_sc_hd__buf_6".
+Reading "sky130_fd_sc_hd__buf_8".
+Reading "sky130_fd_sc_hd__buf_12".
+Reading "sky130_fd_sc_hd__bufbuf_8".
+Reading "sky130_fd_sc_hd__bufinv_8".
+Reading "sky130_fd_sc_hd__clkbuf_1".
+Reading "sky130_fd_sc_hd__clkbuf_2".
+Reading "sky130_fd_sc_hd__buf_16".
+Reading "sky130_fd_sc_hd__bufbuf_16".
+Reading "sky130_fd_sc_hd__bufinv_16".
+Reading "sky130_fd_sc_hd__clkbuf_4".
+Reading "sky130_fd_sc_hd__clkbuf_8".
+Reading "sky130_fd_sc_hd__clkbuf_16".
+Reading "sky130_fd_sc_hd__clkdlybuf4s15_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s15_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s18_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s18_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s25_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s25_2".
+Reading "sky130_fd_sc_hd__decap_3".
+Reading "sky130_fd_sc_hd__clkinvlp_4".
+Reading "sky130_fd_sc_hd__clkinvlp_2".
+Reading "sky130_fd_sc_hd__clkinv_16".
+Reading "sky130_fd_sc_hd__clkinv_8".
+Reading "sky130_fd_sc_hd__clkinv_4".
+Reading "sky130_fd_sc_hd__clkinv_2".
+Reading "sky130_fd_sc_hd__clkinv_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s50_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s50_1".
+Reading "sky130_fd_sc_hd__decap_4".
+Reading "sky130_fd_sc_hd__decap_6".
+Reading "sky130_fd_sc_hd__decap_8".
+Reading "sky130_fd_sc_hd__decap_12".
+Reading "sky130_fd_sc_hd__dfbbn_1".
+Reading "sky130_fd_sc_hd__dfbbn_2".
+Reading "sky130_fd_sc_hd__dfbbp_1".
+Reading "sky130_fd_sc_hd__dfrbp_1".
+Reading "sky130_fd_sc_hd__a31oi_2".
+Reading "sky130_fd_sc_hd__a31oi_4".
+Reading "sky130_fd_sc_hd__a32o_1".
+Reading "sky130_fd_sc_hd__a32o_2".
+Reading "sky130_fd_sc_hd__a32o_4".
+Reading "sky130_fd_sc_hd__a32oi_1".
+Reading "sky130_fd_sc_hd__a32oi_2".
+Reading "sky130_fd_sc_hd__a32oi_4".
+Reading "sky130_fd_sc_hd__a41o_1".
+Reading "sky130_fd_sc_hd__a211oi_2".
+Reading "sky130_fd_sc_hd__a211oi_1".
+Reading "sky130_fd_sc_hd__a211o_4".
+Reading "sky130_fd_sc_hd__a211o_2".
+Reading "sky130_fd_sc_hd__a211o_1".
+Reading "sky130_fd_sc_hd__a41oi_4".
+Reading "sky130_fd_sc_hd__a41oi_2".
+Reading "sky130_fd_sc_hd__a41oi_1".
+Reading "sky130_fd_sc_hd__a41o_4".
+Reading "sky130_fd_sc_hd__a41o_2".
+Reading "sky130_fd_sc_hd__a211oi_4".
+Reading "sky130_fd_sc_hd__a221o_1".
+Reading "sky130_fd_sc_hd__a221o_2".
+Reading "sky130_fd_sc_hd__a221o_4".
+Reading "sky130_fd_sc_hd__a221oi_1".
+Reading "sky130_fd_sc_hd__a221oi_2".
+Reading "sky130_fd_sc_hd__a221oi_4".
+Reading "sky130_fd_sc_hd__a222oi_1".
+Reading "sky130_fd_sc_hd__a311o_1".
+Reading "sky130_fd_sc_hd__a311o_2".
+Reading "sky130_fd_sc_hd__a311o_4".
+Reading "sky130_fd_sc_hd__a311oi_1".
+Reading "sky130_fd_sc_hd__a311oi_2".
+Reading "sky130_fd_sc_hd__a311oi_4".
+Reading "sky130_fd_sc_hd__a2111o_1".
+Reading "sky130_fd_sc_hd__a2111o_2".
+Reading "sky130_fd_sc_hd__a2111o_4".
+Reading "sky130_fd_sc_hd__a2111oi_0".
+Reading "sky130_fd_sc_hd__a2111oi_1".
+CIF file read warning: Input off lambda grid by 2/5; snapped to grid.
+Reading "sky130_fd_sc_hd__a2111oi_2".
+Reading "sky130_fd_sc_hd__and2_0".
+Reading "sky130_fd_sc_hd__and2_1".
+Reading "sky130_fd_sc_hd__and2_2".
+Reading "sky130_fd_sc_hd__and2_4".
+Reading "sky130_fd_sc_hd__and2b_1".
+Reading "sky130_fd_sc_hd__and2b_2".
+Reading "sky130_fd_sc_hd__and2b_4".
+Reading "sky130_fd_sc_hd__a2111oi_4".
+Reading "sky130_fd_sc_hd__and3_1".
+Reading "sky130_fd_sc_hd__and3_2".
+Reading "sky130_fd_sc_hd__and3_4".
+Reading "sky130_fd_sc_hd__and3b_1".
+Reading "sky130_ef_sc_hd__fill_4".
+Reading "sky130_ef_sc_hd__fill_2".
+Reading "sky130_ef_sc_hd__decap_80_12".
+Reading "sky130_fd_sc_hd__a2bb2o_1".
+Reading "sky130_ef_sc_hd__fill_12".
+Reading "sky130_ef_sc_hd__fill_8".
+Reading "sky130_ef_sc_hd__decap_60_12".
+Reading "sky130_ef_sc_hd__decap_40_12".
+Reading "sky130_ef_sc_hd__decap_20_12".
+Reading "sky130_ef_sc_hd__decap_12".
+Reading "sky130_fd_sc_hd__a2bb2o_2".
+Reading "sky130_fd_sc_hd__a2bb2o_4".
+Reading "sky130_fd_sc_hd__a2bb2oi_1".
+Reading "sky130_fd_sc_hd__a2bb2oi_2".
+Reading "sky130_fd_sc_hd__a2bb2oi_4".
+Reading "sky130_fd_sc_hd__a21bo_1".
+Reading "sky130_fd_sc_hd__a21bo_2".
+Reading "sky130_fd_sc_hd__a21bo_4".
+Reading "sky130_fd_sc_hd__a21boi_0".
+Reading "sky130_fd_sc_hd__a21o_1".
+Reading "sky130_fd_sc_hd__a21boi_4".
+Reading "sky130_fd_sc_hd__a21oi_2".
+Reading "sky130_fd_sc_hd__a21oi_1".
+Reading "sky130_fd_sc_hd__a21o_4".
+Reading "sky130_fd_sc_hd__a21o_2".
+Reading "sky130_fd_sc_hd__a22o_1".
+Reading "sky130_fd_sc_hd__a21oi_4".
+Reading "sky130_fd_sc_hd__a21boi_2".
+Reading "sky130_fd_sc_hd__a21boi_1".
+Reading "sky130_fd_sc_hd__a22o_2".
+Reading "sky130_fd_sc_hd__a22o_4".
+Reading "sky130_fd_sc_hd__a22oi_1".
+Reading "sky130_fd_sc_hd__a22oi_2".
+Reading "sky130_fd_sc_hd__a22oi_4".
+Reading "sky130_fd_sc_hd__a31o_1".
+Reading "sky130_fd_sc_hd__a31o_2".
+Reading "sky130_fd_sc_hd__a31o_4".
+Reading "sky130_fd_sc_hd__a31oi_1".
+Cell (NEWCELL) couldn't be read
+No such file or directory
+Creating new cell
+> lef read /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef
+Reading LEF data from file /home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef.
+This action cannot be undone.
+LEF read, Line 82 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 83 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 116 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 118 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 119 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 125 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 126 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 127 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 160 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 168 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 169 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 171 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 211 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 213 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 214 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 215 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 252 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 253 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 255 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 256 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 257 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read: Processed 801 lines.
+> def read /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/55-odb-cellfrequencytables/ringsec80_top.def -noblockage -labels
+Reading DEF data from file /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/55-odb-cellfrequencytables/ringsec80_top.def.
+This action cannot be undone.
+  Processed 4 vias total.
+  Processed 94147 subcell instances total.
+  Processed 11 pins total.
+  Processed 2 special nets total.
+  Processed 19278 nets total.
+DEF read: Processed 371101 lines.
+Moving label "_00010_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00028_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00055_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00068_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00072_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00077_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00086_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00091_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00095_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00107_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00111_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00114_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00115_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00119_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00124_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00130_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00142_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00155_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00161_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00163_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00166_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00174_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00178_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00185_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00187_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00195_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00196_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00199_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00200_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00205_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00208_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00209_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00210_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00218_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00227_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00228_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00231_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00232_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00234_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00235_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00245_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00250_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00258_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00283_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00295_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00297_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00299_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00300_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00317_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00319_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00322_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00346_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00367_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00377_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00378_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00394_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00396_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00422_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00441_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00456_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00457_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00458_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00459_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00460_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00469_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00475_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00478_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00479_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00480_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00481_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00486_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00488_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00494_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00496_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00499_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00503_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00505_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00506_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00507_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00511_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00515_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00517_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00520_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00522_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00523_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00531_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00536_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00539_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00550_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00558_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00563_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00565_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00585_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00593_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00611_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00613_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00627_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00631_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00632_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00635_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00637_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00677_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00706_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00734_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00741_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00754_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00761_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00769_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00786_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_00792_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00804_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00807_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00830_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00838_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_00845_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00869_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00872_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00897_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00914_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00916_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00944_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00950_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00954_" from metal1 to viali in cell ringsec80_top.
+Moving label "_00955_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00959_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00960_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00981_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00983_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_00984_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01004_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01014_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01024_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01031_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01146_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01160_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01163_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01201_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01204_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01224_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01237_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01271_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01299_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01303_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01329_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01333_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01340_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01350_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01358_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01369_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01374_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01377_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01379_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01389_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01393_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01394_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01396_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01398_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01405_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01406_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01414_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01415_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01419_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01431_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01449_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01451_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01459_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01479_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01518_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01535_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01537_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01544_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01580_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01583_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01584_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01606_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01645_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01673_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01678_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01679_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01683_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01689_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01716_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01717_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01719_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01720_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01722_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01737_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01740_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01757_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01759_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01763_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01764_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01765_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01767_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01769_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01770_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01774_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01788_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01790_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01792_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01795_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01798_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01799_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01800_" from metal1 to viali in cell ringsec80_top.
+Moving label "_01802_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01803_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01811_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01816_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01820_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01821_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01822_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01825_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01827_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01829_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01842_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01847_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01849_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01855_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01860_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01861_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01862_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01863_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01875_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01882_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01923_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01956_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01959_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01966_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01967_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_01982_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_01994_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02000_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02004_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02008_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02017_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02018_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02019_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02021_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02026_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02034_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02045_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02047_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02048_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02057_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02060_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02097_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02105_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02110_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02112_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02116_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02118_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02126_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02127_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02147_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02149_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02186_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02212_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02216_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02230_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02244_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02253_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02263_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02272_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02276_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02283_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02284_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02286_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02306_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02308_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02309_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02320_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02322_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02329_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02346_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02355_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02361_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02365_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02366_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02371_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02383_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02391_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02399_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02405_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02420_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02427_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02437_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02448_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02462_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02465_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02467_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02501_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02507_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02508_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02511_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02514_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02522_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02524_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02533_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02535_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02546_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02554_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02577_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02587_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02588_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02591_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02593_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02605_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02611_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02612_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02616_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02621_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02624_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02628_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02635_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02637_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02652_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02668_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02681_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02707_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02708_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02720_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02730_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02735_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02741_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02745_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02746_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02749_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02755_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02758_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02759_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02762_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02767_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02798_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02799_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02803_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02804_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02816_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02819_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02820_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02823_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02824_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02829_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02833_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02834_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02836_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02837_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02842_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02847_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02850_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_02862_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02864_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02865_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02867_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02871_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02872_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02875_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02886_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02889_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02890_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_02895_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_02900_" from metal1 to viali in cell ringsec80_top.
+Moving label "_02901_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02906_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02907_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02908_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02910_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02911_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02917_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02927_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02933_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02935_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02940_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02948_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02959_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02962_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02964_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02965_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_02972_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_02974_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03002_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_03004_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03018_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_03022_" from metal1 to viali in cell ringsec80_top.
+Moving label "_03068_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03085_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03100_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03108_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03112_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03118_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03122_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03123_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03136_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03139_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03160_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03176_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03193_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03235_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03297_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03357_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03429_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03446_" from metal1 to viali in cell ringsec80_top.
+Moving label "_03481_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03490_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03552_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03579_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03676_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03683_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03684_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03709_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03727_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03769_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_03881_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_03917_" from metal1 to viali in cell ringsec80_top.
+Moving label "_03951_" from metal1 to viali in cell ringsec80_top.
+Moving label "_03967_" from metal1 to viali in cell ringsec80_top.
+Moving label "_04006_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04049_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04167_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04177_" from metal1 to viali in cell ringsec80_top.
+Moving label "_04274_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04390_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04450_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04454_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04494_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_04601_" from metal1 to viali in cell ringsec80_top.
+Moving label "_04688_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_04718_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_04801_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05013_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05096_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05102_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05197_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_05228_" from metal1 to viali in cell ringsec80_top.
+Moving label "_05238_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05266_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05289_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05422_" from metal1 to viali in cell ringsec80_top.
+Moving label "_05438_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05512_" from metal1 to viali in cell ringsec80_top.
+Moving label "_05538_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_05539_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05585_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05629_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05753_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05816_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05817_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05875_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05918_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_05954_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06110_" from metal1 to viali in cell ringsec80_top.
+Moving label "_06131_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06167_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_06179_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_06189_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_06202_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_06243_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06264_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_06314_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_06407_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_06428_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_06548_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_06691_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_06724_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06735_" from metal1 to viali in cell ringsec80_top.
+Moving label "_06830_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06893_" from metal1 to viali in cell ringsec80_top.
+Moving label "_06914_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06940_" from metal1 to viali in cell ringsec80_top.
+Moving label "_06948_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_06961_" from metal1 to viali in cell ringsec80_top.
+Moving label "_07142_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_07151_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_07172_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_07186_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_07210_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_07212_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_07268_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_07329_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07343_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07357_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07361_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07387_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_07390_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07409_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07415_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07437_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07474_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07545_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07625_" from metal1 to viali in cell ringsec80_top.
+Moving label "_07650_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07653_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07658_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_07757_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_07957_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08017_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_08062_" from metal1 to viali in cell ringsec80_top.
+Moving label "_08077_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08163_" from metal1 to viali in cell ringsec80_top.
+Moving label "_08166_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08177_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08178_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08188_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_08202_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08203_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08204_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08218_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08231_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08282_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08328_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08340_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_08351_" from metal1 to viali in cell ringsec80_top.
+Moving label "_08427_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_08484_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_08492_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08541_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_08624_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_08648_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08700_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08895_" from metal3 to via3 in cell ringsec80_top.
+Moving label "_08934_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08939_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08942_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_08967_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09073_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_09088_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09097_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09213_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09214_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09238_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09287_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09293_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_09322_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09360_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09405_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09406_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09482_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09547_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_09555_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_09598_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09617_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09636_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09654_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09655_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09675_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_09676_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09681_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_09714_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09853_" from metal1 to viali in cell ringsec80_top.
+Moving label "_09861_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09862_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_09879_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_09931_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10026_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10160_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10162_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10184_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10189_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10190_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_10195_" from metal1 to viali in cell ringsec80_top.
+Moving label "_10297_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_10298_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_10409_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_10425_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10534_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10628_" from metal1 to viali in cell ringsec80_top.
+Moving label "_10639_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10645_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_10750_" from metal2 to via1 in cell ringsec80_top.
+Moving label "_10757_" from metal2 to via2 in cell ringsec80_top.
+Moving label "_10762_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10874_" from metal1 to viali in cell ringsec80_top.
+Moving label "_10939_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10943_" from metal1 to via1 in cell ringsec80_top.
+Moving label "_10960_" from metal1 to via1 in cell ringsec80_top.
+Moving label "clknet_0_clk" from metal2 to via2 in cell ringsec80_top.
+Moving label "clknet_leaf_11_clk" from metal2 to via2 in cell ringsec80_top.
+Moving label "clknet_leaf_228_clk" from metal2 to via1 in cell ringsec80_top.
+Moving label "clknet_leaf_282_clk" from metal2 to via1 in cell ringsec80_top.
+Moving label "clknet_leaf_284_clk" from metal1 to via1 in cell ringsec80_top.
+Moving label "clknet_leaf_59_clk" from metal2 to via1 in cell ringsec80_top.
+Moving label "d_dkey\[65\]" from metal1 to viali in cell ringsec80_top.
+Moving label "d_dkey\[76\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "d_pt\[13\]" from metal1 to viali in cell ringsec80_top.
+Moving label "d_pt\[31\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "dk_ready" from metal1 to via1 in cell ringsec80_top.
+Moving label "e_ct\[29\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "e_ct\[55\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1032" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1040" from metal1 to via1 in cell ringsec80_top.
+Moving label "net105" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1059" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1074" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1080" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1088" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1101" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1103" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1109" from metal1 to viali in cell ringsec80_top.
+Moving label "net1133" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1196" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1209" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1214" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1218" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1226" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1263" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1291" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1313" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1324" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1326" from metal2 to via1 in cell ringsec80_top.
+Moving label "net136" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1367" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1371" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1434" from metal1 to via1 in cell ringsec80_top.
+Moving label "net147" from metal3 to via3 in cell ringsec80_top.
+Moving label "net149" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1522" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1525" from metal2 to via1 in cell ringsec80_top.
+Moving label "net1530" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1589" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1593" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1607" from metal2 to via2 in cell ringsec80_top.
+Moving label "net165" from metal2 to via1 in cell ringsec80_top.
+Moving label "net1687" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1732" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1813" from metal1 to via1 in cell ringsec80_top.
+Moving label "net185" from metal1 to via1 in cell ringsec80_top.
+Moving label "net1876" from metal1 to via1 in cell ringsec80_top.
+Moving label "net189" from metal2 to via2 in cell ringsec80_top.
+Moving label "net1928" from metal1 to viali in cell ringsec80_top.
+Moving label "net1937" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2015" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2087" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2088" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2089" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2091" from metal2 to via1 in cell ringsec80_top.
+Moving label "net2092" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2131" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2134" from metal1 to viali in cell ringsec80_top.
+Moving label "net2136" from metal1 to viali in cell ringsec80_top.
+Moving label "net2138" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2146" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2173" from metal1 to viali in cell ringsec80_top.
+Moving label "net2184" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2193" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2196" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2281" from metal1 to viali in cell ringsec80_top.
+Moving label "net232" from metal1 to viali in cell ringsec80_top.
+Moving label "net2325" from metal1 to via1 in cell ringsec80_top.
+Moving label "net233" from metal1 to viali in cell ringsec80_top.
+Moving label "net2354" from metal1 to via1 in cell ringsec80_top.
+Moving label "net236" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2378" from metal1 to via1 in cell ringsec80_top.
+Moving label "net241" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2435" from metal1 to viali in cell ringsec80_top.
+Moving label "net2456" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2458" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2465" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2468" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2494" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2505" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2531" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2563" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2565" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2567" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2612" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2619" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2640" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2692" from metal1 to viali in cell ringsec80_top.
+Moving label "net2744" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2782" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2789" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2815" from metal2 to via1 in cell ringsec80_top.
+Moving label "net2836" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2837" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2846" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2913" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2916" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2919" from metal3 to via3 in cell ringsec80_top.
+Moving label "net2927" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2934" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2939" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2973" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2986" from metal2 to via2 in cell ringsec80_top.
+Moving label "net2994" from metal1 to via1 in cell ringsec80_top.
+Moving label "net2995" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3002" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3043" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3093" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3102" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3141" from metal3 to via3 in cell ringsec80_top.
+Moving label "net3162" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3191" from metal2 to via1 in cell ringsec80_top.
+Moving label "net3197" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3199" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3210" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3213" from metal3 to via3 in cell ringsec80_top.
+Moving label "net3216" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3231" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3265" from metal1 to viali in cell ringsec80_top.
+Moving label "net3304" from metal3 to via3 in cell ringsec80_top.
+Moving label "net3323" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3341" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3346" from metal1 to via1 in cell ringsec80_top.
+Moving label "net336" from metal1 to viali in cell ringsec80_top.
+Moving label "net3380" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3389" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3406" from metal2 to via2 in cell ringsec80_top.
+Moving label "net345" from metal2 to via1 in cell ringsec80_top.
+Moving label "net3519" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3542" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3560" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3601" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3628" from metal3 to via3 in cell ringsec80_top.
+Moving label "net3654" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3660" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3758" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3813" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3900" from metal2 to via1 in cell ringsec80_top.
+Moving label "net3907" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3938" from metal2 to via2 in cell ringsec80_top.
+Moving label "net3950" from metal1 to via1 in cell ringsec80_top.
+Moving label "net3996" from metal1 to via1 in cell ringsec80_top.
+Moving label "net4030" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4116" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4119" from metal2 to via2 in cell ringsec80_top.
+Moving label "net417" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4170" from metal3 to via3 in cell ringsec80_top.
+Moving label "net4171" from metal3 to via3 in cell ringsec80_top.
+Moving label "net4172" from metal3 to via3 in cell ringsec80_top.
+Moving label "net4173" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4178" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4186" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4188" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4189" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4204" from metal1 to via1 in cell ringsec80_top.
+Moving label "net423" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4270" from metal3 to via3 in cell ringsec80_top.
+Moving label "net4271" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4279" from metal1 to via1 in cell ringsec80_top.
+Moving label "net430" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4305" from metal2 to via1 in cell ringsec80_top.
+Moving label "net432" from metal2 to via2 in cell ringsec80_top.
+Moving label "net437" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4376" from metal1 to viali in cell ringsec80_top.
+Moving label "net438" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4401" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4402" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4404" from metal3 to via3 in cell ringsec80_top.
+Moving label "net4418" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4426" from metal2 to via2 in cell ringsec80_top.
+Moving label "net4429" from metal2 to via2 in cell ringsec80_top.
+Moving label "net446" from metal2 to via2 in cell ringsec80_top.
+Moving label "net448" from metal2 to via2 in cell ringsec80_top.
+Moving label "net449" from metal3 to via3 in cell ringsec80_top.
+Moving label "net451" from metal2 to via2 in cell ringsec80_top.
+Moving label "net453" from metal2 to via2 in cell ringsec80_top.
+Moving label "net46" from metal2 to via2 in cell ringsec80_top.
+Moving label "net467" from metal1 to via1 in cell ringsec80_top.
+Moving label "net542" from metal2 to via2 in cell ringsec80_top.
+Moving label "net562" from metal2 to via2 in cell ringsec80_top.
+Moving label "net575" from metal2 to via2 in cell ringsec80_top.
+Moving label "net578" from metal2 to via2 in cell ringsec80_top.
+Moving label "net591" from metal2 to via2 in cell ringsec80_top.
+Moving label "net604" from metal2 to via2 in cell ringsec80_top.
+Moving label "net666" from metal1 to via1 in cell ringsec80_top.
+Moving label "net683" from metal1 to via1 in cell ringsec80_top.
+Moving label "net749" from metal1 to via1 in cell ringsec80_top.
+Moving label "net758" from metal1 to viali in cell ringsec80_top.
+Moving label "net803" from metal1 to via1 in cell ringsec80_top.
+Moving label "net833" from metal1 to via1 in cell ringsec80_top.
+Moving label "net883" from metal1 to via1 in cell ringsec80_top.
+Moving label "net885" from metal1 to via1 in cell ringsec80_top.
+Moving label "net889" from metal1 to via1 in cell ringsec80_top.
+Moving label "net894" from metal1 to via1 in cell ringsec80_top.
+Moving label "net918" from metal1 to via1 in cell ringsec80_top.
+Moving label "net938" from metal2 to via2 in cell ringsec80_top.
+Moving label "net943" from metal1 to via1 in cell ringsec80_top.
+Moving label "net963" from metal1 to via1 in cell ringsec80_top.
+Moving label "net968" from metal1 to via1 in cell ringsec80_top.
+Moving label "net970" from metal1 to via1 in cell ringsec80_top.
+Moving label "net982" from metal1 to via1 in cell ringsec80_top.
+Moving label "net984" from metal1 to via1 in cell ringsec80_top.
+Moving label "net999" from metal1 to via1 in cell ringsec80_top.
+Moving label "outw\[0\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "result\[18\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "result\[26\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "result\[34\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "rst" from metal3 to via3 in cell ringsec80_top.
+Moving label "rxbuf\[113\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[116\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[121\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[128\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[135\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[14\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "rxbuf\[17\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "rxbuf\[36\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.INJ\[13\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.INJ\[17\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.INJ\[30\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.INJ\[31\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.INJ\[57\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[0\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[125\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[138\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[168\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[174\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[175\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.K\[236\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[242\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.K\[342\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[400\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[424\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[447\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[542\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.K\[564\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[568\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.K\[583\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.K\[60\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.K\[618\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.K\[626\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.RCn\[15\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.RCn\[18\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.RCn\[26\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.RCn\[27\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.R\[449\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.R\[487\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.R\[493\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$57.$result\[0\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$57.$result\[36\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$57.$result\[4\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$57.$result\[5\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$59.$result\[37\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$59.$result\[55\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$61.$result\[30\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$61.$result\[56\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$63.$result\[0\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$63.$result\[1\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$63.$result\[23\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$63.$result\[33\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$65.$result\[54\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$67.$result\[39\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$67.$result\[40\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$67.$result\[56\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$67.$result\[57\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$67.$result\[58\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_dec.spi$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring_dec.sv:83$69.$result\[54\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[43\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[51\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[55\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[56\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[57\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[58\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.INJ\[59\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[116\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[141\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[152\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[159\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[160\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[163\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[165\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[22\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[265\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[278\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[310\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[335\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[388\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[416\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[44\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[46\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[481\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[485\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[487\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[512\]" from metal2 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[553\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[559\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[582\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[601\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[610\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[621\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[623\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[638\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.K\[75\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.RC\[6\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.RC\[8\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[0\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[1\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[21\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[25\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[30\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[31\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.RCn\[5\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.R\[489\]" from metal1 to via1 in cell ringsec80_top.
+Moving label "u_enc.u_core.R\[493\]" from metal1 to viali in cell ringsec80_top.
+Moving label "u_enc.u_core.R\[498\]" from metal1 to viali in cell ringsec80_top.
+Moving label "u_enc.u_core.g_st\[7\].k1\[79\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$980.$result\[19\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$980.$result\[3\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$980.$result\[55\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$980.$result\[56\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$980.$result\[7\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[22\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[34\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[35\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[39\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[41\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[52\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[54\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[57\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[60\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[8\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$982.$result\[9\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$984.$result\[50\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$986.$result\[37\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$986.$result\[38\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$986.$result\[39\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$986.$result\[41\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$988.$result\[50\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$988.$result\[53\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[32\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[40\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[53\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[55\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[56\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$990.$result\[58\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$992.$result\[17\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$992.$result\[29\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$992.$result\[53\]" from metal2 to via2 in cell ringsec80_top.
+Moving label "u_enc.u_core.sp$func$\/home\/iraj\/LearnLibraLane\/Chipper_RTL_GDS\/synthesizable_rtl\/rtl\/present80_ring.sv:122$992.$result\[5\]" from metal3 to via3 in cell ringsec80_top.
+Moving label "uart_tx" from metal2 to via2 in cell ringsec80_top.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  671.120 x 681.840  ( 0.000,  0.000), ( 671.120,  681.840)  457596.438
+lambda:   67112.00 x 68184.00  (  0.00,  0.00 ), ( 67112.00,  68184.00)  4575964672.00
+internal: 134224 x 136368  (     0,  0    ), ( 134224,  136368)  18303858432
+   Copying output for cell sky130_fd_sc_hd__decap_3 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__tapvpwrvgnd_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__fill_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__fill_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkbuf_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__dfxtp_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a22o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o211a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__dlygate4sd3_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o311a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__diode_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__mux2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a211oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__mux4_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21bai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21ba_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a31o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o2bb2a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and3_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor3_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o211ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a32o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or4_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a32o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkbuf_8 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a2bb2o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor2_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and3_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or4b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkbuf_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4bb_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__buf_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or3_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or3b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o2111a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkbuf_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21bai_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and3b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or4b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand3_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor4_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o31ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or4_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2b_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinv_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and3b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and2b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand3_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a2111oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_6 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinv_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__buf_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or4bb_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o41a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21boi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xor2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o31a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a211o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xnor2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o32a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a311oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or3_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21bo_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a31o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor3b_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o32a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinvlp_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a31oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o221a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor4b_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a41o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a221o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xor2_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and4bb_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o221a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o22a_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__and2b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o31a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinv_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21oi_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__or3b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nor3b_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkbuf_16 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a221o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__bufinv_16 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21ba_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xnor2_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__mux2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_8 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a22o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xnor2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinv_8 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o22ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21ai_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o211a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__mux2_8 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o2111ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a41o_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21oi_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o21ai_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a22oi_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand3b_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21bo_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__buf_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a2bb2o_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_12 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a21boi_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a2bb2o_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o32ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__mux2_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__clkinvlp_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__nand3b_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o2bb2a_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o22a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o2bb2a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o41a_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__a31oi_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__xor2_4 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__dfxtp_2 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__dfstp_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__conb_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__o221ai_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Generating output for cell ringsec80_top
+[INFO] GDS Write Complete

@@ -1,0 +1,43 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.54 (git sha1 db72ec3bde296a9512b2d1e6fabf81cfb07c2c1b, clang++ 19.1.7 -fPIC -O3)
+
+-- Running command `plugin -i slang; read_slang -D__librelane__ -D__pnr__ -DPDK_sky130A -DSCL_sky130_fd_sc_hd --top present80_stage2_nexys4_top /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_deckey.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_dec.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_encdec.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_secure.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_stage2_nexys4_top.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/uart.sv ; hierarchy -check -top present80_stage2_nexys4_top; synth -flatten -top present80_stage2_nexys4_top; stat' --
+
+1. Executing SLANG frontend.
+present80_stage2_nexys4_top.sv:278:12: error: unsupported operation on a memory variable
+      if (!U_ST.V[i]   && U_ST.K[i]   != 80'd0)                        a = a + 1'b1;
+           ^~~~~~~~~
+present80_stage2_nexys4_top.sv:278:27: error: unsupported operation on a memory variable
+      if (!U_ST.V[i]   && U_ST.K[i]   != 80'd0)                        a = a + 1'b1;
+                          ^~~~~~~~~
+present80_stage2_nexys4_top.sv:279:12: error: unsupported operation on a memory variable
+      if (!U_ST.V[i]   && U_ST.R[i]   != 64'd0 && U_ST.R[i]   != PRE0) b = b + 1'b1;
+           ^~~~~~~~~
+present80_stage2_nexys4_top.sv:279:27: error: unsupported operation on a memory variable
+      if (!U_ST.V[i]   && U_ST.R[i]   != 64'd0 && U_ST.R[i]   != PRE0) b = b + 1'b1;
+                          ^~~~~~~~~
+present80_stage2_nexys4_top.sv:279:51: error: unsupported operation on a memory variable
+      if (!U_ST.V[i]   && U_ST.R[i]   != 64'd0 && U_ST.R[i]   != PRE0) b = b + 1'b1;
+                                                  ^~~~~~~~~
+present80_stage2_nexys4_top.sv:280:12: error: unsupported operation on a memory variable
+      if (!U_VULN.V[i] && U_VULN.K[i] != 80'd0)                        c = c + 1'b1;
+           ^~~~~~~~~~~
+present80_stage2_nexys4_top.sv:280:27: error: unsupported operation on a memory variable
+      if (!U_VULN.V[i] && U_VULN.K[i] != 80'd0)                        c = c + 1'b1;
+                          ^~~~~~~~~~~
+present80_stage2_nexys4_top.sv:281:12: error: unsupported operation on a memory variable
+      if (!U_VULN.V[i] && U_VULN.R[i] != 64'd0 && U_VULN.R[i] != PRE0) d = d + 1'b1;
+           ^~~~~~~~~~~
+present80_stage2_nexys4_top.sv:281:27: error: unsupported operation on a memory variable
+      if (!U_VULN.V[i] && U_VULN.R[i] != 64'd0 && U_VULN.R[i] != PRE0) d = d + 1'b1;
+                          ^~~~~~~~~~~
+present80_stage2_nexys4_top.sv:281:51: error: unsupported operation on a memory variable
+      if (!U_VULN.V[i] && U_VULN.R[i] != 64'd0 && U_VULN.R[i] != PRE0) d = d + 1'b1;
+                                                  ^~~~~~~~~~~
+ERROR: Compilation failed
+EXIT_CODE 1

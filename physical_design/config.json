@@ -1,0 +1,31 @@
+{
+    "DESIGN_NAME": "ringsec80_top",
+    "VERILOG_FILES": [
+        "dir::../synthesizable_rtl/rtl/uart.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring_dec.sv",
+        "dir::../synthesizable_rtl/rtl/present80_deckey.sv",
+        "dir::../synthesizable_rtl/rtl/present80_ring_secure.sv",
+        "dir::../synthesizable_rtl/rtl/ringsec80_top.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "PNR_SDC_FILE": "dir::constraints/impl.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints/signoff.sdc",
+    "SYNTH_STRATEGY": "AREA 0",
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 40,
+    "FP_ASPECT_RATIO": 1,
+    "PL_TARGET_DENSITY_PCT": 50,
+    "IO_PIN_ORDER_CFG": "dir::pin_order.cfg",
+    "DRT_THREADS": 8,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 30,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "RUN_HEURISTIC_DIODE_INSERTION": true,
+    "GRT_ANTENNA_ITERS": 10,
+    "HEURISTIC_ANTENNA_THRESHOLD": 350,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.15
+}

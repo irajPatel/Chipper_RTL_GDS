@@ -1,0 +1,11 @@
+step,name,count:inverter,area:inverter,count:multi_input_combinational_cell,area:multi_input_combinational_cell,count:sequential_cell,area:sequential_cell,count:fill_cell,area:fill_cell,count:tap_cell,area:tap_cell,count:timing_repair_buffer,area:timing_repair_buffer,count:clock_buffer,area:clock_buffer,count:clock_inverter,area:clock_inverter,count:antenna_cell,area:antenna_cell
+13,openroad-floorplan,385,1445.14,10818,103327,3267,69510.4,,,,,,,,,,,,
+19,openroad-tapendcapinsertion,385,1445.14,10818,103327,3267,69510.4,484,1816.74,6222,7784.97,,,,,,,,
+28,openroad-globalplacement,385,1470.16,10818,83924.2,3267,65429,484,1816.74,6222,7784.97,718,2695.08,,,,,,
+32,openroad-repairdesignpostgpl,385,1470.16,10818,83919.2,3267,65429,484,1816.74,6222,7784.97,1327,5582.85,,,,,,
+35,openroad-cts,385,1470.16,10818,83919.2,3267,65429,484,1816.74,6222,7784.97,1327,5582.85,574,7696.13,88,843.309,,
+37,openroad-resizertimingpostcts,385,1470.16,10818,83919.2,3267,65429,484,1816.74,6222,7784.97,3935,31687.9,574,7696.13,88,843.309,,
+41,openroad-repairdesignpostgrt,385,1470.16,10818,83944.3,3267,65429,484,1816.74,6222,7784.97,4430,33857.5,574,7696.13,88,843.309,,
+43,odb-heuristicdiodeinsertion,385,1470.16,10818,83944.3,3267,65429,484,1816.74,6222,7784.97,4430,33857.5,574,7696.13,88,843.309,112,280.269
+44,openroad-repairantennas,385,1470.16,10818,83944.3,3267,65429,484,1816.74,6222,7784.97,4430,33857.5,574,7696.13,88,843.309,215,538.016
+54,openroad-fillinsertion,385,1470.16,10818,83944.3,3267,65429,68148,232638,6222,7784.97,4430,33857.5,574,7696.13,88,843.309,215,538.016

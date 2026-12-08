@@ -1,0 +1,108 @@
+run,category,cells,area_um2
+syn_area_0_10ns,AOI/OAI complex,3510,33602.2
+syn_area_0_10ns,and/or/nand/nor,5057,36426.2
+syn_area_0_10ns,flip-flops,3267,69510.4
+syn_area_0_10ns,inverters,385,1445.1
+syn_area_0_10ns,mux,669,7578.5
+syn_area_0_10ns,other,1,3.8
+syn_area_0_10ns,xor/xnor,1581,25715.9
+syn_area_0_20ns,AOI/OAI complex,3510,33602.2
+syn_area_0_20ns,and/or/nand/nor,5057,36426.2
+syn_area_0_20ns,flip-flops,3267,69510.4
+syn_area_0_20ns,inverters,385,1445.1
+syn_area_0_20ns,mux,669,7578.5
+syn_area_0_20ns,other,1,3.8
+syn_area_0_20ns,xor/xnor,1581,25715.9
+syn_area_0_5ns,AOI/OAI complex,3510,33602.2
+syn_area_0_5ns,and/or/nand/nor,5057,36426.2
+syn_area_0_5ns,flip-flops,3267,69510.4
+syn_area_0_5ns,inverters,385,1445.1
+syn_area_0_5ns,mux,669,7578.5
+syn_area_0_5ns,other,1,3.8
+syn_area_0_5ns,xor/xnor,1581,25715.9
+syn_area_0_7ns,AOI/OAI complex,3510,33602.2
+syn_area_0_7ns,and/or/nand/nor,5057,36426.2
+syn_area_0_7ns,flip-flops,3267,69510.4
+syn_area_0_7ns,inverters,385,1445.1
+syn_area_0_7ns,mux,669,7578.5
+syn_area_0_7ns,other,1,3.8
+syn_area_0_7ns,xor/xnor,1581,25715.9
+syn_area_1_20ns,AOI/OAI complex,3285,31664.1
+syn_area_1_20ns,and/or/nand/nor,5292,37861.3
+syn_area_1_20ns,flip-flops,3267,69510.4
+syn_area_1_20ns,inverters,371,1392.6
+syn_area_1_20ns,mux,725,8175.3
+syn_area_1_20ns,other,1,3.8
+syn_area_1_20ns,xor/xnor,1575,25618.3
+syn_area_2_20ns,AOI/OAI complex,3501,33639.8
+syn_area_2_20ns,and/or/nand/nor,5197,37140.6
+syn_area_2_20ns,flip-flops,3267,69510.4
+syn_area_2_20ns,inverters,328,1231.2
+syn_area_2_20ns,mux,746,8400.6
+syn_area_2_20ns,other,1,3.8
+syn_area_2_20ns,xor/xnor,1420,23097.2
+syn_area_3_20ns,AOI/OAI complex,2615,25383.1
+syn_area_3_20ns,and/or/nand/nor,9542,64174.0
+syn_area_3_20ns,buffers,769,3191.8
+syn_area_3_20ns,flip-flops,3267,69510.4
+syn_area_3_20ns,inverters,2847,10696.5
+syn_area_3_20ns,mux,329,3704.8
+syn_area_3_20ns,other,1,3.8
+syn_area_3_20ns,xor/xnor,1102,17924.7
+syn_delay_0_10ns,AOI/OAI complex,5282,54319.6
+syn_delay_0_10ns,and/or/nand/nor,5306,41591.1
+syn_delay_0_10ns,flip-flops,3267,69510.4
+syn_delay_0_10ns,inverters,165,619.3
+syn_delay_0_10ns,mux,391,4403.0
+syn_delay_0_10ns,other,1,3.8
+syn_delay_0_10ns,xor/xnor,1178,19160.9
+syn_delay_0_20ns,AOI/OAI complex,5282,54319.6
+syn_delay_0_20ns,and/or/nand/nor,5306,41591.1
+syn_delay_0_20ns,flip-flops,3267,69510.4
+syn_delay_0_20ns,inverters,165,619.3
+syn_delay_0_20ns,mux,391,4403.0
+syn_delay_0_20ns,other,1,3.8
+syn_delay_0_20ns,xor/xnor,1178,19160.9
+syn_delay_0_5ns,AOI/OAI complex,5282,54319.6
+syn_delay_0_5ns,and/or/nand/nor,5306,41591.1
+syn_delay_0_5ns,flip-flops,3267,69510.4
+syn_delay_0_5ns,inverters,165,619.3
+syn_delay_0_5ns,mux,391,4403.0
+syn_delay_0_5ns,other,1,3.8
+syn_delay_0_5ns,xor/xnor,1178,19160.9
+syn_delay_0_7ns,AOI/OAI complex,5282,54319.6
+syn_delay_0_7ns,and/or/nand/nor,5306,41591.1
+syn_delay_0_7ns,flip-flops,3267,69510.4
+syn_delay_0_7ns,inverters,165,619.3
+syn_delay_0_7ns,mux,391,4403.0
+syn_delay_0_7ns,other,1,3.8
+syn_delay_0_7ns,xor/xnor,1178,19160.9
+syn_delay_1_20ns,AOI/OAI complex,5254,51988.6
+syn_delay_1_20ns,and/or/nand/nor,5351,42268.0
+syn_delay_1_20ns,flip-flops,3267,69510.4
+syn_delay_1_20ns,inverters,203,762.0
+syn_delay_1_20ns,mux,408,4594.4
+syn_delay_1_20ns,other,1,3.8
+syn_delay_1_20ns,xor/xnor,1131,18396.4
+syn_delay_2_20ns,AOI/OAI complex,5011,50323.3
+syn_delay_2_20ns,and/or/nand/nor,5379,42086.6
+syn_delay_2_20ns,flip-flops,3267,69510.4
+syn_delay_2_20ns,inverters,188,705.7
+syn_delay_2_20ns,mux,421,4740.8
+syn_delay_2_20ns,other,1,3.8
+syn_delay_2_20ns,xor/xnor,1174,19095.8
+syn_delay_3_20ns,AOI/OAI complex,5300,53431.2
+syn_delay_3_20ns,and/or/nand/nor,5350,42411.9
+syn_delay_3_20ns,flip-flops,3267,69510.4
+syn_delay_3_20ns,inverters,177,664.4
+syn_delay_3_20ns,mux,382,4301.6
+syn_delay_3_20ns,other,1,3.8
+syn_delay_3_20ns,xor/xnor,1100,17892.2
+syn_delay_4_20ns,AOI/OAI complex,3056,30125.1
+syn_delay_4_20ns,and/or/nand/nor,5003,37284.5
+syn_delay_4_20ns,buffers,1961,7375.8
+syn_delay_4_20ns,flip-flops,3267,69510.4
+syn_delay_4_20ns,inverters,344,1298.7
+syn_delay_4_20ns,mux,976,11046.8
+syn_delay_4_20ns,other,1,3.8
+syn_delay_4_20ns,xor/xnor,1875,30498.0

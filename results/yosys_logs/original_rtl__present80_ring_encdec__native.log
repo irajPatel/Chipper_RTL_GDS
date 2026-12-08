@@ -1,0 +1,18 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.54 (git sha1 db72ec3bde296a9512b2d1e6fabf81cfb07c2c1b, clang++ 19.1.7 -fPIC -O3)
+
+-- Running command `read_verilog -sv -D__librelane__ -D__pnr__ -DPDK_sky130A -DSCL_sky130_fd_sc_hd /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_deckey.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_dec.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_encdec.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring_secure.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_stage2_nexys4_top.sv /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/uart.sv ; hierarchy -check -top present80_ring_encdec; synth -flatten -top present80_ring_encdec; stat' --
+
+1. Executing Verilog-2005 frontend: /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_deckey.sv
+Parsing SystemVerilog input from `/home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_deckey.sv' to AST representation.
+Generating RTLIL representation for module `\present80_deckey'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring.sv
+/home/iraj/LearnLibraLane/Chipper_RTL_GDS/original_rtl/rtl/present80_ring.sv:99: ERROR: syntax error, unexpected TOK_ID
+EXIT_CODE 1

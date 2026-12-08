@@ -1,0 +1,36 @@
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:79   in set_program_name_in_venv        Did not detect Python virtual environment. Using system-wide Python interpreter
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.040 2025-08-30
+     0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /home/iraj/.local/lib/python3.10/site-packages/cocotb
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796666236
+     0.00ns INFO     cocotb.regression                  Found test test_present80_ring.official_vectors
+     0.00ns INFO     cocotb.regression                  Found test test_present80_ring.back_to_back_throughput
+     0.00ns INFO     cocotb.regression                  Found test test_present80_ring.random_traffic
+     0.00ns INFO     cocotb.regression                  Found test test_present80_ring.reset_mid_stream
+     0.00ns INFO     cocotb.regression                  running official_vectors (1/4)
+                                                          The 4 CHES 2007 test vectors, one at a time.
+   490.00ns INFO     cocotb.present80_ring              official vectors OK, latency = 17 cycles
+   490.00ns INFO     cocotb.regression                  official_vectors passed
+   490.00ns INFO     cocotb.regression                  running back_to_back_throughput (2/4)
+                                                          Saturated input: correct results, constant latency, S blocks per 32/D cycles.
+  7270.00ns INFO     cocotb.present80_ring              320 blocks OK, latency 17, 0.5000 blocks/cycle (II=2.00)
+  7270.00ns INFO     cocotb.regression                  back_to_back_throughput passed
+  7270.00ns INFO     cocotb.regression                  running random_traffic (3/4)
+                                                          Bursty valid (random gaps), junk on the bus while valid = 0.
+ 19040.00ns INFO     cocotb.regression                  random_traffic passed
+ 19040.00ns INFO     cocotb.regression                  running reset_mid_stream (4/4)
+                                                          Reset while blocks are in flight: in_ready = 0 during reset, in-flight
+                                                          blocks are dropped (no output), and traffic after reset is correct.
+ 20180.00ns INFO     cocotb.regression                  reset_mid_stream passed
+ 20180.00ns INFO     cocotb.regression                  *****************************************************************************************************
+                                                        ** TEST                                         STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *****************************************************************************************************
+                                                        ** test_present80_ring.official_vectors          PASS         490.00           0.03      17279.27  **
+                                                        ** test_present80_ring.back_to_back_throughput   PASS        6780.00           0.65      10466.58  **
+                                                        ** test_present80_ring.random_traffic            PASS       11770.00           0.86      13719.58  **
+                                                        ** test_present80_ring.reset_mid_stream          PASS        1140.00           0.09      12325.16  **
+                                                        *****************************************************************************************************
+                                                        ** TESTS=4 PASS=4 FAIL=0 SKIP=0                             20180.00           1.78      11367.43  **
+                                                        *****************************************************************************************************
+                                                        
+- :0: Verilog $finish

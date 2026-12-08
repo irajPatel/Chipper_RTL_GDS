@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796664662" />
+    <testcase name="ready_after_reset_is_low" classname="test_present80_deckey" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_deckey.py" lineno="35" time="0.002048015594482422" sim_time_ns="40.001" ratio_time="19531.589558090804" />
+    <testcase name="random_keys" classname="test_present80_deckey" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_deckey.py" lineno="42" time="0.40920305252075195" sim_time_ns="16390.001" ratio_time="40053.46709667766" />
+    <testcase name="reload_while_running" classname="test_present80_deckey" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_deckey.py" lineno="64" time="0.012323379516601562" sim_time_ns="500.0010000000002" ratio_time="40573.36701563227" />
+  </testsuite>
+</testsuites>

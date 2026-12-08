@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796665516" />
+    <testcase name="concurrent_channels_with_key_changes" classname="test_present80_ring_encdec" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_encdec.py" lineno="61" time="0.9240195751190186" sim_time_ns="11160.001" ratio_time="12077.667292451606" />
+    <testcase name="hardware_round_trip" classname="test_present80_ring_encdec" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_encdec.py" lineno="91" time="0.7034084796905518" sim_time_ns="9730.001" ratio_time="13832.64672083636" />
+    <testcase name="dec_blocked_until_key_ready" classname="test_present80_ring_encdec" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/tests/test_present80_ring_encdec.py" lineno="120" time="0.06320500373840332" sim_time_ns="1210.0010000000002" ratio_time="19144.06974814882" />
+  </testsuite>
+</testsuites>

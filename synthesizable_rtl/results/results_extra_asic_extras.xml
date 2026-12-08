@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796666627" />
+    <testcase name="status_pins_after_selftest" classname="test_asic_extras" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/synthesizable_rtl/tests_extra/test_asic_extras.py" lineno="12" time="0.14373302459716797" sim_time_ns="4720.001" ratio_time="32838.66747553993" />
+    <testcase name="reseed_command" classname="test_asic_extras" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/synthesizable_rtl/tests_extra/test_asic_extras.py" lineno="25" time="8.998499393463135" sim_time_ns="330750.001" ratio_time="36756.12860965128" />
+    <testcase name="async_reset_mid_command" classname="test_asic_extras" file="/home/iraj/LearnLibraLane/Chipper_RTL_GDS/synthesizable_rtl/tests_extra/test_asic_extras.py" lineno="42" time="1.9596052169799805" sim_time_ns="73240.00100000005" ratio_time="37374.8754929694" />
+  </testsuite>
+</testsuites>

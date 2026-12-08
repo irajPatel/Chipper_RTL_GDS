@@ -1,0 +1,14 @@
+{
+    "json_h": "/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/05-yosys-jsonheader/ringsec80_top.h.json",
+    "nl": "/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/06-yosys-synthesis/ringsec80_top.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 453,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 14470,
+        "design__instance__area": 174282.1504,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

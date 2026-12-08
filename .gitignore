@@ -1,0 +1,27 @@
+# Raw tool runs: large and re-creatable with the Makefile targets
+physical_design/runs/
+synth/runs/
+physical_design/logs/
+synth/logs/
+**/sim_build*/
+# Vivado project output (created when the .xpr is opened/built)
+FPGA_implementation/*/*.cache/
+FPGA_implementation/*/*.runs/
+FPGA_implementation/*/*.sim/
+FPGA_implementation/*/*.hw/
+FPGA_implementation/*/*.ip_user_files/
+FPGA_implementation/*/*.gen/
+*.jou
+*.log.bak
+vivado*.log
+vivado*.jou
+.Xil/
+# Python / OS
+__pycache__/
+*.pyc
+results.xml
+*Zone.Identifier
+.DS_Store
+
+# Demo videos are kept locally, not in the repo
+FPGA_implementation/docs/videos/

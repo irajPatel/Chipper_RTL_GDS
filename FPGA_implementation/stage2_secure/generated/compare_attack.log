@@ -1,0 +1,15 @@
+== CPA: can the 80-bit key be recovered?  traces-to-break ==
+  UNPROTECTED         : 2800 traces
+  HIDING (7 dummy)    : 12000 traces
+  MASKING (2-share)   : >120000 (NOT broken)
+
+== TVLA: max |t| over the trace (leak if > 4.5) ==
+  UNPROTECTED         : max |t| =   74.1  -> LEAK DETECTED
+  HIDING (7 dummy)    : max |t| =   26.6  -> LEAK DETECTED
+  MASKING (2-share)   : max |t| =    0.8  -> NO first-order leak
+
+wrote countermeasure_compare.png
+
+real	3m1.490s
+user	5m54.244s
+sys	0m0.999s

@@ -1,0 +1,40 @@
+# cocotb + Verilator results: original_rtl  (power-up init: zero)
+
+ring_s8_d1           official_vectors                         PASS
+ring_s8_d1           back_to_back_throughput                  PASS
+ring_s8_d1           random_traffic                           PASS
+ring_s8_d1           reset_mid_stream                         PASS
+ring_s8_d1_zero_frz  official_vectors                         PASS
+ring_s8_d1_zero_frz  back_to_back_throughput                  PASS
+ring_s8_d1_zero_frz  random_traffic                           PASS
+ring_s8_d1_zero_frz  reset_mid_stream                         PASS
+ring_s8_d2           official_vectors                         PASS
+ring_s8_d2           back_to_back_throughput                  PASS
+ring_s8_d2           random_traffic                           PASS
+ring_s8_d2           reset_mid_stream                         PASS
+ring_s4_d1           official_vectors                         PASS
+ring_s4_d1           back_to_back_throughput                  PASS
+ring_s4_d1           random_traffic                           PASS
+ring_s4_d1           reset_mid_stream                         PASS
+ring_dec_s8          official_vectors                         PASS
+ring_dec_s8          back_to_back_throughput                  PASS
+ring_dec_s8          random_traffic                           PASS
+ring_dec_s8_zero     official_vectors                         PASS
+ring_dec_s8_zero     back_to_back_throughput                  PASS
+ring_dec_s8_zero     random_traffic                           PASS
+deckey               ready_after_reset_is_low                 PASS
+deckey               random_keys                              PASS
+deckey               reload_while_running                     PASS
+encdec               concurrent_channels_with_key_changes     PASS
+encdec               hardware_round_trip                      PASS
+encdec               dec_blocked_until_key_ready              PASS
+secure               hiding_off                               PASS
+secure               hiding_on                                PASS
+secure               hiding_toggled                           PASS
+secure               dummies_never_leave                      PASS
+system               selftest_and_status                      PASS
+system               uart_official_vectors                    PASS
+system               uart_random_with_hiding                  PASS
+system               garbage_and_timeout                      PASS
+
+TOTAL: 36/36 passed

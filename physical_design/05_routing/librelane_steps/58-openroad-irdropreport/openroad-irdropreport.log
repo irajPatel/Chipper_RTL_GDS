@@ -1,0 +1,32 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/iraj/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/55-odb-cellfrequencytables/ringsec80_top.odb'…
+Reading design constraints file at '/home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/constraints/impl.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Using voltage extracted from lib (1.8000000000V) for power nets and 0V for ground nets…
+%OL_CREATE_REPORT irdrop.rpt
++ analyze_power_grid -net VPWR -voltage_file /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/58-openroad-irdropreport/net-VPWR.csv
+[INFO PSM-0040] All shapes on net VPWR are connected.
+########## IR report #################
+Net              : VPWR
+Corner           : nom_tt_025C_1v80
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 7.32e-05 V
+Worstcase IR drop: 5.78e-04 V
+Percentage drop  : 0.03 %
+######################################
++ analyze_power_grid -net VGND -voltage_file /home/iraj/LearnLibraLane/Chipper_RTL_GDS/physical_design/runs/pnr_v4/58-openroad-irdropreport/net-VGND.csv
+[INFO PSM-0040] All shapes on net VGND are connected.
+########## IR report #################
+Net              : VGND
+Corner           : nom_tt_025C_1v80
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 5.55e-04 V
+Average voltage  : 7.25e-05 V
+Average IR drop  : 7.25e-05 V
+Worstcase IR drop: 5.55e-04 V
+Percentage drop  : 0.03 %
+######################################
+%OL_END_REPORT

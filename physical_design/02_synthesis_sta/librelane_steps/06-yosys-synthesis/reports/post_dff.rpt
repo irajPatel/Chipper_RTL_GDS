@@ -1,0 +1,41 @@
+150. Printing statistics.
+
+=== ringsec80_top ===
+
+   Number of wires:              13490
+   Number of wire bits:          21218
+   Number of public wires:         103
+   Number of public wire bits:    6853
+   Number of ports:                  9
+   Number of port bits:              9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              18108
+     $_ANDNOT_                    1900
+     $_AND_                        497
+     $_MUX_                       6471
+     $_NAND_                       408
+     $_NOR_                        346
+     $_NOT_                        551
+     $_ORNOT_                      338
+     $_OR_                        2297
+     $_XNOR_                      1339
+     $_XOR_                        694
+     sky130_fd_sc_hd__dfstp_2        4
+     sky130_fd_sc_hd__dfxtp_2     3263
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+
+   Chip area for module '\ringsec80_top': 69510.416000
+     of which used for sequential elements: 69510.416000 (100.00%)
+

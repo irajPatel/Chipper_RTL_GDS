@@ -1,0 +1,41 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: ringsec80_top
+Block boundaries: 0 0 671120 681840
+Horizontal Tracks Origin: 340, Count: 1002, Step: 680
+Vertical Tracks Origin: 230, Count: 1459, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  2
+Total pin count:  2
+Tracks count:  1459
+Tracks per pin:  729
+Used tracks count:  730
+Unused track count:  729
+Starting track index:  364
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  1
+Total pin count:  1
+Tracks count:  501
+Tracks per pin:  501
+Used tracks count:  1
+Unused track count:  500
+Starting track index:  250
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  2
+Total pin count:  2
+Tracks count:  501
+Tracks per pin:  250
+Used tracks count:  251
+Unused track count:  250
+Starting track index:  125
+Placement details for the S side
+Virtual pin count:  0
+Actual pin count:  4
+Total pin count:  4
+Tracks count:  1459
+Tracks per pin:  364
+Used tracks count:  1093
+Unused track count:  366
+Starting track index:  183
